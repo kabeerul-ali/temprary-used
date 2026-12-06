@@ -522,3 +522,81 @@ Trick: **“Sentence todo, words samjho, context dekho, tag lagao.”**
 
 - 5 marks: Definition + example + usefulness + conclusion.
 - 8 marks: Definition + steps + example + methods + applications + conclusion.
+
+
+# Graph Models and Semantic Analysis
+
+## 1. Meaning
+Semantic analysis is the NLP process of interpreting the meaning of a sentence, identifying entities, actions and relationships, and resolving which interpretation fits the context.
+
+Example: “Ram eats an apple.”
+- Ram = Agent / doer
+- eats = Action / predicate
+- apple = Object / thing affected
+
+## 2. Graph Model
+A graph represents meaning using:
+- **Vertices (V):** entities, concepts, events or words.
+- **Edges (E):** semantic relationships between vertices.
+- **Labels:** specify the kind of entity or relation.
+
+Formally, a graph can be represented as **G = (V, E)**.
+
+Example representation:
+- Ram —[Agent]→ Eats
+- Eats —[Object]→ Apple
+
+Graph-based representations include semantic networks, knowledge graphs, conceptual graphs and semantic-role graphs.
+
+## 3. How graph models perform semantic analysis
+1. **Input:** receive a sentence.
+2. **Preprocessing:** tokenize and identify grammatical structure.
+3. **Entity/concept identification:** find people, objects, actions and concepts.
+4. **Create nodes:** represent each identified entity or event as a vertex.
+5. **Create edges:** connect nodes with roles such as Agent, Action, Object, Location or Cause.
+6. **Contextual interpretation:** use surrounding words and context to identify intended relations.
+7. **Disambiguation/optimization:** compare possible graph interpretations and select the most coherent one using contextual, grammatical or semantic evidence.
+8. **Output:** a structured representation of sentence meaning for downstream NLP tasks.
+
+Optimization is often described conceptually as selecting the best-scoring interpretation: **G* = arg max Score(G | sentence, context)**. The exact scoring method depends on the NLP system; it may use rules, probabilities or learned models.
+
+## 4. Contribution / Advantages
+- Represents complex meaning and relations in structured form.
+- Helps identify who did what to whom.
+- Supports word-sense and semantic ambiguity resolution.
+- Makes relations between entities explicit.
+- Useful in question answering, information extraction, knowledge representation, search and machine translation.
+- Can combine sentence-level information with background knowledge.
+
+## 5. Limitations
+- Natural language is ambiguous and context-dependent.
+- Building accurate graphs may require domain knowledge.
+- Large graphs can become complex and computationally expensive.
+- Incorrect entity or relation detection leads to incorrect interpretation.
+
+## 6. PYQ-ready answers
+
+### Dec 2023 Q6(a) — 10 marks
+**What are graph models and optimization, and how do they contribute to semantic knowledge representation?**
+
+Graph models represent semantic knowledge as nodes and edges. Nodes denote entities, concepts or events, while edges denote relations such as Agent, Object, Part-of or Is-a. For example, in “Ram eats an apple,” Ram and Apple are entity nodes and Eats is an event/action connected through Agent and Object relations. This graph gives a structured representation of sentence meaning.
+
+Optimization helps choose the most suitable interpretation when a sentence has multiple possible meanings. Candidate graph structures can be evaluated using grammar, context, semantic compatibility or model scores, and the best-fitting graph is selected. Graph models therefore make relations explicit, support semantic disambiguation, integrate knowledge and enable reasoning. They are useful in question answering, information extraction, knowledge graphs and machine translation. Their challenges include ambiguity, graph complexity and dependence on accurate entity/relation extraction.
+
+### Dec 2024 Q6(a) — 5 marks
+Graph models represent words, entities or concepts as nodes and semantic relations as edges. During semantic analysis, the system identifies entities and actions, creates nodes, connects them with roles such as Agent and Object, and uses context to interpret the graph. Optimization selects the most coherent interpretation among alternatives using semantic and contextual evidence. Thus graphs organize meaning, resolve ambiguity and support knowledge representation and NLP applications.
+
+### Dec 2025 Q6(a) — 8 marks / July 2025 Q5(b) — 7 marks
+Semantic analysis with graph models proceeds as follows:
+1. Tokenize and parse the sentence.
+2. Identify entities, concepts, actions and events.
+3. Create graph nodes for these elements.
+4. Add labeled edges for semantic roles and relations.
+5. Use sentence context and knowledge to interpret relations.
+6. Resolve competing interpretations by selecting the graph with the strongest semantic/contextual fit.
+7. Produce a structured meaning representation.
+
+For “Sara gave Ali a book,” nodes are Sara, Give, Ali and Book; relations identify Sara as giver, Ali as recipient and Book as transferred object. This representation helps semantic role analysis, relation extraction, question answering and knowledge representation. Graphs are expressive, though ambiguity and graph-building complexity remain challenges.
+
+## Exam memory structure
+**Definition → G=(V,E) → Example → Steps → Optimization → Uses → Limitation.**
