@@ -113,3 +113,111 @@ HMM is a probabilistic model used in speech recognition. The hidden states repre
 - Add CAT example and block diagram in long answers.
 
 **Memory in one line:** “CAT ke sounds hidden, features visible; π starts, A moves, B emits, Viterbi selects.”
+
+---
+
+# POS Tagging — Quick Cheatsheet
+## PEC-CS-D-701 | Last-minute revision
+
+> **PYQ frequency:** POS tagging was asked in all four supplied papers (Dec 2023, Dec 2024, Dec 2025, July 2025). Prepare both 5-mark and 8-mark structures; frequency is not a guarantee.
+
+## 1. One-line definition
+
+**POS tagging = assigning grammatical labels (noun, verb, adjective, etc.) to each word according to its role and context.**
+
+## 2. Main tags — remember “N-P-V-A-R-P-C-D-I”
+
+| Tag family | Meaning | Example |
+|---|---|---|
+| N | Noun | boy, book |
+| P | Pronoun | he, she |
+| V | Verb | eat, run |
+| A | Adjective | smart, tall |
+| R | Adverb | quickly, very |
+| P | Preposition | in, on |
+| C | Conjunction | and, but |
+| D | Determiner | the, a, an |
+| I | Interjection | wow, oh |
+
+Mnemonic phrase: **“Naughty Princes Visit Ancient Royal Palaces, Carrying Delicious Icecream.”**  
+Use it to recall the category order; actual tag abbreviations vary by tagset.
+
+## 3. POS tagging process — “T-L-C-T-O”
+
+1. **T** — Tokenize sentence
+2. **L** — Look up possible lexical tags
+3. **C** — Check context / grammar
+4. **T** — Tag with best choice
+5. **O** — Output / resolve ambiguity
+
+Short Hinglish: **Sentence todo → possible tags dekho → context samjho → tag choose karo → output.**
+
+## 4. Example to memorize
+
+Sentence: **The boy eats an apple.**
+
+`The/DT boy/NN eats/VBZ an/DT apple/NN`
+
+- DT = determiner
+- NN = noun
+- VBZ = verb (third-person singular present)
+
+## 5. Context ambiguity — guaranteed useful example
+
+- “I read a **book**.” → book = Noun
+- “**Book** a ticket.” → book = Verb
+- “He runs **fast**.” → fast = Adverb
+- “A **fast** car.” → fast = Adjective
+
+**Point:** Same word, different tag depending on sentence context.
+
+## 6. Methods: “R-S-H-M”
+
+- **R**ule-based — hand-written linguistic rules
+- **S**tatistical — probabilities from labelled corpus
+- **H**MM-based — tags are hidden states, words are observations; Viterbi can choose best sequence
+- **M**achine-learning/neural — learns context patterns from annotated examples
+
+## 7. Why important? “P-M-I-T”
+
+- **P**arsing / syntactic analysis
+- **M**achine translation
+- **I**nformation extraction
+- **T**ext-to-speech and grammar analysis
+
+## 8. 5-mark answer recipe
+
+**D → E → S → C**
+- Definition
+- Example with tags
+- Significance (especially syntactic analysis)
+- Conclusion
+
+## 9. 8-mark answer recipe
+
+**D → S → E → M → A → C**
+- Definition
+- Steps of tagging
+- Example / tag table
+- Methods
+- Applications
+- Conclusion
+
+## 10. POS vs Tokenization vs Parsing
+
+- **Tokenization:** sentence ko words/tokens mein split karna.
+- **POS tagging:** each token ko grammatical category dena.
+- **Parsing:** words ke beech structural/grammatical relationships analyse karna.
+
+## 11. Limitations / extra points for long answer
+
+- Word-category ambiguity
+- Unknown/new words
+- Domain-specific language
+- Tagging errors may affect downstream NLP tasks
+
+## 12. Last-minute answer (memorize)
+
+POS tagging is the process of assigning grammatical tags to words according to their role and context. It first tokenizes a sentence, identifies possible tags, analyses neighbouring words and grammar, selects the most suitable tag, and resolves ambiguity. For example, “The/DT boy/NN eats/VBZ an/DT apple/NN.” POS tagging may be rule-based, statistical, HMM-based or machine-learning-based. It supports syntactic parsing, machine translation, information extraction and other NLP applications.
+
+**Final memory line:** “Word ka role context se decide; tokenize, context, tag, verify.”
