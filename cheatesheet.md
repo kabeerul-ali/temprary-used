@@ -340,3 +340,35 @@ Definition → components → working → example → applications.
 TN intro → RTN definition/components/working → ATN extra features/example → comparison → applications → conclusion.
 
 **Final memory trick:** “RTN Recurses; ATN Adds registers, tests and actions.”
+
+
+# Commercial Uses of NLP — Quick Cheatsheet
+
+**PYQs:** Dec 2023 Q7(a) short note; Dec 2024 Q7(b) commercial uses in speech recognition; Dec 2025 Q7(b) at least five examples. Appears in 3/4 supplied papers; high priority, not a guarantee.
+
+**Definition:** NLP lets computers process, understand, interpret and generate human language.
+
+## Commercial applications — mnemonic C-M-V-S-S-I
+- **C**hatbots/customer support — automated answers.
+- **M**achine translation — language-to-language translation.
+- **V**oice assistants — spoken commands and responses.
+- **S**pam detection — classify unwanted messages.
+- **S**entiment analysis — positive/negative/neutral opinions.
+- **I**nformation extraction — names, dates, facts from documents.
+
+Extra examples: search engines/query understanding, speech-to-text, transcription, summarization, grammar checking.
+
+## Speech-recognition commercial uses — “A-C-T-V-T”
+- **A**ssistants (Siri/Alexa)
+- **C**all centres / IVR
+- **T**yping by voice / dictation
+- **V**oice search
+- **T**ranscription of meetings/interviews
+
+## 5-mark answer recipe
+**Definition → 5–8 applications + one-line use → business benefit → conclusion.**
+
+## Ready-to-write short answer
+NLP is an AI technology that enables computers to process and understand human language. Its commercial uses include chatbots for customer support, machine translation, voice assistants, spam detection, sentiment analysis, search engines, speech-to-text and information extraction. In speech-recognition systems it supports voice commands, call-centre automation, dictation, voice search and transcription. These applications improve automation, communication and customer experience.
+
+**Memory line:** “NLP sells through chat, translate, voice, filter, opinion and extract.”
