@@ -292,3 +292,51 @@ Context → POS → Parsing → WSD → Semantics → Discourse/Pragmatics → M
 **15-mark answer order:** Definition/ambiguous grammar → types → challenges → methods → example → accuracy/efficiency impact → conclusion.
 
 **1.5-mark ready:** Ambiguity means multiple possible meanings; resolve with context, parsing, WSD, semantic analysis and ML.
+
+
+# RTN / ATN / Transition Networks — Quick Cheatsheet
+
+**PYQ appearances:** Dec 2023 Q6(b) 5 marks; Dec 2024 Q6(b) 10 marks; July 2025 Q5(a) 8 marks. Dec 2025 also asks Network Transition Grammar (Q5(a), 8 marks).
+
+## Definitions in one line
+- **TN:** Grammar represented as states + labeled transitions.
+- **RTN:** TN + recursive calls to phrase subnetworks (NP, VP, etc.).
+- **ATN:** RTN + registers, tests, conditions and actions.
+
+## Components mnemonic — “S-T-L-F-C”
+- **S**tates
+- **T**ransitions/arcs
+- **L**abels (words/categories)
+- **F**inal/start states
+- **C**alled subnetworks
+
+## RTN working — “Start, Match, Call, Return, Accept”
+1. Start at initial state.
+2. Match words with arcs.
+3. Call NP/VP subnetwork.
+4. Return after subnetwork succeeds.
+5. Accept when input consumed and final state reached.
+
+**Example:** “The boy eats an apple” → Sentence network calls NP (“The boy”) + VP (“eats an apple”).
+
+## ATN extra features — “R-T-A”
+- **R**egisters store grammatical features.
+- **T**ests/conditions check constraints.
+- **A**ctions update/process information.
+
+Example: store singular “boy”; check agreement with “eats”.
+
+## RTN vs ATN
+- RTN: recursive subnetworks, modular grammar, simpler.
+- ATN: RTN plus computational augmentations; feature/agreement checks; more powerful but complex.
+
+## Applications
+Syntactic parsing, sentence recognition, grammar representation, speech/language processing, feature checking.
+
+## 5-mark answer order
+Definition → components → working → example → applications.
+
+## 8/10-mark answer order
+TN intro → RTN definition/components/working → ATN extra features/example → comparison → applications → conclusion.
+
+**Final memory trick:** “RTN Recurses; ATN Adds registers, tests and actions.”
