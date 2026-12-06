@@ -247,3 +247,22 @@ POS tagging is the process of assigning grammatical tags to words according to t
 **7/8/10-mark order:** Definition → G=(V,E) → labeled example → analysis steps → optimization → applications → limitation/conclusion.
 
 **One-line trick:** “Nodes name things; edges explain relations; context chooses meaning.”
+
+
+# Parsing — Top-Down vs Bottom-Up Cheatsheet
+
+**Parsing:** Grammar-based syntactic analysis; builds parse tree.
+
+**Top-down:** Start symbol → words; root→leaves; leftmost derivation; LL / Recursive Descent; simple; left recursion problem; may backtrack.
+
+**Bottom-up:** Words → Start symbol; leaves→root; reverse rightmost derivation; LR / Shift-Reduce; powerful; handles left recursion; tables/conflicts can be complex.
+
+**Compare mnemonic:** **TOP = Tree starts at Top; BOTTOM = words build tree from Bottom.**
+
+**Better?** Bottom-up is usually more powerful; top-down is easier. Depends on grammar.
+
+**Left recursion:** A→Aα|β. Top-down may loop. Example E→E+T|T becomes E→TE′, E′→+TE′|ε.
+
+**10-mark answer order:** Definition → Top-down (definition/example/types/pros-cons) → Bottom-up (same) → table → conclusion.
+
+**1.5-mark ready line:** Top-down derives from start symbol to input; bottom-up reduces input tokens to start symbol.
