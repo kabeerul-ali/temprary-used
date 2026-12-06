@@ -879,3 +879,76 @@ Recursive Transition Network based parsing is a syntactic-analysis technique tha
 - RTN is not just a flat finite-state network: it supports recursive subnetwork calls.
 - ATN is an augmented RTN; explicitly mention registers, tests/conditions and actions.
 - Distinguish network parsing from a parse tree: network is the grammar/control representation; parsing uses it to recognize/analyze input.
+
+
+# Commercial Uses of NLP — Exact PYQ Answers
+## Speech and Natural Language Processing (PEC-CS-D-701)
+
+> **PYQ priority:** Commercial uses of NLP appears in three of the four supplied papers: Dec 2023 Q7(a), Dec 2024 Q7(b), and Dec 2025 Q7(b). Prepare the short note and speech-recognition applications. Frequency is not a guarantee.
+
+## Concept
+
+Natural Language Processing (NLP) is a branch of AI that enables computers to process, understand, interpret and generate human language. NLP is commercially used to automate communication, analyse text and speech, and improve user interaction with software.
+
+## Major commercial applications
+
+1. **Chatbots and customer support:** Answer common questions, handle complaints and provide automated assistance.
+2. **Machine translation:** Translate text between languages, e.g. translation services.
+3. **Voice assistants:** Siri, Alexa and Google Assistant understand spoken commands and respond.
+4. **Spam detection:** Classify email or messages as spam or legitimate using linguistic patterns.
+5. **Sentiment analysis:** Identify positive, negative or neutral opinions in reviews and social media.
+6. **Search engines:** Interpret queries and retrieve relevant documents or results.
+7. **Speech recognition / voice typing:** Convert spoken language into text and enable voice commands.
+8. **Information extraction:** Extract names, dates, locations and other useful facts from documents.
+9. **Text summarization:** Generate concise summaries of long reports, articles or customer feedback.
+10. **Grammar checking and writing assistance:** Detect language errors and suggest corrections.
+
+## PYQ 1 — December 2023 Q7(a): Short note on Commercial Uses of NLP
+
+### Answer (short note / 4–5 marks)
+
+Natural Language Processing (NLP) is an AI technology that enables computers to understand and process human language. It has many commercial applications. Chatbots provide automated customer support; machine translation translates content between languages; voice assistants understand spoken commands; spam filters identify unwanted messages; sentiment analysis examines customer opinions; and search engines interpret user queries. NLP is also used in speech-to-text, document information extraction, summarization and grammar checking. Thus, NLP improves communication, automation and customer experience in business.
+
+## PYQ 2 — December 2024 Q7(b): Commercial uses of NLP in speech recognition systems
+
+### Answer (4–5 marks)
+
+NLP supports commercial speech-recognition systems by helping computers interpret spoken language and convert it into useful commands or text. Important applications include:
+
+1. **Voice assistants:** Understand commands and answer users.
+2. **Call-centre automation / IVR:** Recognize spoken requests and route callers or answer routine questions.
+3. **Voice typing and dictation:** Convert speech into written documents or messages.
+4. **Voice search:** Allow users to search websites or devices by speaking.
+5. **Automatic transcription:** Convert meetings, interviews and lectures into text.
+6. **Hands-free control:** Enable users to control devices and applications through voice commands.
+
+NLP helps interpret words, context and intent, while speech-recognition components process the audio. Together they make voice-based commercial services more convenient and efficient.
+
+## PYQ 3 — December 2025 Q7(b): Give at least five commercial examples of NLP
+
+### Answer (5 marks)
+
+Five or more commercial examples of NLP are:
+
+1. Chatbots for customer service.
+2. Machine translation of documents and websites.
+3. Voice assistants such as Siri and Alexa.
+4. Email spam and phishing-text classification.
+5. Sentiment analysis of customer reviews.
+6. Search engines understanding user queries.
+7. Speech-to-text transcription and dictation.
+8. Automatic summarization of business documents.
+
+These applications automate language-related tasks, improve user experience and help organizations process large amounts of text and speech efficiently.
+
+## Exam-writing tip
+
+For a 4–5 mark answer: define NLP, write at least five applications with one-line explanations, and finish with a benefit/conclusion. For the speech-recognition question, focus specifically on voice assistants, IVR/call centres, dictation, voice search and transcription rather than listing unrelated text-only applications.
+
+## Quick mnemonic
+
+**C-M-V-S-S-I:** Chatbots, Machine Translation, Voice assistants, Spam detection, Sentiment analysis, Information extraction. Add Speech-to-text and Search if you need more examples.
+
+## Conclusion
+
+NLP has wide commercial value because it enables natural-language interaction, automates repetitive communication and extracts useful meaning from text and speech.
