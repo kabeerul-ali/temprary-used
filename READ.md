@@ -952,3 +952,230 @@ For a 4–5 mark answer: define NLP, write at least five applications with one-l
 ## Conclusion
 
 NLP has wide commercial value because it enables natural-language interaction, automates repetitive communication and extracts useful meaning from text and speech.
+
+
+# Automatic Speech Recognition (ASR) — Exact PYQ Answers
+## Speech and Natural Language Processing (PEC-CS-D-701)
+
+> **PYQ priority:** ASR appears repeatedly in the supplied papers: Dec 2023 Q4 (15 marks); Dec 2024 Q2(a) (10 marks); Dec 2025 Q1(a) and Q1(b) (1.5 marks each); July 2025 Q1(a) and Q1(b) (marks as transcribed in NLPQ.md). Related ASR challenges also appear in Dec 2023 Q7(b). Prepare the steps, block diagram, prosody, applications and challenges. This frequency is based on the four supplied papers and is not a guarantee.
+
+## 1. Definition
+
+**Automatic Speech Recognition (ASR)** is a technology that enables computers to recognize human speech and convert it into written text automatically.
+
+Example: A user speaks “Open Google” into a microphone; the system recognizes the spoken words and converts them into text or a command.
+
+## 2. Major steps involved in ASR
+
+1. **Speech input:** A microphone records the user's speech.
+2. **Preprocessing:** The audio signal is prepared and unwanted noise may be reduced.
+3. **Feature extraction:** Important acoustic features are extracted from the speech signal.
+4. **Acoustic modelling:** The acoustic model relates the extracted features to speech sounds or phonetic units.
+5. **Language modelling:** The language model estimates likely word sequences using linguistic patterns and context.
+6. **Decoding:** The decoder combines the available probabilities/information and selects the most likely word sequence.
+7. **Text output:** The recognized speech is displayed as written text.
+
+### ASR block diagram
+
+```text
+Human Speech
+     |
+     v
+Microphone / Audio Input
+     |
+     v
+Preprocessing (noise reduction)
+     |
+     v
+Feature Extraction
+     |
+     v
+Acoustic Model + Language Model
+     |
+     v
+Decoder
+     |
+     v
+Recognized Text
+```
+
+**Note:** Traditional ASR systems widely used HMM-based acoustic modelling. Modern systems also use deep neural networks and end-to-end architectures.
+
+## 3. Main components of an ASR system
+
+- **Microphone:** Captures spoken input.
+- **Preprocessing:** Improves the quality of the audio signal.
+- **Feature extractor:** Converts audio into useful acoustic representations.
+- **Acoustic model:** Relates acoustic patterns to phonemes or other speech units.
+- **Language model:** Helps predict likely word sequences and context.
+- **Decoder:** Finds the most probable recognized sequence.
+
+## 4. Prosody in speech processing
+
+**Prosody** refers to the rhythm, stress, pitch, intonation and pauses in spoken language. It helps a system interpret how something is spoken, not only which words are spoken.
+
+### Elements of prosody
+
+1. **Pitch:** High or low frequency of the voice.
+2. **Stress:** Emphasis given to a particular word or syllable.
+3. **Intonation:** Rising and falling pattern of the voice.
+4. **Rhythm:** Timing and flow of speech.
+5. **Pauses:** Breaks between words, phrases or sentences.
+
+### Importance and impact on naturalness
+
+- Helps distinguish questions from statements through intonation.
+- Highlights important words through stress.
+- Helps identify phrase and sentence boundaries.
+- Provides cues about speaker intention and emotion.
+- Improves interpretation of spoken language.
+- In speech synthesis, appropriate prosody makes generated speech sound more natural and human-like.
+
+**Example:** “You are coming.” spoken with falling intonation can be a statement; “You are coming?” with rising intonation can be a question.
+
+## 5. Applications of ASR
+
+1. **Voice assistants:** Siri, Alexa and Google Assistant recognize spoken commands.
+2. **Voice typing/dictation:** Converts speech into written messages and documents.
+3. **Automatic subtitles:** Generates captions for videos and live events.
+4. **Call-centre automation:** Recognizes customer requests and supports IVR systems.
+5. **Voice search:** Allows users to search by speaking.
+6. **Meeting transcription:** Converts meetings, interviews and lectures into text.
+7. **Medical dictation:** Helps convert spoken clinical notes into text.
+8. **Voice-controlled devices:** Enables hands-free interaction with devices and applications.
+
+## 6. Challenges / issues in ASR systems
+
+1. **Background noise:** Traffic, music or other sounds can disturb recognition.
+2. **Speaker variability:** Different speakers have different pitch, speed, voice quality and pronunciation.
+3. **Accents and dialects:** Regional pronunciation differences can reduce accuracy.
+4. **Fast or unclear speech:** Words may be shortened, joined or poorly pronounced.
+5. **Homophones:** Similar-sounding words with different meanings, such as “right” and “write”.
+6. **Unknown vocabulary:** Names, slang and technical terms may not be in the system's vocabulary.
+7. **Overlapping speech:** Multiple people speaking at the same time makes recognition difficult.
+8. **Poor audio quality:** Low-quality microphones and distorted recordings affect performance.
+
+## 7. ASR vs Speech Synthesis
+
+| ASR | Speech Synthesis (TTS) |
+|---|---|
+| Converts speech into text | Converts text into speech |
+| Speech → Text | Text → Speech |
+| Example: voice typing | Example: computer reads text aloud |
+
+## Exact PYQ Answers
+
+## PYQ 1 — December 2023 Q4, 15 marks
+**Question:** How does automatic speech recognition (ASR) work? Describe the major steps involved. Explain the importance of prosody in speech processing and its impact on naturalness.
+
+### Answer (15 marks)
+
+**Introduction:** Automatic Speech Recognition (ASR) is a technology that enables computers to recognize human speech and convert it into written text automatically. It is widely used in voice assistants, speech-to-text applications and automated customer services.
+
+**1. Major steps involved in ASR:**
+1. Speech input: Human speech is recorded through a microphone.
+2. Preprocessing: The audio signal is prepared and background noise may be reduced.
+3. Feature extraction: Important acoustic features are extracted from the speech signal.
+4. Acoustic modelling: The acoustic model identifies likely speech sounds or phonetic units from the extracted features.
+5. Language modelling: The language model predicts meaningful word sequences using linguistic patterns and context.
+6. Decoding: The decoder selects the most probable word sequence using the available model information.
+7. Text output: The recognized speech is converted into written text.
+
+**2. Block diagram:** Draw the ASR block diagram from Section 2.
+
+**3. Importance of prosody:** Prosody refers to rhythm, stress, pitch, intonation and pauses in spoken language. Its elements are pitch (high/low voice), stress (emphasis), intonation (rising/falling voice), rhythm (timing) and pauses (breaks in speech).
+
+**4. Impact on naturalness:** Prosody helps distinguish questions from statements, identify emphasis and speaker intention, detect phrase boundaries and interpret emotion. In speech synthesis, suitable pitch, stress, rhythm and pauses make generated speech sound more natural and human-like.
+
+**5. Applications:** Voice assistants, voice typing, automatic subtitles, call-centre automation, voice search and meeting transcription.
+
+**Conclusion:** ASR converts spoken language into text through preprocessing, feature extraction, acoustic and language modelling, and decoding. Prosody provides important cues for interpreting speech and improving naturalness.
+
+## PYQ 2 — December 2024 Q2(a), 10 marks
+**Question:** Describe the major steps involved while developing ASR systems. Explain the importance of prosody in speech processing and its impact on naturalness.
+
+### Answer (10 marks)
+
+Automatic Speech Recognition (ASR) converts human speech into written text. Its major steps are:
+1. Speech is captured through a microphone.
+2. Preprocessing prepares the signal and reduces unwanted noise.
+3. Feature extraction obtains useful acoustic features.
+4. The acoustic model relates features to speech sounds or phonetic units.
+5. The language model predicts likely word sequences using context.
+6. The decoder selects the most probable sequence.
+7. The system displays the recognized text.
+
+**Block diagram:**
+
+```text
+Speech → Microphone → Preprocessing → Feature Extraction
+       → Acoustic Model + Language Model → Decoder → Text
+```
+
+Prosody is the rhythm, pitch, stress, intonation and pauses of speech. It helps distinguish questions from statements, identify emphasis and sentence boundaries, and interpret speaker intention. In speech synthesis, correct prosody makes output sound natural and human-like.
+
+**Conclusion:** ASR combines acoustic and language information to recognize speech, while prosodic cues improve speech interpretation and naturalness.
+
+## PYQ 3 — December 2025 Q1(a), 1.5 marks
+**Question:** What are main steps involved in Automatic Speech Recognition (ASR) process? Explain with the block diagrams.
+
+### Answer (1.5 marks)
+
+The main steps of ASR are speech input, preprocessing, feature extraction, acoustic modelling, language modelling, decoding and text output.
+
+```text
+Speech → Preprocessing → Feature Extraction
+       → Acoustic/Language Models → Decoder → Text
+```
+
+ASR automatically converts spoken language into written text.
+
+## PYQ 4 — December 2025 Q1(b), 1.5 marks
+**Question:** What are the applications of ASR in today's scenario?
+
+### Answer (1.5 marks)
+
+ASR is used in voice assistants, voice typing, automatic subtitles, call-centre automation, voice search, meeting transcription and voice-controlled devices. It enables people to interact with computers through spoken language.
+
+## PYQ 5 — July 2025 Q1(a), marks unclear in scan
+**Question:** What are the issues Automatic Speech Recognition (ASR) based application?
+
+### Answer
+
+Major issues in ASR applications include background noise, different accents, speaker variability, fast or unclear speech, overlapping speakers, homophones, unknown vocabulary and poor audio quality. These problems can reduce recognition accuracy.
+
+## PYQ 6 — July 2025 Q1(b), 1.5 marks
+**Question:** What are the application areas of ASR?
+
+### Answer (1.5 marks)
+
+ASR is used in voice assistants, speech-to-text, automatic subtitles, call centres, voice search, medical dictation, meeting transcription and voice-controlled devices.
+
+## Related PYQ — December 2023 Q7(b)
+**Question:** Major challenges in ASR systems.
+
+### Answer (short note)
+
+The major challenges are background noise, speaker variability, accents, fast speech, homophones, unknown words, overlapping speakers and poor recording quality. These factors make it difficult to identify the correct spoken words and reduce system accuracy.
+
+## Exam-writing strategy
+
+- **1.5 marks:** Write definition or the exact requested list in 2–4 lines; draw a compact flow diagram if asked.
+- **10 marks:** Definition + seven steps + block diagram + prosody elements + impact + conclusion.
+- **15 marks:** Expand all seven steps, explain prosody with example, add impact on naturalness, applications and conclusion.
+
+## Common mistakes to avoid
+
+- ASR means Speech-to-Text; Text-to-Speech is speech synthesis (TTS).
+- Do not confuse acoustic modelling with language modelling: acoustic model handles sound patterns; language model helps predict word sequences.
+- Prosody includes pitch, stress, intonation, rhythm and pauses; it is not simply pronunciation.
+- Do not claim prosody alone guarantees recognition; it provides useful cues alongside acoustic and linguistic information.
+- Distinguish ASR challenges (noise, accents, variability) from ASR applications (voice typing, subtitles, assistants).
+
+## 30-second revision
+
+ASR = Speech → Text.
+- Steps: Speech → Preprocess → Features → Acoustic Model → Language Model → Decoder → Text.
+- Prosody = Pitch + Stress + Intonation + Rhythm + Pauses.
+- Challenges = Noise + Accent + Speaker variability + Fast speech + Homophones.
+- Applications = Assistants + Dictation + Subtitles + Call centres + Voice search.
