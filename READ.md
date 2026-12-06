@@ -246,3 +246,279 @@ HMM = hidden phonetic states + observable acoustic features + probabilities.
 - B = what observation a state can produce
 - Viterbi = finds the most likely hidden-state path
 - CAT = /K/ → /AE/ → /T/
+
+---
+
+# POS Tagging — Part-of-Speech Tagging
+## Speech and Natural Language Processing (PEC-CS-D-701)
+
+> **PYQ priority:** POS tagging occurs in all four supplied papers (December 2023, December 2024, December 2025 and July 2025). It is a high-priority revision topic, but this frequency does not guarantee it will appear in the next exam.
+
+## 1. Definition
+
+**Part-of-Speech (POS) tagging** is the NLP process of assigning a grammatical category or tag to each word in a sentence according to its role and context.
+
+Common tags/categories include noun, verb, adjective, adverb, pronoun, preposition, conjunction and determiner.
+
+**Exam-ready definition:** POS tagging identifies the grammatical role of each token in a sentence by considering the word and its surrounding context.
+
+## 2. Example
+
+Sentence: **The smart boy plays cricket.**
+
+| Word | POS category | Meaning / role |
+|---|---|---|
+| The | Determiner (DT) | Specifies the noun |
+| smart | Adjective (JJ) | Describes boy |
+| boy | Noun (NN) | Person |
+| plays | Verb (VBZ) | Action |
+| cricket | Noun (NN) | Object / thing |
+
+Another tagged example:
+
+**The boy eats an apple.**
+
+`The/DT boy/NN eats/VBZ an/DT apple/NN`
+
+Tags such as DT, NN and VBZ are commonly used in the Penn Treebank tagset.
+
+## 3. Important POS categories
+
+| Category | Function | Example |
+|---|---|---|
+| Noun (NN) | Names person, place, thing or idea | boy, Delhi, book |
+| Pronoun (PRP) | Replaces a noun | he, she, they |
+| Verb (VB) | Action or state | run, eat, is |
+| Adjective (JJ) | Describes a noun | smart, tall |
+| Adverb (RB) | Modifies verb/adjective/adverb | quickly, very |
+| Preposition (IN) | Shows relation | in, on, under |
+| Conjunction (CC) | Connects words/clauses | and, but |
+| Determiner (DT) | Specifies a noun | the, a, an |
+| Interjection (UH) | Expresses sudden feeling | wow, oh |
+
+## 4. How POS tagging is performed
+
+The standard high-level process is:
+
+1. **Tokenization:** Split the sentence into individual words/tokens.
+2. **Lexical analysis:** Identify possible grammatical categories for each word using a lexicon or learned patterns.
+3. **Context analysis:** Examine neighbouring words and sentence structure. Context matters because one word can have multiple roles.
+4. **Tag selection:** Choose the most appropriate POS tag for each token using rules, probabilities or a trained model.
+5. **Disambiguation / validation:** Resolve competing tags and check that the sequence is grammatically plausible.
+
+### Flow diagram
+
+```text
+Input Sentence
+     |
+     v
+Tokenization
+     |
+     v
+Lexical / Candidate Tag Analysis
+     |
+     v
+Context and Sentence Analysis
+     |
+     v
+Choose Best POS Tag
+     |
+     v
+Tagged Sentence
+```
+
+## 5. Why context is important: ambiguity
+
+A word can have more than one grammatical role.
+
+| Sentence | Word | Correct role |
+|---|---|---|
+| I read a **book**. | book | Noun |
+| **Book** a ticket. | Book | Verb |
+| He runs **fast**. | fast | Adverb |
+| It is a **fast** car. | fast | Adjective |
+
+Therefore, POS tagging is not merely looking up a word in a dictionary; the tagger must consider its context.
+
+## 6. Main approaches / methods
+
+### A. Rule-based tagging
+Uses hand-written grammatical and lexical rules. For example, a rule may identify a word following a determiner as a likely noun, while allowing exceptions.
+
+**Pros:** Rules are interpretable and can encode linguistic knowledge.  
+**Limitations:** Building and maintaining many rules is difficult; exceptions and ambiguity are challenging.
+
+### B. Statistical tagging
+Uses probabilities learned from tagged corpora. It selects tags that are likely given observed words and context.
+
+**Pros:** Can learn patterns from real language data.  
+**Limitations:** Quality depends on training data and may struggle with unseen words or domains.
+
+### C. Machine-learning / neural tagging
+Trains models on labelled sentences to predict tags from words and context. Modern neural systems can use broader context than simple local rules.
+
+**Pros:** Learns complex contextual patterns.  
+**Limitations:** Needs suitable labelled data and computational resources; errors can occur on unfamiliar text.
+
+### D. HMM-based POS tagging
+An HMM can model a sequence of POS tags as hidden states and words as observations. The tagger estimates the most likely tag sequence for the sentence, often using Viterbi decoding.
+
+**Remember:** In HMM-based POS tagging, tags are hidden states and observed words are emissions. This is distinct from the speech-recognition example where phonetic states and acoustic features are used.
+
+## 7. Significance / applications of POS tagging in NLP
+
+1. **Syntactic analysis:** Helps identify sentence structure and grammatical relationships.
+2. **Parsing:** Provides useful grammatical information for building parse trees.
+3. **Machine translation:** Helps a translation system interpret grammatical roles and word order.
+4. **Information extraction:** Supports identifying entities and relationships in text.
+5. **Text-to-speech:** Helps determine pronunciation and grammatical forms in context.
+6. **Linguistic analysis:** Supports corpus analysis, grammar checking and downstream NLP tasks.
+
+## 8. Advantages
+
+- Adds grammatical information to plain text.
+- Helps resolve some word-category ambiguities using context.
+- Serves as a useful preprocessing step for many NLP pipelines.
+- Makes syntactic parsing and language analysis more effective.
+
+## 9. Limitations
+
+- **Ambiguity:** A word may belong to different categories in different contexts.
+- **Unknown words:** New names, slang or technical terms may be difficult to tag.
+- **Domain variation:** Tags/patterns learned from one type of text may not transfer perfectly.
+- **Errors propagate:** Incorrect tags can affect later parsing or NLP stages.
+
+---
+
+# POS Tagging PYQ Answers
+
+## PYQ 1 — December 2023 Q5(a), 5 marks
+**Question:** Explain the concept of part-of-speech tagging in NLP. How is POS tagging useful in syntactic analysis?
+
+### Answer (5 marks)
+
+Part-of-Speech (POS) tagging is the process of assigning a grammatical category to every word in a sentence based on its role and context. Common categories include noun, verb, adjective, adverb, pronoun, preposition and determiner.
+
+**Example:** In “The smart boy plays cricket”:
+- The — determiner
+- smart — adjective
+- boy — noun
+- plays — verb
+- cricket — noun
+
+**Use in syntactic analysis:** POS tags identify the grammatical roles of words. They help a parser determine likely sentence structure, distinguish nouns from verbs, and establish relationships between words. This makes syntactic analysis and parse-tree construction easier.
+
+**Conclusion:** POS tagging converts plain text into grammatically labelled tokens and provides useful input for syntactic analysis.
+
+## PYQ 2 — December 2024 Q2(b), 5 marks
+**Question:** Explain the concept of Part-of-Speech (POS) tagging and its significance in NLP.
+
+### Answer (5 marks)
+
+POS tagging assigns a grammatical label to each word in a sentence according to its function and context. Labels include noun, verb, adjective, adverb, pronoun and preposition.
+
+For example, **“She quickly reads books”** can be tagged as:
+- She — pronoun
+- quickly — adverb
+- reads — verb
+- books — noun
+
+**Significance:**
+1. Helps identify grammatical roles.
+2. Supports syntactic parsing.
+3. Improves context-sensitive language analysis.
+4. Supports applications such as machine translation and information extraction.
+5. Serves as a useful stage in NLP pipelines.
+
+Thus, POS tagging provides grammatical information that helps downstream NLP systems process text.
+
+## PYQ 3 — December 2025 Q2(b), 8 marks
+**Question:** Explain, how Part-of-Speech tagging is performed?
+
+### Answer (8 marks)
+
+POS tagging is the process of assigning grammatical tags to words based on their meaning, grammatical function and context.
+
+**Steps involved:**
+
+1. **Tokenization:** Split the sentence into words. Example: “The boy eats an apple” → The, boy, eats, an, apple.
+2. **Lexical analysis:** Find possible grammatical categories for each token.
+3. **Context analysis:** Examine neighbouring words and sentence structure.
+4. **Tag assignment:** Select the most appropriate tag using linguistic rules or a trained statistical/ML model.
+5. **Disambiguation:** Resolve cases where a word can have more than one tag.
+6. **Output:** Produce the sentence with POS labels.
+
+**Example:**
+
+| Token | Tag |
+|---|---|
+| The | DT |
+| boy | NN |
+| eats | VBZ |
+| an | DT |
+| apple | NN |
+
+Tagged output: `The/DT boy/NN eats/VBZ an/DT apple/NN`
+
+**Methods:** Rule-based, statistical, HMM-based and machine-learning/neural approaches are used for POS tagging.
+
+**Applications:** POS tagging supports parsing, syntactic analysis, machine translation and information extraction.
+
+**Conclusion:** POS tagging adds grammatical labels to tokens, enabling NLP systems to interpret sentence structure more effectively.
+
+## PYQ 4 — July 2025 Q2(b), 8 marks
+**Question:** Explain how Part-of-Speech tagging is performed.
+
+### Answer (8 marks)
+
+The same core answer as December 2025 applies. In the exam, write the definition, numbered process, tagged example, methods and applications:
+
+1. Tokenize the input sentence.
+2. Identify possible tags for each word.
+3. Use context and grammatical rules.
+4. Select the best tag using a rule-based or learned tagger.
+5. Resolve ambiguity.
+6. Output the tagged sentence.
+
+Example: `The/DT boy/NN eats/VBZ an/DT apple/NN`.
+
+Mention rule-based, statistical, HMM and machine-learning approaches, and conclude that POS tagging provides grammatical information for parsing and other NLP tasks.
+
+---
+
+## Exam answer-writing strategy
+
+### 5 marks: D → E → S → C
+- **D**efinition
+- **E**xample with 3–5 tags
+- **S**ignificance / syntactic analysis
+- **C**onclusion
+
+### 8 marks: D → S → E → M → A → C
+- Definition
+- Steps / process
+- Example table or tagged sentence
+- Methods
+- Applications
+- Conclusion
+
+This is a suggested answer structure, not an official marking scheme.
+
+## Common mistakes to avoid
+
+- Do not assign a word's tag without considering context.
+- Do not confuse POS tagging with tokenization: tokenization splits words; tagging labels them.
+- Do not confuse POS tagging with parsing: tagging labels individual tokens; parsing analyses structure/relationships.
+- In an 8-mark answer, include a clear process and example, not only a list of tag names.
+- HMM is one possible tagging approach, not the only POS tagging method.
+
+## 30-second revision
+
+**POS = word + grammatical role + context.**
+
+Steps: **Tokenize → Candidate tags → Context → Select tag → Check/output.**
+
+Trick: **“Sentence todo, words samjho, context dekho, tag lagao.”**
+
+- 5 marks: Definition + example + usefulness + conclusion.
+- 8 marks: Definition + steps + example + methods + applications + conclusion.
