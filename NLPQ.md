@@ -157,7 +157,9 @@ Define ambiguous grammars and explain the challenges faced due to this while pro
 
 ## 3. December 2025
 
-**Instructions:** Part A: compulsory, all questions in short (1.5 marks each). Part B: answer any four questions in detail. Different sub-parts of a question are to be attempted adjacent to each other.
+**Paper details verified from the newly uploaded original scan:** B.Tech (CE(DS)/AIML), Seventh Semester; Speech and Natural Language Processing (PEC-CS-D-701); Maximum Marks: 75; Time: 3 Hours.
+
+**Instructions:** It is compulsory to answer all the questions (1.5 marks each) of Part A in short. Answer any four questions from Part B in detail. Different sub-parts of a question are to be attempted adjacent to each other.
 
 ### Part A — Q1 (1.5 marks each)
 
@@ -173,8 +175,7 @@ Define ambiguous grammars and explain the challenges faced due to this while pro
 
 (f) What is Morphology? **(1.5)**
 
-(g) How to out of top down and bottom up parsing which parsing scheme is better and why? **(1.5)**  
-*Note: The printed/OCR wording in this line is damaged; it appears to ask which of top-down and bottom-up parsing is better and why. “How to out of” is not confidently readable.*
+(g) How to out of top down and bottom up parsing which parsing scheme is better and why? **(1.5)**
 
 (h) How to handle a Left-recursive grammar? **(1.5)**
 
@@ -186,28 +187,15 @@ Define ambiguous grammars and explain the challenges faced due to this while pro
 - A → c
 - C → null
 
-*Note: The symbol/production in this grammar is faint in the scan; the transcription above follows the most legible OCR reading.*
-
 (j) What are different semantic roles? **(1.5)**
 
 ### Part B
 
 **Q2**
 
-(a) Check whether we can generate the statement **aadabcce** using grammar below or not. **(7)**
+(a) Check whether we can generate the statement **aadabccc** using grammar S → ADabC, A → aA, D → d, A → null, C → Cc, C → null, D → null or not. **(7)**
 
-Grammar as read from scan:
-- S → ADabC
-- A → aA
-- D → d
-- A → null
-- C → Cc
-- C → null
-- D → null
-
-*Note: The production order and the string are OCR-read; verify against the original scan if using this grammar for a formal derivation.*
-
-(b) Explain, how Part-of-Speech tagging is performed. **(8)**
+(b) Explain, how Part-of-Speech tagging is performed? **(8)**
 
 **Q3**
 
@@ -229,6 +217,8 @@ Explain the working of CKY parser by taking suitable example. **(15)**
 
 (iii) Either you start your own work or join some company for initial exposure.
 
+(b) Explain, how we perform discourse analysis? **(7)**
+
 **Q6**
 
 (a) Explain, how graph models are used to perform semantic analysis? **(8)**
@@ -240,8 +230,6 @@ Explain the working of CKY parser by taking suitable example. **(15)**
 (a) Explain, in brief, how Hidden Markov Model is applied. **(10)**
 
 (b) Give at least five examples where NLP is being used commercially. **(5)**
-
----
 
 ## 4. July 2025
 
@@ -339,11 +327,11 @@ The following are recurring themes/questions found by comparing only the four su
 | Ambiguity in natural language / ambiguous grammars | December 2023 Q2(b); December 2024 Q4; December 2025 Q1(c), Q1(e) |
 | Top-down and bottom-up parsing | December 2024 Q7(a); December 2025 Q1(g), Q3(b); July 2025 Q1(g) |
 | Grammar type / formal grammar classification | December 2025 Q1(i); July 2025 Q1(i) |
-| Grammar derivation / checking whether a string is generated | December 2025 Q2(a); July 2025 Q2(a) |
+| Grammar derivation / checking whether a string is generated | December 2025 Q2(a); July 2025 Q2(a) |\n| Discourse analysis | December 2025 Q5(b) |
 
 ## Important transcription cautions
 
 1. The July 2025 Part A marks for Q1(a), Q1(c), Q1(e), and Q1(j) are OCR-read as 4.5, 2.5, 5, and 4.5 respectively. The paper's instruction line appears inconsistent with these values. They are preserved as read, not normalized.
 2. December 2023 Q1(i) appears as 1.25 in OCR, although the rest of Part A questions are 1.5 marks. The scan is unclear.
-3. Some grammar productions in December 2023 Q3(b), December 2025 Q1(i)/Q2(a), and July 2025 Q2(a) are faint or distorted. The transcription flags these rather than inventing missing symbols.
+3. The December 2025 paper was rechecked against the newly uploaded full scan (pages 1–4). Its question wording, marks, grammar productions and the previously omitted Q5(b) on discourse analysis have been updated from that scan. The July 2025 scan still has some unclear Part A marks as noted above.
 4. This file contains questions from the four uploaded PDFs only. It does not add questions from other years, websites, notes, or other repository folders.
