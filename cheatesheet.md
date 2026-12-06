@@ -266,3 +266,29 @@ POS tagging is the process of assigning grammatical tags to words according to t
 **10-mark answer order:** Definition → Top-down (definition/example/types/pros-cons) → Bottom-up (same) → table → conclusion.
 
 **1.5-mark ready line:** Top-down derives from start symbol to input; bottom-up reduces input tokens to start symbol.
+
+
+# Ambiguity in NLP — Quick Cheatsheet
+
+**Definition:** One word/phrase/sentence → multiple interpretations.
+
+**Types mnemonic: L-S-S-P-R-M**
+- **L**exical: word senses (bank)
+- **S**yntactic: structure/attachment (“man with telescope”)
+- **S**emantic: sentence meaning (every student read a book)
+- **P**ragmatic: speaker intent (“Can you open it?”)
+- **R**eferential: unclear pronoun (“Ali told Ahmed he…”)
+- **M**orphological: multiple word analyses
+
+**Resolution mnemonic: C-P-P-W-S-D-M**
+Context → POS → Parsing → WSD → Semantics → Discourse/Pragmatics → ML.
+
+**Problems:** wrong meaning, translation errors, poor ASR/chatbots/search, incorrect extraction, increased computation.
+
+**Impact:** disambiguation boosts accuracy and relevance; multiple candidates can cost time, so scoring/pruning helps.
+
+**7-mark answer order:** Definition → types/sources → examples → resolution → brief significance.
+
+**15-mark answer order:** Definition/ambiguous grammar → types → challenges → methods → example → accuracy/efficiency impact → conclusion.
+
+**1.5-mark ready:** Ambiguity means multiple possible meanings; resolve with context, parsing, WSD, semantic analysis and ML.
