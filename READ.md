@@ -742,3 +742,140 @@ Ambiguity occurs when a word, phrase or sentence has more than one possible mean
 
 ### Dec 2025 Q1(e) — 1.5 marks
 Ambiguity is resolved through contextual analysis, POS tagging, syntactic parsing, word-sense disambiguation, semantic/discourse analysis and statistical or machine-learning methods that choose the most appropriate interpretation.
+
+
+# RTN / ATN / Transition Networks — PYQ Notes
+## Speech and Natural Language Processing (PEC-CS-D-701)
+
+> **PYQ priority:** Transition Networks/RTN/ATN appeared directly in December 2023 (Q6(b), 5 marks), December 2024 (Q6(b), 10 marks), and July 2025 (Q5(a), 8 marks). Network Transition Grammar also appeared in December 2025 Q5(a), 8 marks. Frequency is based only on the four papers transcribed in NLPQ.md; it does not guarantee a future question.
+
+## 1. Transition Network (TN)
+
+A Transition Network is a graph-based representation of grammar used to recognize or parse sentences. It contains states (nodes), transitions (arcs), labels such as words or grammatical categories, a start state and one or more final/accepting states. The parser follows matching transitions while reading input; successful arrival at an accepting state after consuming the input indicates recognition.
+
+## 2. Recursive Transition Network (RTN)
+
+A Recursive Transition Network is an extension of a finite-state transition network that permits transitions to call subnetworks and supports recursion. Separate networks can represent grammatical constituents such as Sentence (S), Noun Phrase (NP) and Verb Phrase (VP).
+
+### Components
+- **States:** stages of processing.
+- **Transitions/arcs:** permitted movement between states.
+- **Labels:** words or grammatical categories to match.
+- **Start and final states:** entry and successful completion.
+- **Subnetwork calls:** invoke a network for a phrase; recursion supports nested structures.
+
+### Working
+1. Start at the sentence network's initial state.
+2. Match the input against labeled transitions.
+3. Call an NP or VP subnetwork when required.
+4. Return to the calling network after the subnetwork succeeds.
+5. Accept when the complete input is consumed and a final state is reached.
+
+### Example
+For “The boy eats an apple,” the sentence network can recognize NP (“The boy”) followed by VP (“eats an apple”). The NP and VP are handled by their own subnetworks, and the sentence network combines them.
+
+### Applications
+Syntactic parsing, grammar representation, sentence recognition, speech/language processing and representing recursive grammatical structures.
+
+## 3. Augmented Transition Network (ATN)
+
+An Augmented Transition Network is a more powerful form of RTN. Along with recursive subnetworks, it includes computational augmentations such as registers, tests, conditions and actions. These can store and check grammatical features during parsing.
+
+### Additional features
+- **Registers:** store information such as number, person or grammatical features.
+- **Tests/conditions:** verify whether a condition is satisfied before taking a transition.
+- **Actions:** update registers or perform processing when a transition is taken.
+- **Feature checks:** support constraints such as subject–verb agreement.
+
+### Example
+In “The boy eats,” an ATN can record that “boy” is singular and test whether the verb agrees. The network may reject or reconsider an incompatible verb form.
+
+## 4. RTN vs ATN
+
+| RTN | ATN |
+|---|---|
+| Recursive Transition Network | Augmented Transition Network |
+| Uses states, transitions and recursive subnetworks | Adds registers, tests, conditions and actions |
+| Represents recursive grammatical structures | Can check/store additional grammatical information |
+| Simpler network-based parser | More expressive, but more complex to design and run |
+
+**Memory line:** RTN = recursion/subnetworks; ATN = RTN + augmentation (registers, tests, actions).
+
+## 5. Advantages and limitations
+
+**Advantages:** modular grammar representation; supports recursive/nested phrases; makes grammatical structures explicit; ATN can check features and constraints.
+
+**Limitations:** large networks can become difficult to maintain; parsing may require significant computation; grammar design and ambiguity handling can be complex.
+
+---
+
+# RTN / ATN Exact PYQ Answers
+
+## PYQ 1 — December 2023 Q6(b), 5 marks
+**Question:** Explain the basic components and structure of a Recursive Transition Network? In what applications or domains are Recursive Transition Networks commonly employed?
+
+### Answer (5 marks)
+A Recursive Transition Network (RTN) is a graph-based grammar representation used in NLP for syntactic parsing and sentence recognition. It consists of states, transitions, labels, start and final states, and subnetworks.
+
+**Components:** States represent processing stages; transitions connect states; labels specify words or grammatical categories; start/final states mark the beginning and successful completion; subnetworks represent phrases such as NP and VP and may be called recursively.
+
+**Working:** The parser starts at the initial state, matches words with transition labels, calls appropriate phrase subnetworks, returns after successful recognition, and accepts the sentence when all input is consumed and a final state is reached.
+
+For “The boy eats an apple,” an S network calls an NP network for “The boy” and a VP network for “eats an apple.”
+
+**Applications:** natural-language syntactic parsing, grammar representation, sentence recognition and speech/language processing. RTN is useful because it represents recursive grammatical structures in a modular way.
+
+## PYQ 2 — December 2024 Q6(b), 10 marks
+**Question:** What are Augmented Transition Networks (ATN) and Recursive Transition Networks (RTN) and how are they used in natural language parsing?
+
+### Answer (10 marks)
+A Transition Network represents grammar as states and labeled transitions. RTN and ATN extend this basic representation for natural-language parsing.
+
+**RTN:** A Recursive Transition Network is a network that can call subnetworks and use recursion. Its components are states, labeled arcs, start/final states and phrase subnetworks. For example, a sentence network can call NP followed by VP. This modular structure recognizes nested and recursive grammatical constituents.
+
+**RTN parsing steps:** Start from the initial state; match input words against arcs; call NP/VP subnetworks as needed; return after successful subnetwork completion; accept if the complete sentence reaches a final state.
+
+**ATN:** An Augmented Transition Network extends RTN with registers, tests, conditions and actions. Registers store grammatical features; tests determine whether a transition is allowed; actions update stored information. This permits more sophisticated feature checking.
+
+**Example:** For “The boy eats,” ATN can store the singular feature of “boy” and test subject–verb agreement when processing “eats.”
+
+| RTN | ATN |
+|---|---|
+| Recursion and subnetworks | Recursion plus registers/tests/actions |
+| Basic recursive syntactic representation | More advanced grammatical constraints and feature checks |
+| Relatively simpler | More expressive and complex |
+
+**Applications:** syntactic parsing, grammar representation, sentence recognition, speech/language processing and grammatical feature checking. Both help represent sentence structure; ATN is useful when parsing requires additional conditions and stored information.
+
+**Conclusion:** RTN provides recursive modular parsing, while ATN augments it with computational features for richer linguistic analysis.
+
+## PYQ 3 — July 2025 Q5(a), 8 marks
+**Question:** Explain Recursive Transitional Network based parsing.
+
+### Answer (8 marks)
+Recursive Transition Network based parsing is a syntactic-analysis technique that represents grammar as interconnected states and labeled transitions. Each network can represent a grammatical unit such as a sentence, noun phrase or verb phrase. A network can call another network recursively, which allows nested grammatical structures to be handled.
+
+**Procedure:**
+1. Begin at the start state of the sentence network.
+2. Read the next input word or grammatical category.
+3. Follow a transition whose label matches the input.
+4. Call a phrase subnetwork, such as NP or VP, when required.
+5. Return to the calling network after successful subnetwork recognition.
+6. Continue until all words are processed.
+7. Accept the sentence if processing ends at a final state with the input consumed.
+
+**Example:** In “The boy eats an apple,” the sentence network invokes NP to recognize “The boy” and VP to recognize “eats an apple.” Successful recognition of both yields a sentence structure NP + VP.
+
+**Advantages:** modular grammar, recursive phrase support and clear representation of sentence structure. **Limitations:** complex networks may be difficult to maintain and parsing may be computationally costly.
+
+**Applications:** NLP syntactic parsing, sentence recognition, grammar modelling and speech/language systems.
+
+## Exam-writing structure
+- **5 marks:** definition + components + short working + example + applications.
+- **8 marks:** definition + network structure + numbered parsing procedure + example + advantages/limitations.
+- **10 marks:** explain RTN, ATN augmentation, working, example, comparison and applications.
+
+## Quick mistakes to avoid
+- RTN is not just a flat finite-state network: it supports recursive subnetwork calls.
+- ATN is an augmented RTN; explicitly mention registers, tests/conditions and actions.
+- Distinguish network parsing from a parse tree: network is the grammar/control representation; parsing uses it to recognize/analyze input.
