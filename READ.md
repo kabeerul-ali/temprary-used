@@ -689,3 +689,56 @@ Bottom-up parsing is generally more powerful because it can handle a wider range
 
 ### July 2025 Q1(g) — 1.5 marks
 Top-down parsing starts from the grammar’s start symbol and derives the sentence, building a parse tree root-to-leaf. Bottom-up parsing starts from input words and combines them until the start symbol is obtained, building leaves-to-root.
+
+
+# Ambiguity in NLP — Complete PYQ Notes
+
+## Definition
+Ambiguity occurs when a word, phrase or sentence has more than one possible meaning or interpretation. It makes it difficult for an NLP system to identify the intended meaning.
+
+Example: “I saw a man with a telescope.” It can mean the observer used a telescope or the man possessed one.
+
+## Sources / Types of Ambiguity
+
+1. **Lexical ambiguity:** A word has multiple meanings. Example: bank = financial institution or riverbank.
+2. **Syntactic/structural ambiguity:** A sentence has multiple grammatical structures. Example: “I saw a man with a telescope.” The PP may attach to the man or the seeing event.
+3. **Semantic ambiguity:** A sentence permits multiple meaning interpretations. Example: “Every student read a book” may mean one shared book or separate books.
+4. **Pragmatic ambiguity:** Intended meaning depends on situation or speaker intention. Example: “Can you open the window?” may ask about ability or make a request.
+5. **Referential ambiguity:** The referent of a pronoun is unclear. Example: “Ali told Ahmed that he was late.” He may refer to either person.
+6. **Morphological ambiguity:** A word admits more than one morphological or grammatical analysis.
+
+## Challenges
+- Wrong interpretation and reduced language-understanding accuracy.
+- Incorrect machine translation and speech recognition output.
+- Irrelevant search results and chatbot responses.
+- Incorrect entities/relations in information extraction.
+- More candidate analyses increase computation and memory needs.
+
+## Ambiguity Resolution Methods
+1. Contextual analysis: inspect surrounding words.
+2. POS tagging: determine grammatical categories.
+3. Syntactic parsing: identify likely sentence structure.
+4. Word Sense Disambiguation (WSD): select intended word meaning.
+5. Semantic analysis: use meaning and semantic roles.
+6. Discourse analysis: use neighboring sentences and prior references.
+7. Pragmatic analysis: use speaker intention, situation and world knowledge.
+8. Statistical/ML methods: rank possible readings using probabilities or contextual models.
+
+Example: “Ram deposited money in the bank.” The words deposited money favor the financial-institution sense.
+
+## Impact of Resolution
+Correct disambiguation improves sentence understanding, translation, question answering, search relevance, chatbot responses and information extraction. Considering many interpretations can increase processing cost; contextual scoring and pruning can improve efficiency.
+
+## PYQ Answers
+
+### Dec 2023 Q2(b) — 7 marks: Sources of ambiguity
+Ambiguity is when a linguistic expression has more than one interpretation. Its main sources are lexical ambiguity (bank), syntactic ambiguity (attachment in “I saw a man with a telescope”), semantic ambiguity (multiple readings of “Every student read a book”), pragmatic ambiguity (Can you open the window?), referential ambiguity (unclear pronoun antecedent) and morphological ambiguity (multiple word analyses). It can be resolved using context, POS tagging, parsing, WSD, semantic/discourse/pragmatic analysis and ML techniques. Resolving ambiguity is essential for accurate NLP applications.
+
+### Dec 2024 Q4 — 15 marks: Ambiguous grammars, challenges, resolution and impact
+An ambiguous grammar is one that can generate at least one string with more than one distinct parse tree or derivation. Natural-language ambiguity may be lexical, syntactic, semantic, pragmatic or referential. It causes incorrect interpretation, translation errors, poor speech recognition, irrelevant retrieval, chatbot misunderstandings and incorrect information extraction. Multiple candidate parses also increase time and memory requirements. Resolution methods include contextual analysis, POS tagging, syntactic parsing, WSD, semantic analysis, discourse/pragmatic reasoning and statistical or ML models that rank interpretations. For example, “Ram deposited money in the bank” selects the financial meaning of bank from context. Disambiguation improves accuracy and relevance across NLP tasks, although exploring many alternatives can add computation; efficient scoring and pruning help. Thus ambiguity resolution is crucial for robust language understanding.
+
+### Dec 2025 Q1(c) — 1.5 marks
+Ambiguity occurs when a word, phrase or sentence has more than one possible meaning. It makes NLP systems unable to identify intended meaning confidently. Example: bank can mean a financial institution or riverbank.
+
+### Dec 2025 Q1(e) — 1.5 marks
+Ambiguity is resolved through contextual analysis, POS tagging, syntactic parsing, word-sense disambiguation, semantic/discourse analysis and statistical or machine-learning methods that choose the most appropriate interpretation.
