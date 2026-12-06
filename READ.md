@@ -600,3 +600,92 @@ For “Sara gave Ali a book,” nodes are Sara, Give, Ali and Book; relations id
 
 ## Exam memory structure
 **Definition → G=(V,E) → Example → Steps → Optimization → Uses → Limitation.**
+
+
+# Parsing — Top-Down and Bottom-Up (PYQ Answers)
+
+## Parsing: Definition
+Parsing is the process of analyzing the grammatical structure of a sentence according to grammar rules and constructing a parse tree.
+
+## Top-Down Parsing
+Top-down parsing begins with the start symbol and applies production rules to derive the input sentence. It builds the parse tree from root to leaves.
+
+**Direction:** Start symbol → Input sentence.
+
+Example grammar:
+- S → NP VP
+- NP → Det N
+- VP → V
+- Det → The; N → boy; V → runs
+
+Sentence: “The boy runs”
+
+Derivation:
+S → NP VP → Det N VP → The boy VP → The boy V → The boy runs
+
+**Types:** Recursive Descent, Predictive (LL) parsing.
+
+**Advantages:** Simple, easy to implement and debug; predictive parsing can be efficient.
+
+**Disadvantages:** Left recursion causes infinite recursion unless removed; may need backtracking; cannot handle every CFG.
+
+## Bottom-Up Parsing
+Bottom-up parsing starts with input words and combines them using grammar rules until the start symbol is reached. It builds the parse tree from leaves to root.
+
+**Direction:** Input sentence → Start symbol.
+
+Example grammar:
+- S → NP V
+- NP → Det N
+- Det → The; N → boy; V → runs
+
+Sentence: “The boy runs”
+
+Reduction:
+The boy runs → Det N V → NP V → S
+
+**Types:** Shift-Reduce, LR, SLR, CLR, LALR.
+
+**Advantages:** Handles left-recursive grammars; powerful and can cover a wider range of CFGs.
+
+**Disadvantages:** Parsing tables and implementation are more complex; shift-reduce or reduce-reduce conflicts may occur.
+
+## Top-Down vs Bottom-Up Comparison
+
+| Top-Down | Bottom-Up |
+|---|---|
+| Starts at start symbol | Starts at input words |
+| Root-to-leaf tree | Leaf-to-root tree |
+| Leftmost derivation | Reverse of rightmost derivation |
+| Generally simpler | Generally more powerful |
+| Left recursion must be eliminated | Can handle left recursion |
+| May backtrack | Uses shift/reduce operations |
+| Recursive Descent / LL | Shift-Reduce / LR |
+
+## Which is better?
+Bottom-up parsing is generally more powerful because it handles a wider range of context-free grammars, including left-recursive grammars. Top-down parsing is simpler and easier to implement. The better choice depends on grammar complexity and application requirements.
+
+## Left Recursion and Elimination
+A grammar is left-recursive if a nonterminal derives a string beginning with itself, e.g. A → Aα | β. It may cause infinite recursion in top-down parsers.
+
+Example:
+- Original: E → E + T | T
+- After elimination: E → T E′; E′ → + T E′ | ε
+
+## Exact PYQ-ready answers
+
+### Dec 2024 Q7(a) — 10 marks
+Parsing analyzes a sentence according to grammar and builds a parse tree. Top-down parsing starts from the start symbol and derives the sentence, constructing the tree root-to-leaf. For “The boy runs,” using S→NP VP, NP→Det N, VP→V, Det→The, N→boy and V→runs, derivation is S→NP VP→Det N VP→The boy VP→The boy V→The boy runs. Recursive Descent and LL are top-down methods. It is simple but struggles with left recursion and may backtrack.
+
+Bottom-up parsing starts from input words and reduces them to the start symbol, building leaves-to-root. With S→NP V and NP→Det N, “The boy runs” reduces Det N V→NP V→S. Shift-Reduce and LR family are bottom-up methods. It handles left recursion and is powerful, but tables and implementation are complex and conflicts may occur. Top-down is simpler; bottom-up is generally more powerful and suitable for complex grammars.
+
+### Dec 2025 Q3(b) — 9 marks
+Top-down parsing begins at the start symbol and applies productions until it derives the input, building root-to-leaf structure. Recursive Descent and Predictive/LL parsers are examples. It is simple but cannot directly handle left recursion and may backtrack.
+
+Bottom-up parsing begins with input tokens and repeatedly combines/reduces them until the start symbol is reached, building leaves-to-root. Shift-Reduce and LR parsers are examples. It handles left recursion and is more powerful, but parsing tables and conflict handling make it more complex.
+
+### Dec 2025 Q1(g) — 1.5 marks
+Bottom-up parsing is generally more powerful because it can handle a wider range of CFGs, including left-recursive grammars. Top-down parsing is simpler and easier to implement; the choice depends on grammar and application.
+
+### July 2025 Q1(g) — 1.5 marks
+Top-down parsing starts from the grammar’s start symbol and derives the sentence, building a parse tree root-to-leaf. Bottom-up parsing starts from input words and combines them until the start symbol is obtained, building leaves-to-root.
