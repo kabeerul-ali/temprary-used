@@ -1179,3 +1179,155 @@ ASR = Speech → Text.
 - Prosody = Pitch + Stress + Intonation + Rhythm + Pauses.
 - Challenges = Noise + Accent + Speaker variability + Fast speech + Homophones.
 - Applications = Assistants + Dictation + Subtitles + Call centres + Voice search.
+
+
+---
+
+# NLP Phases / Language Processing
+## Speech and Natural Language Processing (PEC-CS-D-701)
+
+> **PYQ frequency:** This topic was asked directly in two of the four supplied papers: December 2023 Q2(a), 8 marks, and December 2025 Q6(b), 7 marks. Prepare the five phases with examples. Frequency is based only on the supplied papers and is not a guarantee.
+
+## 1. Introduction
+
+**Natural Language Processing (NLP)** is a branch of Artificial Intelligence that enables computers to understand, interpret, analyse and process human languages.
+
+NLP handles language through a series of phases, moving from individual words to sentence structure, meaning and context.
+
+## 2. Five major phases of NLP
+
+### 1. Morphological and Lexical Analysis
+- Studies the internal structure of words and identifies their lexical information.
+- Finds roots, prefixes, suffixes and grammatical categories.
+- Example: `playing = play + ing`.
+
+### 2. Syntactic Analysis
+- Checks the grammatical structure of a sentence.
+- Identifies relationships between words using grammar and parsing.
+- Example: “Ram eats an apple.” can be analysed as Subject + Verb + Object.
+
+### 3. Semantic Analysis
+- Determines the meaning of words and sentences.
+- Checks how words combine to form a meaningful interpretation.
+- Example: “The boy is eating food” expresses an understandable event.
+
+### 4. Discourse Integration
+- Connects the meaning of one sentence with other sentences in a text or conversation.
+- Uses surrounding sentences to resolve references and maintain context.
+- Example: “Ram has a dog. It is black.” Here, “It” refers to the dog.
+
+### 5. Pragmatic Analysis
+- Understands the speaker’s intended meaning using situation, context and real-world knowledge.
+- Goes beyond the literal meaning of a sentence.
+- Example: “Can you open the door?” is usually a polite request, not just a question about ability.
+
+## 3. Overall flow
+
+```text
+Input Text
+   |
+   v
+Morphological and Lexical Analysis
+   |
+   v
+Syntactic Analysis
+   |
+   v
+Semantic Analysis
+   |
+   v
+Discourse Integration
+   |
+   v
+Pragmatic Analysis
+   |
+   v
+Contextually Interpreted Meaning
+```
+
+## 4. Example showing all five phases
+
+Sentence: **“Can you open the window?”**
+
+1. **Morphological/Lexical:** Identifies the words and their lexical categories.
+2. **Syntactic:** Analyses the grammatical arrangement as a question.
+3. **Semantic:** Understands the literal meaning: asking whether someone is able to open the window.
+4. **Discourse:** Uses the previous conversation to understand which window is being discussed.
+5. **Pragmatic:** Understands that the speaker most likely intends to request that the window be opened.
+
+## 5. Importance of NLP phases
+
+- They help computers process language systematically.
+- They identify word structure and grammatical relationships.
+- They help determine literal and contextual meaning.
+- They support reference resolution across sentences.
+- They help systems understand the speaker’s intention.
+- They are useful in machine translation, chatbots, search engines, question answering and information extraction.
+
+---
+
+# NLP Phases — Exact PYQ Answers
+
+## PYQ 1 — December 2023 Q2(a), 8 marks
+
+**Question:** List and explain different phases of analysis in Natural Language Processing with an example for each.
+
+### Answer (8 marks)
+
+Natural Language Processing (NLP) is a branch of Artificial Intelligence that enables computers to understand, interpret and process human languages. The major phases of NLP are:
+
+**1. Morphological and Lexical Analysis:** It analyses the internal structure of words and identifies roots, prefixes, suffixes and lexical categories. Example: “playing” = “play” + “ing”.
+
+**2. Syntactic Analysis:** It analyses the grammatical structure of a sentence and identifies relationships between words. Example: “Ram eats an apple” follows Subject + Verb + Object structure.
+
+**3. Semantic Analysis:** It determines the actual meaning of words and sentences. Example: It interprets “The boy is eating food” as a meaningful event.
+
+**4. Discourse Integration:** It analyses the relationship between multiple sentences and maintains context. Example: “Ram has a dog. It is black.” Here, “It” refers to the dog.
+
+**5. Pragmatic Analysis:** It understands the intended meaning of a sentence according to the situation and real-world context. Example: “Can you open the door?” is understood as a request.
+
+**Conclusion:** These five phases work together to help computers understand human language at word, sentence and context levels.
+
+## PYQ 2 — December 2025 Q6(b), 7 marks
+
+**Question:** What are the various phases in handling natural languages?
+
+### Answer (7 marks)
+
+Natural Language Processing handles human language through a sequence of five major phases:
+
+1. **Morphological and Lexical Analysis:** Identifies words, roots, prefixes, suffixes and grammatical categories.
+2. **Syntactic Analysis:** Checks sentence grammar and determines relationships between words using parsing.
+3. **Semantic Analysis:** Determines the meaning of words and sentences.
+4. **Discourse Integration:** Connects sentences and identifies references using previous context.
+5. **Pragmatic Analysis:** Understands the speaker’s actual intention using situation and background knowledge.
+
+**Example:** In “Can you open the window?”, lexical analysis identifies words, syntactic analysis checks the question structure, semantic analysis understands its literal meaning, discourse uses the previous conversation, and pragmatic analysis interprets it as a request.
+
+**Conclusion:** These phases help NLP systems understand language from individual words to the intended meaning in context.
+
+## 6. Exam-writing strategy
+
+- **7 marks:** Definition + five phases with 1–2 lines each + one combined example + conclusion.
+- **8 marks:** Definition + all five phases with individual examples + conclusion. Draw the flow diagram if time permits.
+
+## 7. Common mistakes to avoid
+
+- Do not confuse **semantics** (meaning) with **pragmatics** (intended meaning in context).
+- Do not confuse **discourse integration** (connections across sentences) with syntactic analysis (grammar within a sentence).
+- Write all five phases in the correct order.
+- Include examples, especially in the 8-mark question.
+
+## 8. 30-second revision
+
+**Order:** Morphological/Lexical → Syntactic → Semantic → Discourse → Pragmatic.
+
+**Mnemonic:** **M-S-S-D-P** — “My Smart Sister Does Programming”.
+
+- Morphological/Lexical = Word structure
+- Syntactic = Grammar
+- Semantic = Meaning
+- Discourse = Sentence connection
+- Pragmatic = Speaker intention
+
+**One-line memory:** Words → Grammar → Meaning → Context across sentences → Intention.
