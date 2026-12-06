@@ -221,3 +221,29 @@ Sentence: **The boy eats an apple.**
 POS tagging is the process of assigning grammatical tags to words according to their role and context. It first tokenizes a sentence, identifies possible tags, analyses neighbouring words and grammar, selects the most suitable tag, and resolves ambiguity. For example, “The/DT boy/NN eats/VBZ an/DT apple/NN.” POS tagging may be rule-based, statistical, HMM-based or machine-learning-based. It supports syntactic parsing, machine translation, information extraction and other NLP applications.
 
 **Final memory line:** “Word ka role context se decide; tokenize, context, tag, verify.”
+
+
+# Graph Models / Semantic Analysis — Quick Cheatsheet
+
+**Graph:** G=(V,E); V = nodes (entities/concepts/events), E = semantic relations.
+
+**Example:** “Ram eats an apple” → Ram—Agent→Eats—Object→Apple.
+
+**Steps mnemonic: I-N-E-R-C-O**
+- **I**nput sentence
+- **N**otice entities/actions
+- **E**stablish nodes
+- **R**elate nodes with labeled edges
+- **C**ontext/disambiguate; optimize best-fit interpretation
+- **O**utput structured meaning
+
+**Optimization:** choose the most contextually and semantically coherent candidate graph; scoring may use rules, probabilities or learned models (system-dependent).
+
+**Uses:** semantic roles, ambiguity resolution, knowledge representation, QA, information extraction, search, MT.
+
+**Pros:** explicit relations, structured meaning, supports reasoning.
+**Cons:** ambiguity, graph complexity, needs accurate entity/relation extraction.
+
+**7/8/10-mark order:** Definition → G=(V,E) → labeled example → analysis steps → optimization → applications → limitation/conclusion.
+
+**One-line trick:** “Nodes name things; edges explain relations; context chooses meaning.”
