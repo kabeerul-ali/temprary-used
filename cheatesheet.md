@@ -372,3 +372,67 @@ Extra examples: search engines/query understanding, speech-to-text, transcriptio
 NLP is an AI technology that enables computers to process and understand human language. Its commercial uses include chatbots for customer support, machine translation, voice assistants, spam detection, sentiment analysis, search engines, speech-to-text and information extraction. In speech-recognition systems it supports voice commands, call-centre automation, dictation, voice search and transcription. These applications improve automation, communication and customer experience.
 
 **Memory line:** “NLP sells through chat, translate, voice, filter, opinion and extract.”
+
+
+# Automatic Speech Recognition (ASR) — Quick Cheatsheet
+
+**PYQ priority:** Dec 2023 Q4 (15 marks); Dec 2024 Q2(a) (10 marks); Dec 2025 Q1(a), Q1(b); July 2025 Q1(a), Q1(b). Also Dec 2023 Q7(b) on ASR challenges. High priority based on supplied papers, not a guarantee.
+
+## One-line definition
+**ASR = Automatic Speech Recognition; converts human Speech → Text.**
+
+## ASR steps — “S-P-F-A-L-D-T”
+1. **S**peech input — microphone records voice.
+2. **P**reprocessing — prepare audio / reduce noise.
+3. **F**eature extraction — extract acoustic features.
+4. **A**coustic model — relate features to speech sounds/phonemes.
+5. **L**anguage model — predict likely word sequence using context.
+6. **D**ecoder — select most probable sequence.
+7. **T**ext output — recognized words appear as text.
+
+**Block diagram:**
+
+```text
+Speech → Preprocess → Features → Acoustic Model
+       → Language Model → Decoder → Text
+```
+
+## Prosody — “P-S-I-R-P”
+- **P**itch — high/low voice.
+- **S**tress — emphasis on a word/syllable.
+- **I**ntonation — rising/falling voice.
+- **R**hythm — timing/flow.
+- **P**auses — breaks in speech.
+
+**Importance:** distinguishes questions/statements, shows emphasis and intention, helps sentence boundaries; suitable prosody makes synthesized speech natural.
+
+Example: “You are coming.” vs “You are coming?” — intonation changes the function.
+
+## ASR challenges — “N-A-S-F-H-O-Q”
+- **N**oise/background sounds
+- **A**ccents/dialects
+- **S**peaker variability
+- **F**ast or unclear speech
+- **H**omophones (right/write)
+- **O**verlapping speakers
+- **Q**uality of audio / unknown vocabulary
+
+## Applications
+Voice assistants, voice typing, automatic subtitles, call centres/IVR, voice search, meeting transcription, medical dictation, smart devices.
+
+## ASR vs TTS
+- **ASR:** Speech → Text (voice typing).
+- **TTS:** Text → Speech (computer reads text aloud).
+
+## 15-mark answer order
+Definition → 7 steps → block diagram → prosody definition/elements → naturalness impact → applications → conclusion.
+
+## 10-mark answer order
+Definition → steps → diagram → prosody + importance → conclusion.
+
+## 1.5-mark ready answers
+- **Steps:** Speech input, preprocessing, feature extraction, acoustic model, language model, decoding, text output.
+- **Applications:** Voice assistants, dictation, subtitles, call centres, voice search and transcription.
+- **Issues:** Noise, accents, speaker variability, fast speech, homophones, overlapping speech and poor audio quality.
+
+**Final memory line:** “ASR sunta hai aur text banata hai; prosody pitch-stress-intonation-rhythm-pauses batati hai.”
