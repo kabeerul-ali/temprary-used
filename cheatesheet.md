@@ -436,3 +436,61 @@ Definition → steps → diagram → prosody + importance → conclusion.
 - **Issues:** Noise, accents, speaker variability, fast speech, homophones, overlapping speech and poor audio quality.
 
 **Final memory line:** “ASR sunta hai aur text banata hai; prosody pitch-stress-intonation-rhythm-pauses batati hai.”
+
+
+---
+
+# NLP Phases / Language Processing — Quick Cheatsheet
+
+**PYQs:** Dec 2023 Q2(a), 8 marks; Dec 2025 Q6(b), 7 marks. Asked directly in 2/4 supplied papers.
+
+## Five phases — “M-S-S-D-P”
+Mnemonic: **My Smart Sister Does Programming**
+
+1. **M — Morphological & Lexical:** Word structure; root, prefix, suffix. Example: playing = play + ing.
+2. **S — Syntactic:** Sentence grammar / structure. Example: Subject + Verb + Object.
+3. **S — Semantic:** Literal meaning of words/sentence.
+4. **D — Discourse:** Connects sentences and resolves references. Example: “Ram has a dog. It is black.” It = dog.
+5. **P — Pragmatic:** Speaker's intended meaning using situation. Example: “Can you open the door?” = request.
+
+## Flow diagram
+
+```text
+Input
+  ↓
+Morphological / Lexical
+  ↓
+Syntactic
+  ↓
+Semantic
+  ↓
+Discourse
+  ↓
+Pragmatic
+  ↓
+Contextual Meaning
+```
+
+## Important differences
+
+- **Syntax:** Grammar / sentence structure.
+- **Semantics:** Literal meaning.
+- **Discourse:** Relationship between multiple sentences.
+- **Pragmatics:** Intended meaning in real situation.
+
+## Exact PYQ answer plan
+
+- **Dec 2023 Q2(a), 8 marks:** Definition + five phases, each with explanation and example + conclusion.
+- **Dec 2025 Q6(b), 7 marks:** Definition + five phases in 1–2 lines each + one combined example + conclusion.
+
+## Combined example: “Can you open the window?”
+
+- Lexical: identify words/categories.
+- Syntactic: identify question structure.
+- Semantic: literal ability to open the window.
+- Discourse: use earlier conversation to identify which window.
+- Pragmatic: understand it as a request.
+
+**Last-minute line:** Word structure → Grammar → Meaning → Sentence context → Speaker intention.
+
+**Common trap:** Semantic = what the sentence literally means; Pragmatic = what the speaker actually intends.
