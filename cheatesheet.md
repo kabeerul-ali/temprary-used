@@ -494,3 +494,103 @@ Contextual Meaning
 **Last-minute line:** Word structure → Grammar → Meaning → Sentence context → Speaker intention.
 
 **Common trap:** Semantic = what the sentence literally means; Pragmatic = what the speaker actually intends.
+
+
+---
+
+# LAST-MINUTE MASTER REVISION — ALL CURRENT CHEATSHEET TOPICS
+
+> Rapid recall sheet: use mnemonics to trigger the full answer. In exam, expand each cue into definition + explanation + example + application/conclusion. These are revision aids, not guaranteed questions.
+
+## 1) HMM — “CAT sounds hidden; features observed”
+- HMM = probabilistic model for hidden state sequence from observations.
+- **λ=(A,B,π):** A transition, B emission, π initial.
+- Hidden = phonemes/states; observed = acoustic feature vectors.
+- **Flow:** Speech → preprocessing → features → HMM → Viterbi → text.
+- Viterbi finds best path; it is a decoder, not HMM itself.
+- CAT example: /K/ /AE/ /T/ hidden states, audio features observed.
+
+## 2) POS — “Tokenize → Context → Tag”
+- Assign grammatical category to each token based on role/context.
+- Example: The/DT boy/NN eats/VBZ an/DT apple/NN.
+- Methods: rules, statistical, HMM, ML/neural.
+- Ambiguous word: “book” noun in “read a book”, verb in “book a ticket”.
+- Applications: parsing, MT, IE, TTS.
+
+## 3) Graph / Semantic analysis — “Nodes name; edges relate”
+- Graph G=(V,E); nodes=entities/events/concepts, edges=semantic relations.
+- “Ram eats apple”: Ram—Agent→eat—Object→apple.
+- Steps: identify entities/actions → nodes → labeled edges → context/disambiguation → coherent graph.
+- Uses: semantic roles, QA, search, IE, MT, knowledge representation.
+
+## 4) Parsing — “Top starts at root; Bottom builds from words”
+- Parsing = grammar-based structure/parse tree.
+- Top-down: start symbol→sentence; root to leaves; easy; left recursion/backtracking issue.
+- Bottom-up: tokens→start symbol; leaves to root; handles left recursion; more complex tables.
+- Usually bottom-up more powerful; top-down simpler—choice depends on grammar.
+- Left recursion A→Aα|β can loop top-down; remove by A→βA′, A′→αA′|ε (standard form, when applicable).
+
+## 5) Ambiguity — “one form, many meanings”
+- Lexical: bank; syntactic: attachment; semantic: interpretation; pragmatic: intention; referential: pronoun; morphological: word analysis.
+- Resolve: context + POS + parsing + word-sense + semantics + discourse/pragmatics + statistical/ML evidence.
+- Example: “Can you open the door?” literal ability question, pragmatically a request.
+
+## 6) TN / RTN / ATN — “RTN Recurses; ATN Adds”
+- Transition network: states and labeled arcs.
+- RTN: recursively calls phrase subnetworks (NP/VP).
+- ATN: RTN + registers, tests/conditions and actions.
+- Sentence network may call NP then VP; final state accepts.
+- Applications: grammar representation, parsing, language/speech processing.
+
+## 7) Commercial NLP — “Chat, Translate, Voice, Filter, Opinion, Extract”
+- Chatbots/customer service; MT; voice assistants; spam detection; sentiment; information extraction.
+- Speech business uses: IVR/call centers, dictation, voice search, subtitles, transcription.
+- Benefits: automation, speed, scale, improved customer experience.
+
+## 8) ASR — “Speech → Text”
+- Steps: input → preprocessing/noise handling → feature extraction → acoustic model → language model → decoder → text.
+- Prosody: pitch, stress, intonation, rhythm, pauses; helps emphasis, question/statement and naturalness.
+- Challenges: noise, accent, speaker variability, speed, homophones, overlap, poor recording, unknown words.
+- Applications: voice assistants, typing, subtitles, IVR, voice search, meeting/medical transcription.
+- ASR Speech→Text; TTS Text→Speech.
+
+## 9) NLP phases — “M-S-S-D-P”
+- Morphological/lexical = word/root/affix.
+- Syntactic = grammar/structure.
+- Semantic = literal meaning.
+- Discourse = links across sentences/references.
+- Pragmatic = intended meaning in situation.
+- Example: “Can you open the window?” → question syntax, literal ability semantics, request pragmatics.
+
+## 10) General NLP one-liners
+- Tokenization: split text into tokens.
+- Lemmatization: reduce inflected form to dictionary lemma (went→go).
+- Morphology: study word structure; root + affixes (unhappiness = un + happy + ness, analysis depends on morphology).
+- Lexicon: word inventory with linguistic information.
+- Lexicography: compiling/editing dictionaries; morphology: analysing word formation.
+- WER = (Substitutions + Deletions + Insertions) / Number of reference words × 100%.
+- Natural language: human language, flexible/ambiguous; formal language: strict rules, e.g. programming language.
+- Syntax = structure; semantics = literal meaning; pragmatics = intention/context.
+- Semantic roles: Agent (doer), Patient/Theme (affected/object), Instrument, Experiencer, Goal/Source.
+
+## 11) Exam answer formula
+- **1–2 marks:** crisp definition + 1 example / list exactly asked.
+- **5 marks:** definition → 4–6 points/steps → example → use.
+- **7–10 marks:** definition → labeled diagram/table → stages/components → example → applications → conclusion.
+- **15 marks:** detailed intro → architecture/diagram → every stage with purpose → example → pros/limitations/applications → conclusion.
+- Underline keywords: definition, components, working, example, applications.
+- If asked “compare”: use a 2-column table; if “explain working”: numbered stages and arrows.
+- Never write unrelated filler; answer the verb in question (define/list/compare/explain/derive).
+
+## 12) Ultra-fast final scan
+- HMM: π start, A transition, B emission; Viterbi best path.
+- POS: category from context.
+- Graph: vertices/entities, edges/relations.
+- Parsing: top-down root→leaves; bottom-up leaves→root.
+- Ambiguity: multiple interpretations; context resolves.
+- RTN recursive; ATN adds registers/tests/actions.
+- ASR: speech→text; prosody P-S-I-R-P.
+- NLP phases: word→grammar→meaning→discourse→intention.
+- WER formula; Lexicon=word store; Lexicography=dictionary making.
+
+**Calm exam trick:** First write the definition and diagram/flow. Then explain each label in one or two lines. A neat relevant example often earns clarity marks even when you cannot recall every detail.
