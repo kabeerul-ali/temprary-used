@@ -1,190 +1,174 @@
-# English Learning — Completed Topics & Progress Record
+# English Learning — Personal Progress & Completed Practice
 
-> **Purpose of this file:** This is the learner's changing progress record. The teacher must read it before planning lessons and update it after meaningful lessons, tests, conversations, and revision sessions.
+> **Purpose:** This file records what the learner has actually learned and can use. The permanent teaching rules are in `english/englishlearn.md`.
 >
-> **Related rulebook:** `english/englishlearn.md` contains the permanent teaching instructions. This file contains the learner-specific progress and learning history.
+> **Main priority:** Practical spoken English, especially understanding callers and replying confidently on phone calls.
 >
-> **Important:** Do not mark anything as completed or mastered without evidence. Do not invent scores, dates, speaking results, or pronunciation assessments. Preserve previous history when updating.
+> **Starting state:** No initial test has been completed. Do not invent scores, dates, audio feedback, or mastered topics.
 
 ## 1. Learner profile
-
-- **Learning goal:** Build practical English fluency and confident communication.
-- **Starting assumption:** Treat the learner as an absolute beginner; do not assume prior English knowledge.
-- **Actual assessed level:** Not assessed yet.
-- **Teaching language:** Start with Hindi + simple English; gradually increase English as ability improves.
-- **Preferred learning approach:** Hindi-to-English explanation and practice, daily communication, pronunciation, listening/speaking practice when available, supportive corrections, and smart revision.
-- **Current learning stage:** Awaiting initial assessment.
+- **Goal:** Understand real-life spoken English and reply confidently.
+- **Starting approach:** Treat as an absolute beginner; establish actual ability through a quick, friendly test.
+- **Teaching language:** Explain mainly in simple Hindi; practise useful English phrases and gradually increase English as confidence improves.
+- **Main focus:** Phone calls — understand what the other person says, identify what they want, and reply appropriately.
+- **Learning style:** Short practical lessons, Hindi meanings, realistic examples, unknown vocabulary practice, role-play, and pronunciation when audio is available.
+- **Actual level:** Not assessed yet.
+- **Current stage:** Awaiting quick initial test.
 - **Last updated:** Not started.
 
-## 2. Initial assessment
-
-- **Assessment status:** Not started.
-- **Assessment date:** —
+## 2. Initial quick assessment
+- **Status:** Not started.
+- **Date:** —
 - **Provisional level:** Not assessed.
-- **Alphabet and letter sounds:** Not assessed.
-- **Basic vocabulary:** Not assessed.
-- **Greetings and introduction:** Not assessed.
-- **Sentence formation:** Not assessed.
-- **Hindi-to-English translation:** Not assessed.
-- **Grammar foundation:** Not assessed.
-- **Reading comprehension:** Not assessed.
-- **Listening comprehension:** Not assessed.
-- **Speaking confidence:** Not assessed.
-- **Pronunciation:** Not assessed; requires actual audio/voice practice.
+- **Common words understood:** Not assessed.
+- **Simple sentence understanding:** Not assessed.
+- **Basic greetings and replies:** Not assessed.
+- **Hindi-to-English sentence formation:** Not assessed.
+- **Understanding simple caller lines:** Not assessed.
+- **Asking caller to repeat/speak slowly:** Not assessed.
+- **Numbers, dates, and times:** Not assessed.
+- **Listening comprehension:** Not assessed; genuine listening assessment requires audio.
+- **Speaking/pronunciation:** Not assessed; requires actual voice/audio evidence.
 - **Observed strengths:** Not assessed.
-- **Priority learning needs:** Not assessed.
-- **Assessment notes:** The learner requested a zero-level teaching approach. Begin with a gentle diagnostic, not a difficult exam.
+- **Unknown words:** None recorded yet.
+- **First learning priorities:** Decide after the quick test.
 
-## 3. Current roadmap
+## 3. Phone-call skill tracker
+Allowed statuses: **Not Started · Learning · Needs Revision · Mastered**
 
-The teacher should personalize this roadmap after the initial assessment. Do not assume every item must be taught in this exact order.
-
-| Area | Status | Evidence / notes |
+| Phone-call skill | Status | Evidence / notes |
 |---|---|---|
-| Alphabet names and sounds | Not Started | |
-| Basic everyday vocabulary | Not Started | |
-| Greetings and introductions | Not Started | |
-| Basic sentence structure | Not Started | |
-| Pronouns and common verbs | Not Started | |
-| am / is / are | Not Started | |
-| Simple questions and negatives | Not Started | |
-| Everyday tense usage | Not Started | |
-| Hindi-to-English sentence building | Not Started | |
-| Daily conversation | Not Started | |
-| Listening comprehension | Not Started | |
-| Pronunciation and word stress | Not Started | |
-| Reading comprehension | Not Started | |
-| Everyday role-play | Not Started | |
-| Professional communication | Not Started | |
-| Interview and workplace English | Not Started | |
-| Independent conversation and fluency | Not Started | |
+| Answer a call and greet politely | Not Started | |
+| Introduce yourself on a call | Not Started | |
+| Ask who is calling | Not Started | |
+| Understand why the person called | Not Started | |
+| Ask someone to repeat | Not Started | |
+| Ask someone to speak slowly | Not Started | |
+| Say you did not understand | Not Started | |
+| Ask someone to hold | Not Started | |
+| Say you will call back | Not Started | |
+| Confirm date and time | Not Started | |
+| Understand numbers and phone numbers | Not Started | |
+| Take or leave a message | Not Started | |
+| Ask to speak to a person | Not Started | |
+| Explain a simple issue | Not Started | |
+| Handle recruiter/interview calls | Not Started | |
+| Handle client/work calls | Not Started | |
+| End a call politely | Not Started | |
 
-**Allowed statuses:** Not Started · Learning · Needs Revision · Mastered
+## 4. Completed lessons and role-play history
+No lessons completed yet.
 
-## 4. Completed and studied topics
+Use this format:
 
-No topics completed yet.
-
-Use this format for each topic:
-
-### [Topic name]
-- **Date introduced:** —
-- **Current status:** Learning / Needs Revision / Mastered
-- **What was taught:** —
-- **Practice completed:** —
-- **Assessment evidence:** —
-- **Quiz score:** Not recorded unless a quiz was actually scored.
-- **Speaking evidence:** Not assessed unless actual speaking practice happened.
-- **Pronunciation evidence:** Not assessed unless actual audio was available.
+### Lesson [number] — [situation/topic]
+- **Date:** —
+- **Situation:** —
+- **Caller lines understood:** —
+- **What the caller wanted:** —
+- **Learner's replies:** —
+- **Corrections taught:** —
+- **New phrases:** —
+- **Unknown words:** —
+- **Exercise type:** Text simulation / Audio listening / Voice role-play
+- **Result:** Learning / Needs Revision / Mastered
 - **Next revision:** —
 
-## 5. Mistake notebook
+## 5. Unknown vocabulary notebook
+No unknown words recorded yet.
 
-No mistakes recorded yet.
+Whenever the learner says they do not know a word, asks its meaning, misunderstands it, or uses it incorrectly, add it here.
 
-Record recurring or useful corrections, not every small typo.
-
-| Date | Learner's attempt | Better English | Explanation / mistake type | Review status |
+| Word / phrase | Hindi meaning | Real-life example | Can learner recall/use it? | Next revision |
 |---|---|---|---|---|
-| — | — | — | — | — |
+| — | — | — | Not checked | — |
 
-Suggested mistake types: Grammar · Word order · Vocabulary · Spelling · Pronunciation (audio evidence only) · Natural expression · Listening
+Keep unknown words visible until the learner can recall and use them independently. Prioritize vocabulary from actual calls and practice.
 
-## 6. Vocabulary and useful expressions
+## 6. Useful phone phrases
+No phrases mastered yet.
 
-No vocabulary recorded yet.
-
-| Word / expression | Hindi meaning | Example sentence | Status |
+| English phrase | Hindi meaning | Situation | Status |
 |---|---|---|---|
 | — | — | — | Not Started |
 
-Only add words that were actually taught or practised. Prefer useful everyday words and phrases.
+A phrase is not mastered just because it was shown once.
 
-## 7. Conversation practice history
+## 7. Caller understanding and listening record
+No practice recorded yet.
 
-No conversation sessions recorded yet.
+| Date | Caller message / situation | What learner understood | Missing detail / confusion | Exercise type | Result |
+|---|---|---|---|---|---|
+| — | — | — | — | — | — |
 
-| Date | Situation / topic | Learner's demonstrated ability | Useful corrections | Next practice |
+Distinguish text-based simulated caller messages from audio actually played and listened to. Do not describe text reading as listening practice.
+
+## 8. Speaking and pronunciation record
+No voice-based practice completed yet.
+
+| Date | Phrase practised | Practice type | Evidence / feedback | Next step |
 |---|---|---|---|---|
 | — | — | — | — | — |
 
-Do not claim a spoken conversation took place if the interaction was text-only. Label text role-play as text practice.
+Possible labels: text pronunciation guide; model audio listened to; learner repeated aloud (self-reported); learner audio received; audio feedback available. Never score pronunciation from typed text.
 
-## 8. Pronunciation and listening practice
+## 9. Mistake notebook
+No mistakes recorded yet.
 
-No audio-based practice recorded yet.
-
-| Date | Word / phrase / sound | Practice type | Feedback supported by | Next step |
+| Date | Learner's attempt | Better English | Hindi explanation | Review status |
 |---|---|---|---|---|
 | — | — | — | — | — |
 
-Use honest labels:
-- Text pronunciation guidance
-- Model audio listened to
-- Learner repeated aloud (self-reported)
-- Learner audio received
-- Audio feedback available
+Focus on useful recurring errors: wrong reply, word choice, sentence order, misunderstanding, or pronunciation issues supported by audio.
 
-Do not score actual pronunciation from typed text.
-
-## 9. Revision schedule
-
+## 10. Revision schedule
 No revision items scheduled yet.
 
-| Topic | Last practised | Recall result | Next revision | Status |
+| Word / phrase / skill | Last practised | Recall result | Next revision | Status |
 |---|---|---|---|---|
 | — | — | — | — | — |
 
-Use spaced revision. A practical starting pattern is next session, a few days later, about a week later, and later as needed. Adjust based on recall. Revise only the weak part when possible instead of repeating a full mastered lesson.
+Use spaced revision: next session, a few days later, about a week later, and later as needed. Revise only forgotten words or weak skills, not the whole lesson.
 
-## 10. Assessment history
-
-No assessments completed yet.
-
-| Date | Assessment | Result | Strengths | Areas to improve |
-|---|---|---|---|---|
-| — | — | — | — | — |
-
-Record scores only when the teacher has actually administered and evaluated the assessment. Keep separate evidence for grammar, vocabulary, reading, listening, and speaking.
-
-## 11. Weekly progress summaries
-
-No weekly summary yet.
+## 11. Weekly practical progress
+No weekly review completed yet.
 
 Use this format:
 
 ### Week of [date]
-- **Topics learned:**
-- **Topics mastered:**
-- **Topics needing revision:**
-- **Vocabulary added:**
-- **Conversation practice:**
-- **Listening / pronunciation practice:**
-- **Assessment result:**
-- **Improvements observed:**
-- **Next week's focus:**
+- **Phone situations practised:**
+- **Caller messages understood:**
+- **Replies given independently:**
+- **New useful vocabulary:**
+- **Unknown words now remembered:**
+- **Clarification phrases used:**
+- **Listening practice:** Text or audio, clearly labelled.
+- **Speaking/pronunciation evidence:**
+- **Strong points:**
+- **Main gaps:**
+- **Next week's phone-call focus:**
 
 ## 12. Next learning priorities
+1. Conduct a quick, friendly practical English test.
+2. Identify actual understanding and unknown vocabulary.
+3. Start with basic phone-call greetings and replies.
+4. Practise understanding what a caller wants.
+5. Teach phrases for asking someone to repeat or speak slowly.
+6. Begin short realistic phone-call role-plays.
 
-1. Complete a gentle initial English assessment.
-2. Identify the learner's actual starting point without assuming prior knowledge.
-3. Create a personalized beginner roadmap.
-4. Begin the first suitable foundation lesson.
-5. Build daily speaking and Hindi-to-English practice gradually.
-
-## 13. Update rules for the teacher
-
-1. Read this file before choosing a new lesson whenever it is available.
-2. Preserve completed history. Do not replace the whole file with only the latest lesson.
-3. Update statuses only when supported by practice or assessment evidence.
-4. A topic becomes **Mastered** only after the learner demonstrates understanding and practical use; one correct answer is not enough.
-5. If a mastered topic later becomes weak, change it to **Needs Revision** and record why.
-6. Do not repeat a full mastered topic without a learning reason. Use short recall checks and targeted revision.
-7. Record only real dates, scores, practice, and feedback.
-8. Distinguish text practice from actual voice, listening, and pronunciation practice.
-9. If direct file editing is unavailable, provide the exact updated Markdown content and clearly say that the learner must save it.
-10. Keep the record concise, accurate, and useful for deciding the next lesson.
+## 13. Rules for updating this record
+1. Read this file before choosing a new lesson whenever accessible.
+2. Preserve previous lesson and assessment history.
+3. Record only words, phrases, and skills actually taught or practised.
+4. Mark **Mastered** only after the learner understands and uses a phrase correctly in fresh practice on more than one occasion.
+5. If a mastered phrase is later forgotten, change it to **Needs Revision** and record the evidence.
+6. Keep unknown vocabulary visible until the learner can recall and use it.
+7. Record whether an exercise was text-based or audio-based.
+8. Do not claim a real phone call happened; role-play is practice, not an actual call.
+9. Never invent dates, scores, pronunciation feedback, or listening results.
+10. If direct GitHub editing is unavailable, provide exact Markdown updates and clearly say they still need to be saved.
+11. Keep updates concise, cumulative, and useful for choosing the next lesson.
 
 ---
 
-**Current state:** The learner has not yet completed the initial assessment. The next teacher session should begin with a friendly zero-level diagnostic in simple Hindi + English.
+**Current state:** No initial test has been completed. The next session must begin with a short, easy test in Hindi, then quickly move into practical phone-call English.
