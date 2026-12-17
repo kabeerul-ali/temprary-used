@@ -116,3 +116,37 @@ Source: [PYQ collection](./PYQ.md). Historical repetition is evidence, not a pre
 
 ### Must memorise
 **A=εcl | E=hν | c=νλ | IR active = Δdipole ≠ 0 | non-linear modes=3N−6 | ΔJ=±1 | fluorescence prompt | phosphorescence delayed.**
+
+
+## Organic Reactions and Mechanisms — Quick Revision
+
+### Reaction types
+- Substitution: replace one atom/group (CH3Br + OH− → CH3OH + Br−).
+- Addition: add across C=C/C≡C (CH2=CH2 + H2 → CH3CH3).
+- Elimination: remove groups, form alkene (ethyl bromide + alcoholic KOH → ethene).
+- Oxidation: add O/remove H; reduction: add H/remove O.
+- Cyclization: open chain → ring; ring opening: ring → open chain.
+
+### SN1 / SN2
+- SN1: two steps, carbocation, Rate=k[RX], commonly 3° substrate, often racemization.
+- SN2: one concerted backside attack, Rate=k[RX][Nu−], methyl/1° substrate, inversion (Walden inversion).
+- SN1 often favoured by polar protic solvent; SN2 often favoured by polar aprotic solvent.
+
+### E1 / E2
+- E1: two steps, carbocation, Rate=k[RX].
+- E2: one step, strong base, Rate=k[RX][Base].
+- Zaitsev: more substituted alkene generally major; bulky base may favour Hofmann product.
+- Strong bulky base/heat often favours elimination; less hindered substrate + strong, less bulky nucleophile often favours substitution.
+
+### Named reactions and drugs
+- Ozonolysis: ozone cleaves C=C into carbonyl compounds after work-up.
+- Diels–Alder: conjugated diene + dienophile → six-membered ring; thermal [4+2].
+- Paracetamol: p-aminophenol + acetic anhydride → paracetamol + acetic acid.
+- Aspirin: salicylic acid + acetic anhydride --acid catalyst→ aspirin + acetic acid.
+- Walden inversion: inversion of chiral-centre configuration in SN2.
+
+### Related PYQs to revise
+- Apr 2022: SN1/SN2 (1.5); ozonolysis (2); Diels–Alder (3); paracetamol + aspirin synthesis (5).
+- May 2024: reaction types + paracetamol synthesis (15).
+- Dec 2019: cyclization (1.5); analgesic synthesis (5); substitution vs elimination (5).
+- Dec 2018: Walden inversion (1.5); elimination mechanism/rules/competition (8); antihistamine + antipyretic synthesis (7; OCR marks uncertain).
