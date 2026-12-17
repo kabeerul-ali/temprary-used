@@ -119,9 +119,19 @@ A meso compound contains two or more stereocentres but is optically inactive due
 
 ### Q3. What are optically active compounds? State the conditions for optical isomerism. (5 marks)
 
-Optically active compounds are substances that rotate the plane of plane-polarized light. Optical activity is generally associated with chirality.
+**Definition:** Optically active compounds are substances that rotate the plane of plane-polarized light. A compound that rotates the plane clockwise is called dextrorotatory (+), while one that rotates it anticlockwise is called levorotatory (−).
 
-A molecule must be chiral and its mirror image must be non-superimposable. The molecule must not possess symmetry that makes the whole molecule achiral. For a sample to show net optical rotation, it must contain an excess of one enantiomer; an equal racemic mixture shows no net rotation.
+**Conditions for optical isomerism:**
+
+1. **Chirality:** The molecule must be chiral, meaning that its mirror image is non-superimposable on the original molecule.
+2. **Stereogenic centre (common condition):** The molecule often contains an asymmetric carbon attached to four different atoms or groups. However, a tetrahedral chiral carbon is not essential for every chiral molecule.
+3. **Non-superimposable mirror images:** The molecule should be capable of existing as two enantiomeric forms.
+4. **No internal compensation:** The molecule must not have internal symmetry that makes the whole molecule achiral. Meso compounds contain stereogenic centres but are optically inactive due to internal compensation.
+5. **Net optical rotation in the sample:** To show observable net rotation, the sample must contain an excess of one enantiomer. An equal (50:50) racemic mixture is optically inactive because the opposite rotations cancel.
+
+**Example:** Lactic acid, CH₃–CH(OH)–COOH, has a chiral carbon attached to four different groups (H, OH, CH₃ and COOH) and exists as enantiomers.
+
+**Conclusion:** Optical isomerism is associated with molecular chirality and the formation of non-superimposable mirror-image forms. A racemic mixture and a meso compound do not show net optical rotation.
 
 ### Q4. Discuss structural and stereoisomerism with examples. (5 marks)
 
