@@ -306,3 +306,122 @@ An ideal gas is a hypothetical gas whose molecules have negligible volume and no
 2. Underline scientific keywords and write equations clearly.
 3. Draw labelled diagrams for Ellingham, Jablonski and semiconductor band theory.
 4. Do not leave a question blank: write the correct definition, principle, formula and one example.
+
+
+---
+
+## SECTION D — Additional High-Priority Questions (Easy-to-Memorise)
+
+> These are sensible high-priority revision questions based on the recurring syllabus themes and the topics already covered. They are predictions for practice, not a guarantee of what will appear.
+
+### Q1. What is crystal field theory (CFT)?
+**Answer:** Crystal Field Theory explains the bonding and properties of coordination compounds by considering the electrostatic interaction between a central metal ion and surrounding ligands. In an octahedral complex, the five d-orbitals split into two sets: lower-energy t₂g and higher-energy eᵍ. The energy difference is called crystal field splitting energy (Δ₀).
+
+**Memory trick:** Octahedral = **3 low + 2 high**.
+
+### Q2. Explain the splitting of d-orbitals in an octahedral complex.
+**Answer:** In an octahedral field, six ligands approach the metal ion along the axes. The dₓ²₋ᵧ² and d𝓏² orbitals experience greater repulsion and form the higher-energy eᵍ set. The dxy, dyz and dzx orbitals form the lower-energy t₂g set. The energy gap is Δ₀.
+
+**Remember:** t₂g = 3 lower; eᵍ = 2 higher.
+
+### Q3. What is a ligand? Give examples.
+**Answer:** A ligand is an ion or molecule that donates one or more lone pairs of electrons to a central metal atom or ion to form a coordinate bond. Examples: H₂O, NH₃, Cl⁻ and CN⁻.
+
+### Q4. Define coordination number with an example.
+**Answer:** Coordination number is the number of donor atoms directly attached to the central metal ion. For example, the coordination number of cobalt in [Co(NH₃)₆]³⁺ is 6.
+
+### Q5. What is the difference between strong-field and weak-field ligands?
+**Answer:** Strong-field ligands produce large d-orbital splitting and may cause electron pairing. Weak-field ligands produce small splitting and generally favour unpaired electrons. CN⁻ is a strong-field ligand, whereas I⁻ is a weak-field ligand.
+
+**Memory trick:** CN⁻ = strong; I⁻ = weak.
+
+### Q6. What is magnetic moment?
+**Answer:** Magnetic moment is a measure of the magnetic behaviour of a substance due to its unpaired electrons. For a spin-only system, it is calculated by:
+μ = √[n(n + 2)] BM,
+where n is the number of unpaired electrons and BM is the Bohr magneton.
+
+### Q7. Define bond order according to molecular orbital theory.
+**Answer:** Bond order is half the difference between the number of electrons in bonding and antibonding molecular orbitals.
+Bond order = ½(Nᵦ − Nₐ).
+A higher bond order generally indicates a stronger and shorter bond.
+
+### Q8. What is the difference between bonding and antibonding molecular orbitals?
+**Answer:** Bonding molecular orbitals are formed by constructive overlap, have lower energy and increase stability. Antibonding molecular orbitals are formed by destructive overlap, have higher energy and decrease stability. Antibonding orbitals are represented by an asterisk (*).
+
+### Q9. What is the main principle of NMR spectroscopy?
+**Answer:** Nuclear Magnetic Resonance (NMR) spectroscopy is based on the absorption of radiofrequency radiation by certain nuclei placed in a strong magnetic field. It is used to determine the chemical environment and structure of molecules.
+
+### Q10. What is chemical shift in NMR?
+**Answer:** Chemical shift is the difference in resonance frequency of a nucleus from a reference standard, usually TMS. It is expressed in parts per million (ppm) and helps identify the chemical environment of nuclei.
+
+### Q11. What is the fingerprint region in IR spectroscopy?
+**Answer:** The fingerprint region of an IR spectrum lies approximately between 1500 and 500 cm⁻¹. It contains complex absorption bands that are characteristic of a particular molecule and help in its identification.
+
+### Q12. State Beer-Lambert's law.
+**Answer:** Beer-Lambert's law states that absorbance is directly proportional to the concentration of the absorbing substance and the path length of the sample.
+A = εlc,
+where ε is molar absorptivity, l is path length and c is concentration.
+
+### Q13. What is Stokes shift?
+**Answer:** Stokes shift is the difference between the wavelength of maximum absorption and the wavelength of maximum emission. Usually, emitted light has a longer wavelength and lower energy than absorbed light.
+
+### Q14. What is the difference between galvanic and electrolytic cells?
+**Answer:** A galvanic cell converts a spontaneous chemical reaction into electrical energy. An electrolytic cell uses external electrical energy to drive a non-spontaneous chemical reaction.
+
+**Memory trick:** Galvanic = chemical to electrical; electrolytic = electrical to chemical.
+
+### Q15. Give two methods of preventing corrosion.
+**Answer:** Corrosion can be prevented by:
+1. Painting, oiling or coating the metal to stop contact with air and moisture.
+2. Galvanisation, in which iron or steel is coated with zinc.
+Other methods include alloying and cathodic protection.
+
+### Q16. What is a galvanic series?
+**Answer:** A galvanic series is a list of metals and alloys arranged according to their corrosion potentials in a particular environment. It helps predict which metal will act as the anode and corrode faster when two metals are connected.
+
+### Q17. State the HSAB principle with examples.
+**Answer:** The Hard and Soft Acids and Bases (HSAB) principle states that hard acids prefer hard bases, while soft acids prefer soft bases. Examples of hard acid-base pairs are Al³⁺ and F⁻; a soft pair is Ag⁺ and I⁻.
+
+### Q18. What is a meso compound?
+**Answer:** A meso compound contains two or more stereocentres but is optically inactive because it has an internal plane of symmetry. Its optical inactivity is due to internal compensation.
+
+### Q19. What is a racemic mixture?
+**Answer:** A racemic mixture contains equal amounts of two enantiomers. Their optical rotations cancel each other, so the mixture shows zero net optical rotation. This is called external compensation.
+
+### Q20. What is the difference between cis and trans isomers?
+**Answer:** In cis isomers, similar ligands are adjacent to each other; in trans isomers, similar ligands are opposite to each other. Example: cis- and trans-[Pt(NH₃)₂Cl₂].
+
+### Q21. What is the difference between ideal and real gases?
+**Answer:** An ideal gas has negligible molecular volume and no intermolecular forces, and obeys PV = nRT at all conditions. Real gases have finite molecular volume and intermolecular forces, so they deviate from ideal behaviour, especially at high pressure and low temperature.
+
+### Q22. What is Gibbs free energy?
+**Answer:** Gibbs free energy (G) is a thermodynamic function used to predict the spontaneity of a process at constant temperature and pressure. It is given by G = H − TS. A negative ΔG indicates a thermodynamically spontaneous process.
+
+### Q23. What is the difference between exothermic and endothermic reactions?
+**Answer:** An exothermic reaction releases heat and has negative enthalpy change (ΔH < 0). An endothermic reaction absorbs heat and has positive enthalpy change (ΔH > 0).
+
+### Q24. What is the difference between bathochromic and hypsochromic shifts?
+**Answer:** Bathochromic shift (red shift) is movement of an absorption band towards a longer wavelength. Hypsochromic shift (blue shift) is movement towards a shorter wavelength.
+
+---
+
+## SECTION E — 60-Second Recall Sheet
+
+- **CFT:** Octahedral splitting = t₂g (3 low) + eᵍ (2 high).
+- **Ligand:** Donates lone pair to metal.
+- **Coordination number:** Number of donor atoms attached to metal.
+- **Strong ligand:** CN⁻; **weak ligand:** I⁻.
+- **Magnetic moment:** μ = √[n(n + 2)] BM.
+- **Bond order:** ½(bonding electrons − antibonding electrons).
+- **NMR:** Radiofrequency absorption by nuclei in a magnetic field.
+- **Chemical shift:** Measured in ppm; reference = TMS.
+- **IR fingerprint:** About 1500–500 cm⁻¹.
+- **Beer-Lambert:** A = εlc.
+- **Stokes shift:** Emission usually at longer wavelength.
+- **Galvanic:** Chemical → electrical energy.
+- **Electrolytic:** Electrical → chemical change.
+- **Corrosion prevention:** Paint, oil, galvanise, cathodic protection.
+- **Meso:** Stereocentres + internal symmetry = optically inactive.
+- **Racemic:** Equal enantiomers = zero net rotation.
+- **Gibbs energy:** G = H − TS; negative ΔG = spontaneous.
+- **Exothermic:** ΔH negative; **endothermic:** ΔH positive.
