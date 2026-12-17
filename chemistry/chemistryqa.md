@@ -405,3 +405,85 @@ where A is absorbance, ε is molar absorptivity, c is concentration and l is pat
 - Ellingham diagram: taught; all 4 source PYQs answered.
 - Semiconductors/doping: taught; all 4 source PYQs answered.
 - Spectroscopy: taught; all located related PYQ entries answered; revise diagrams and formulas.
+
+
+# Organic Reactions and Mechanisms
+
+## Basic classification
+- **Substitution:** one atom/group is replaced by another. Example: CH3Br + OH− → CH3OH + Br−.
+- **Addition:** atoms/groups add across a multiple bond. Example: CH2=CH2 + H2 → CH3CH3.
+- **Elimination:** atoms/groups are removed, usually forming a multiple bond. Example: CH3CH2Br + KOH(alc) → CH2=CH2 + KBr + H2O.
+- **Oxidation:** commonly addition of oxygen/removal of hydrogen. Example: CH3CH2OH + [O] → CH3CHO + H2O.
+- **Reduction:** commonly addition of hydrogen/removal of oxygen. Example: CH3CHO + 2[H] → CH3CH2OH.
+- **Cyclization:** open-chain compound forms a ring by intramolecular bond formation.
+- **Ring opening:** cyclic compound converts into an open-chain compound by bond cleavage.
+
+## Nucleophilic substitution
+A nucleophile donates an electron pair to an electron-deficient carbon and replaces a leaving group.
+### SN1
+- Two-step mechanism: leaving group departs first, forming a carbocation; nucleophile then attacks.
+- Rate law: Rate = k[RX] (first order).
+- Favoured by carbocation-stabilising substrates, commonly tertiary; polar protic solvents often help.
+- Planar carbocation can lead to racemization (often not perfectly 50:50).
+### SN2
+- One concerted step: backside nucleophilic attack and leaving-group departure occur together.
+- Rate law: Rate = k[RX][Nu−] (second order).
+- Favoured by methyl/primary substrates, strong nucleophiles and often polar aprotic solvents.
+- Gives inversion of configuration at a chiral reaction centre: **Walden inversion**.
+### SN1 vs SN2
+| Feature | SN1 | SN2 |
+|---|---|---|
+| Steps | Two | One, concerted |
+| Intermediate | Carbocation | None |
+| Rate | k[RX] | k[RX][Nu−] |
+| Favoured substrate | Usually 3° | Methyl/1° |
+| Stereochemistry | Often racemization | Inversion |
+| Solvent tendency | Polar protic | Polar aprotic |
+
+## Elimination
+- **E1:** two-step; leaving group departs to form carbocation, then base removes β-H to form alkene. Rate = k[RX].
+- **E2:** one concerted step; base removes β-H as leaving group departs. Rate = k[RX][Base]. Anti-periplanar geometry is generally favoured.
+- **Zaitsev/Saytzeff rule:** more substituted alkene is generally the major product; bulky bases can favour the less substituted Hofmann product.
+- Substitution competes with elimination because a nucleophile/base may attack carbon (substitution) or remove β-hydrogen (elimination). Less hindered substrate and a good, less bulky nucleophile often favour substitution; strong bulky base and heat often favour elimination. Actual pathway depends on substrate, reagent, solvent and temperature.
+
+## Other important reactions
+- **Ozonolysis:** ozone cleaves C=C; after suitable work-up carbonyl compounds form. Example: CH3CH=CH2 → CH3CHO + HCHO (O3, then reductive Zn/H2O work-up).
+- **Diels–Alder:** thermal [4+2] cycloaddition of a conjugated diene (4π electrons) and dienophile (2π electrons), producing a six-membered ring. Example: 1,3-butadiene + ethene → cyclohexene.
+- **Cyclization example:** intramolecular ring formation from a suitable open-chain precursor; the PYQ asks for a definition and example, so draw a clear suitable ring-forming reaction if known.
+- **Walden inversion:** inversion at a chiral carbon due to backside attack in an SN2 reaction.
+
+## Drug syntheses
+### Paracetamol
+Acetylation of p-aminophenol with acetic anhydride:
+p-H2N-C6H4-OH + (CH3CO)2O → p-HO-C6H4-NHCOCH3 + CH3COOH.
+Product: paracetamol (N-(4-hydroxyphenyl)acetamide); used as analgesic and antipyretic.
+### Aspirin
+Salicylic acid + acetic anhydride --(acid catalyst, e.g. H2SO4/H3PO4)→ acetylsalicylic acid (aspirin) + acetic acid. This acetylates the phenolic –OH.
+### Antihistamine / antipyretic PYQ
+The Dec 2018 extracted question does not name specific drugs. Suitable examples: diphenhydramine as an antihistamine and paracetamol as an antipyretic. State the chosen examples clearly; do not claim the paper specified these names. Diphenhydramine synthesis is more advanced; for a short exam answer identify its ether-forming benzhydryl route only if the syllabus expects it.
+
+## Related PYQs and answer points (source: PYQ.md)
+1. **April 2022 Part A Q1(10), 1.5 marks:** Differentiate SN1 and SN2. Give two-step vs one-step, intermediate, rate laws, substrate preference and stereochemistry.
+2. **April 2022 Part B Q2(a)(ii), 2 marks:** Define ozonolysis; show C=C cleavage to carbonyl compounds and mention use in locating double bonds.
+3. **April 2022 Part B Q2(a)(iii), 3 marks:** Explain Diels–Alder; state conjugated diene + dienophile, thermal [4+2] cycloaddition and six-membered ring.
+4. **April 2022 Part B Q7(a), 5 marks:** Synthesis of paracetamol and aspirin; write both balanced structural schemes and identify starting materials/reagent.
+5. **May 2024 Part B Q7, 15 marks:** Explain substitution, addition, elimination, oxidation, reduction, cyclization and ring opening with structural changes/examples; then paracetamol synthesis. Give each a separate heading and finish with reaction scheme.
+6. **December 2019 Part A Q1(10), 1.5 marks:** Define cyclization and give an example.
+7. **December 2019 Part B Q6(b), 5 marks:** Synthesis of a commonly used analgesic; use paracetamol as a suitable example and give its synthesis and use.
+8. **December 2019 Part B Q6(c), 5 marks:** Explain competition between nucleophilic substitution and elimination; state conditions favouring substitution (less hindered substrate, strong less bulky nucleophile, suitable solvent, lower temperature generally).
+9. **December 2018 Part A Q1(10), 1.5 marks:** Define Walden inversion; relate it to backside attack in SN2.
+10. **December 2018 Part B Q7(a), 8 marks:** Explain elimination mechanism, suitable example, Zaitsev rule and competition with substitution. Explain E1/E2 distinction if space permits.
+11. **December 2018 Part B Q7(b), 7 marks (OCR marks uncertain):** Synthesis of an antihistamine and an antipyretic. Source does not identify compounds; state suitable examples such as diphenhydramine and paracetamol.
+
+## Quick memory points
+- SN1: two steps, carbocation, k[RX]; SN2: one step, backside attack, k[RX][Nu−].
+- E1: carbocation, two steps; E2: concerted, strong base.
+- Zaitsev: usually more substituted alkene major.
+- Walden inversion = SN2 configuration inversion.
+- Ozonolysis = cleavage of C=C.
+- Diels–Alder = diene + dienophile, [4+2], six-membered ring.
+- Paracetamol = p-aminophenol + acetic anhydride.
+- Aspirin = salicylic acid + acetic anhydride, acid catalyst.
+
+## Progress
+- Organic reactions and mechanisms: taught; all located related PYQ entries answered; revise mechanisms and drug synthesis equations.
