@@ -1,3 +1,4 @@
+import {installUploads} from './uploads.mjs';
 import {installJobs} from './jobs.mjs';
 import {installVoice} from './voice.mjs';
 import {installAssets} from './assets.mjs';
@@ -22,6 +23,7 @@ app.get('/api/projects',(_,res)=>res.json(db.prepare('SELECT * FROM projects ORD
 installAssets(app,db);
 installVoice(app,dir);
 installJobs(app,db,dir);
+installUploads(app,db,dir);
 app.use(express.static(path.resolve('dist')));
 app.use((err,req,res,next)=>{res.status(err.status||500).json({error:err.status===400?'Invalid JSON':'Request failed'});});
 app.listen(port,'127.0.0.1',()=>console.log('API http://127.0.0.1:'+port));

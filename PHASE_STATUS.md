@@ -1,5 +1,5 @@
 # Implementation status
-Updated after Phase 7 initial monitor commit.
+Updated after Phase 8 initial publishing commit.
 
 | Phase | Implementation | Verification |
 |---|---|---|
@@ -11,7 +11,7 @@ Updated after Phase 7 initial monitor commit.
 | 5 Rendering | Initial frame-streaming MP4 renderer and delayed speech mix committed | Procedural audio, isolation hardening, queue integration, chunking and runtime tests pending |
 | 6 Create Center | Persistent single-worker queue, render submission, cancellation/retry and restart requeue committed | Runtime, cancellation during TTS, crash recovery, disk preflight and revision features pending |
 | 7 Job Monitor | SSE snapshots, polling fallback, latest frame, ETA and playback library committed | Reconnect, artifact integrity, deletion and runtime tests pending |
-| 8 Publishing | Pending | Pending |
+| 8 Publishing | Manual YouTube upload, refresh-token OAuth, channel check and durable upload history committed | Live OAuth/upload, Instagram, automatic publishing, byte progress and reconciliation UI pending |
 | 9 Release | Pending | Pending |
 
 No phase is marked fully passed without acceptance evidence. Fish Audio model header s1 is an initial implementation choice requiring live compatibility verification. Voice preview incurs API usage on cache misses. No secrets committed.
