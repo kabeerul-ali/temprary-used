@@ -1,0 +1,12 @@
+{
+  "title": "Widescreen Canvas demo",
+  "visibility": "private",
+  "description": "Deterministic timeline example",
+  "tags": [
+    "canvas"
+  ],
+  "video": "long",
+  "duration": 20,
+  "html_canva": "<canvas width=\"1920\" height=\"1080\"></canvas><script>const c=document.querySelector('canvas'),x=c.getContext('2d');window.renderFrame=t=>{x.fillStyle='#102040';x.fillRect(0,0,c.width,c.height);x.fillStyle='#fff';x.font='80px sans-serif';x.fillText('Canvas Studio',100,200);x.fillRect(100+t*80,500,100,100)};</script>",
+  "voices": []
+}
