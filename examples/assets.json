@@ -1,0 +1,21 @@
+[
+  {
+    "id": "hero",
+    "name": "Hero",
+    "kind": "character",
+    "voiceAlias": "FIRST_NARRATOR",
+    "code": "(ctx,p,t)=>{ctx.fillStyle=p.color||'#3498db';ctx.fillRect(p.x,p.y,60,100);ctx.beginPath();ctx.arc(p.x+30,p.y-25,25,0,Math.PI*2);ctx.fill();}"
+  },
+  {
+    "id": "ping",
+    "name": "Ping",
+    "kind": "sfx",
+    "code": "(ctx,start)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=880;g.gain.setValueAtTime(0.1,start);g.gain.exponentialRampToValueAtTime(0.001,start+0.2);o.connect(g).connect(ctx.destination);o.start(start);o.stop(start+0.2);}"
+  },
+  {
+    "id": "ambient",
+    "name": "Ambient tone",
+    "kind": "bgm",
+    "code": "(ctx,start,p)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=110;g.gain.value=0.025;o.connect(g).connect(ctx.destination);o.start(start);o.stop(start+(p.duration||5));}"
+  }
+]

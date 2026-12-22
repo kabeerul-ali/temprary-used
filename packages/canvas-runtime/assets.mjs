@@ -1,0 +1,2 @@
+// Execute only inside the isolated rendering context, never in the API.
+export function createRegistry(){const assets=new Map();return Object.freeze({register(id,kind,fn){if(assets.has(id)||typeof fn!=='function')throw Error('Invalid or duplicate asset '+id);assets.set(id,{kind,fn});},draw(id,ctx,props,t){const a=assets.get(id);if(a?.kind!=='character')throw Error('Unknown character '+id);return a.fn(ctx,props,t);},sound(id,ctx,start,options={}){const a=assets.get(id);if(!a||!['bgm','sfx'].includes(a.kind))throw Error('Unknown sound '+id);return a.fn(ctx,start,options);}})}

@@ -1,3 +1,4 @@
+import {installAssets} from './assets.mjs';
 import 'dotenv/config';
 import express from 'express';
 import {DatabaseSync} from 'node:sqlite';
@@ -16,6 +17,7 @@ app.get('/api/health',(_,res)=>res.json({ok:true,storage:'SQLite',fishConfigured
 app.post('/api/import/validate',(req,res)=>{const p=Project.safeParse(req.body);res.status(p.success?200:400).json(p.success?{ok:true,project:p.data,validation:'schema only'}:{ok:false,issues:p.error.issues});});
 app.post('/api/projects',(req,res)=>{const p=Project.safeParse(req.body);if(!p.success)return res.status(400).json({issues:p.error.issues});const id=randomUUID();db.prepare('INSERT INTO projects VALUES (?,?,?)').run(id,JSON.stringify(p.data),new Date().toISOString());res.status(201).json({id});});
 app.get('/api/projects',(_,res)=>res.json(db.prepare('SELECT * FROM projects ORDER BY created DESC').all().map(r=>({id:r.id,created:r.created,project:JSON.parse(r.payload)}))));
+installAssets(app,db);
 app.use(express.static(path.resolve('dist')));
 app.use((err,req,res,next)=>{res.status(err.status||500).json({error:err.status===400?'Invalid JSON':'Request failed'});});
 app.listen(port,'127.0.0.1',()=>console.log('API http://127.0.0.1:'+port));
