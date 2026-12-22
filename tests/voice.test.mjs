@@ -1,0 +1,1 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {resolveVoice} from '../packages/voice/fish.mjs';test('voice alias must be configured and allowlisted',()=>{assert.throws(()=>resolveVoice('unknown',{}));assert.throws(()=>resolveVoice('FIRST_NARRATOR',{}));assert.equal(resolveVoice('FIRST_NARRATOR',{FIRST_NARRATOR:'a'.repeat(32)}),'a'.repeat(32))});
