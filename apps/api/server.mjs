@@ -1,3 +1,4 @@
+import {installJobs} from './jobs.mjs';
 import {installVoice} from './voice.mjs';
 import {installAssets} from './assets.mjs';
 import 'dotenv/config';
@@ -20,6 +21,7 @@ app.post('/api/projects',(req,res)=>{const p=Project.safeParse(req.body);if(!p.s
 app.get('/api/projects',(_,res)=>res.json(db.prepare('SELECT * FROM projects ORDER BY created DESC').all().map(r=>({id:r.id,created:r.created,project:JSON.parse(r.payload)}))));
 installAssets(app,db);
 installVoice(app,dir);
+installJobs(app,db,dir);
 app.use(express.static(path.resolve('dist')));
 app.use((err,req,res,next)=>{res.status(err.status||500).json({error:err.status===400?'Invalid JSON':'Request failed'});});
 app.listen(port,'127.0.0.1',()=>console.log('API http://127.0.0.1:'+port));

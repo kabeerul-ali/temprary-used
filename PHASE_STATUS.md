@@ -1,5 +1,5 @@
 # Implementation status
-Updated after Phase 5 initial renderer commit.
+Updated after Phase 6 initial queue commit.
 
 | Phase | Implementation | Verification |
 |---|---|---|
@@ -9,7 +9,7 @@ Updated after Phase 5 initial renderer commit.
 | 3 Assets | CRUD and registry contract committed | Runtime injection and asset preview pending |
 | 4 Fish Audio | Backend synthesis/cache/timing/preview endpoint committed | Live API, UI and tests pending |
 | 5 Rendering | Initial frame-streaming MP4 renderer and delayed speech mix committed | Procedural audio, isolation hardening, queue integration, chunking and runtime tests pending |
-| 6 Create Center | Draft storage only | Pending |
+| 6 Create Center | Persistent single-worker queue, render submission, cancellation/retry and restart requeue committed | Runtime, cancellation during TTS, crash recovery, disk preflight and revision features pending |
 | 7 Job Monitor | Pending | Pending |
 | 8 Publishing | Pending | Pending |
 | 9 Release | Pending | Pending |
