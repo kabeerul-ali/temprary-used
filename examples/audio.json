@@ -1,0 +1,12 @@
+{
+  "title": "Procedural sound demo",
+  "visibility": "private",
+  "description": "Original oscillator music and sound effects",
+  "tags": [
+    "canvas"
+  ],
+  "video": "short",
+  "duration": 20,
+  "voices": [],
+  "html_canva": "<canvas width=\"1080\" height=\"1920\"></canvas><script>const c=document.querySelector('canvas'),x=c.getContext('2d');window.renderFrame=t=>{x.fillStyle='#123';x.fillRect(0,0,c.width,c.height);x.fillStyle='#fff';x.font='64px sans-serif';x.fillText('Sound demo',100,200);x.fillRect(100+t*30,800,150,150)};window.scheduleAudio=(ctx,duration)=>{function tone(f,start,len,volume){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;g.gain.setValueAtTime(volume,start);g.gain.exponentialRampToValueAtTime(.001,start+len);o.connect(g).connect(ctx.destination);o.start(start);o.stop(start+len)}for(let t=0;t<duration;t+=.5)tone(220+(Math.floor(t*2)%4)*55,t,.3,.04);tone(880,.5,.15,.1)};</script>"
+}
