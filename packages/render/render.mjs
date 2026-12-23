@@ -12,7 +12,7 @@ export async function renderProject(project,{dir,signal,onProgress=()=>{},onVoic
  const [width,height]=project.video==='short'?[1080,1920]:[1920,1080],fps=Number(env.RENDER_FPS||30),total=Math.ceil(project.duration*fps);
  if(![15,24,30].includes(fps))throw Error('RENDER_FPS must be 15, 24 or 30');
  await mkdir(dir,{recursive:true});const id=randomUUID(),tmp=path.join(dir,id+'.tmp.mp4'),output=path.join(dir,id+'.mp4');
- const voiceDir=path.join(dir,'voice-work',id),voiceController=new AbortController();const voiceSignal=signal?AbortSignal.any([signal,voiceController.signal]):voiceController.signal;
+ const voiceDir=path.join(dir,'voice-cache'),voiceController=new AbortController();const voiceSignal=signal?AbortSignal.any([signal,voiceController.signal]):voiceController.signal;
  const voiceTask=prepareVoices(project,{cacheDir:voiceDir,env,signal:voiceSignal,onVoiceProgress});voiceTask.catch(()=>{});
  const webm=path.join(dir,id+'.webm'),recording=webm+'.tmp';
  let browser,encoder,done;const converted=path.join(dir,id+'.converted.mp4');
@@ -62,5 +62,5 @@ export async function renderProject(project,{dir,signal,onProgress=()=>{},onVoic
  onProgress({stage:'merging',frames:total,total});await done;
  const {stdout}=await exec(env.FFPROBE_PATH||'ffprobe',['-v','error','-show_streams','-show_format','-of','json',tmp],{timeout:20000});const probe=JSON.parse(stdout),video=probe.streams.find(s=>s.codec_type==='video');if(video?.width!==width||video?.height!==height||Math.abs(Number(probe.format.duration)-project.duration)>0.15)throw Error('Output verification failed');
  await rename(tmp,output);onProgress({stage:'complete',frames:total,total});return {file:output,id,width,height,duration:Number(probe.format.duration)};
- }finally{voiceController.abort();await voiceTask.catch(()=>{});await rm(voiceDir,{recursive:true,force:true});signal?.removeEventListener('abort',abort);encoder?.kill();await browser?.close().catch(()=>{});await rm(tmp,{force:true});await rm(converted,{force:true});await rm(recording,{force:true});}
+ }finally{voiceController.abort();await voiceTask.catch(()=>{});signal?.removeEventListener('abort',abort);encoder?.kill();await browser?.close().catch(()=>{});await rm(tmp,{force:true});await rm(converted,{force:true});await rm(recording,{force:true});}
 }
