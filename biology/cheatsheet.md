@@ -23,3 +23,13 @@
 - Apoenzyme + required cofactor = holoenzyme.
 - Factors: temperature, pH, substrate/enzyme concentration, inhibitors.
 - Monitor substrate decrease or product increase over time.
+
+## Topic 3 — Glycolysis and Krebs Cycle
+- Glycolysis (EMP): cytoplasm, 10 steps, glucose → 2 pyruvate; 4 ATP produced − 2 consumed = 2 net ATP; 2 NADH.
+- Krebs (TCA/citric acid): mainly mitochondrial matrix, 8 steps.
+- Cycle: citrate → isocitrate → α-ketoglutarate → succinyl-CoA → succinate → fumarate → malate → oxaloacetate.
+- Per acetyl-CoA: 3 NADH, 1 FADH₂, 1 GTP/ATP, 2 CO₂. Per glucose: double these values.
+- Pyruvate oxidation per glucose: 2 acetyl-CoA, 2 NADH, 2 CO₂.
+- Complete aerobic respiration: approximately 30–32 ATP per glucose in eukaryotes.
+- ATP = adenine + ribose + three phosphates; hydrolysis supplies usable energy.
+
