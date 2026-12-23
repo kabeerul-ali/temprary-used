@@ -33,3 +33,10 @@
 - Complete aerobic respiration: approximately 30–32 ATP per glucose in eukaryotes.
 - ATP = adenine + ribose + three phosphates; hydrolysis supplies usable energy.
 
+## Topic 4 — Prokaryotic and Eukaryotic Cells
+- Prokaryotic: no membrane-bound nucleus or organelles; nucleoid; usually circular DNA; 70S ribosomes; binary fission; bacteria and archaea.
+- Eukaryotic: true nucleus; membrane-bound organelles; linear nuclear DNA; 80S cytoplasmic ribosomes; mitosis/meiosis; plants, animals, fungi and protists.
+- Unicellular: one cell (Amoeba, yeast). Multicellular: many cells (humans, plants).
+- Nucleus: DNA; ribosome: protein synthesis; mitochondria: ATP; Golgi: packaging; ER: protein/lipid synthesis; chloroplast: photosynthesis.
+- For 10 marks: definition + two labelled diagrams + comparison table + conclusion.
+
