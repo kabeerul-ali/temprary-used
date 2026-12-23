@@ -191,3 +191,97 @@ Apoenzyme + required cofactor = holoenzyme.
 | What is enzyme denaturation? | Loss of native enzyme structure and biological activity. |
 | Define Km. | Substrate concentration at half Vmax. |
 | Define Vmax. | Maximum reaction velocity at enzyme saturation. |
+
+# Topic 3 — Glycolysis and Krebs Cycle
+
+## Q1. Define glycolysis. (1.5 marks)
+**Answer:** Glycolysis is the biochemical process in which one glucose molecule is converted into two pyruvate molecules with production of ATP and NADH. It occurs in the cytoplasm.
+
+## Q2. Explain glycolysis with enzymes and end products. (10–15 marks)
+**Answer:** Glycolysis is the first stage of cellular respiration, also called the EMP pathway. It occurs in the cytoplasm and does not directly require oxygen. It consists of ten reactions. The energy investment phase consumes two ATP; the energy payoff phase produces four ATP and two NADH.
+
+| Step | Conversion | Enzyme |
+|---|---|---|
+| 1 | Glucose → glucose-6-phosphate | Hexokinase |
+| 2 | Glucose-6-phosphate → fructose-6-phosphate | Phosphoglucose isomerase |
+| 3 | Fructose-6-phosphate → fructose-1,6-bisphosphate | Phosphofructokinase |
+| 4 | Fructose-1,6-bisphosphate → G3P + DHAP | Aldolase |
+| 5 | DHAP → G3P | Triose phosphate isomerase |
+| 6 | G3P → 1,3-bisphosphoglycerate | G3P dehydrogenase |
+| 7 | 1,3-bisphosphoglycerate → 3-phosphoglycerate | Phosphoglycerate kinase |
+| 8 | 3-phosphoglycerate → 2-phosphoglycerate | Phosphoglycerate mutase |
+| 9 | 2-phosphoglycerate → PEP | Enolase |
+| 10 | PEP → pyruvate | Pyruvate kinase |
+
+ATP is consumed in steps 1 and 3. From step 6 onward, reactions occur twice per glucose. NADH is produced in step 6 and ATP in steps 7 and 10.
+
+Net products: 2 pyruvate, 2 ATP (4 produced minus 2 consumed), 2 NADH and 2 water.
+
+Net reaction: Glucose + 2 ADP + 2 Pi + 2 NAD⁺ → 2 pyruvate + 2 ATP + 2 NADH + 2 H⁺ + 2 H₂O.
+
+Significance: Provides cellular energy and pyruvate for further metabolism.
+
+## Q3. Explain Krebs/TCA cycle with labelled diagram and end products. (5–15 marks)
+**Answer:** The Krebs cycle is a series of biochemical reactions in which acetyl-CoA is oxidised to carbon dioxide with production of NADH, FADH₂ and GTP/ATP. It is also called the citric acid cycle or tricarboxylic acid cycle. It was described by Hans Adolf Krebs in 1937. In eukaryotes it occurs mainly in the mitochondrial matrix; succinate dehydrogenase is located in the inner mitochondrial membrane.
+
+```text
+Acetyl-CoA + Oxaloacetate (4C)
+                 ↓
+             Citrate (6C)
+                 ↓
+            Isocitrate (6C)
+                 ↓ NADH + CO₂
+         α-Ketoglutarate (5C)
+                 ↓ NADH + CO₂
+           Succinyl-CoA (4C)
+                 ↓ GTP/ATP
+             Succinate (4C)
+                 ↓ FADH₂
+             Fumarate (4C)
+                 ↓
+              Malate (4C)
+                 ↓ NADH
+          Oxaloacetate (4C) → repeats
+```
+
+| Step | Enzyme |
+|---|---|
+| Oxaloacetate + acetyl-CoA → citrate | Citrate synthase |
+| Citrate → isocitrate | Aconitase |
+| Isocitrate → α-ketoglutarate | Isocitrate dehydrogenase |
+| α-Ketoglutarate → succinyl-CoA | α-Ketoglutarate dehydrogenase |
+| Succinyl-CoA → succinate | Succinyl-CoA synthetase |
+| Succinate → fumarate | Succinate dehydrogenase |
+| Fumarate → malate | Fumarase |
+| Malate → oxaloacetate | Malate dehydrogenase |
+
+| Product | Per acetyl-CoA | Per glucose |
+|---|---|---|
+| NADH | 3 | 6 |
+| FADH₂ | 1 | 2 |
+| GTP/ATP | 1 | 2 |
+| CO₂ | 2 | 4 |
+
+Significance: NADH and FADH₂ supply electrons to the electron transport chain for ATP production. The cycle also supplies intermediates for biosynthesis.
+
+## Q4. Differentiate glycolysis and Krebs cycle. (5 marks)
+**Answer:**
+
+| Glycolysis | Krebs cycle |
+|---|---|
+| Cytoplasm | Mainly mitochondrial matrix |
+| Glucose is initial substrate | Acetyl-CoA is initial fuel |
+| Ten reactions | Eight reactions |
+| Produces pyruvate | Releases CO₂ |
+| Linear pathway | Cyclic pathway |
+| 2 net ATP per glucose | 2 GTP/ATP per glucose |
+| No direct oxygen requirement | Indirectly depends on oxygen in aerobic respiration |
+
+## Q5. Explain the role of glycolysis and Krebs cycle in cellular respiration. (5–10 marks)
+**Answer:** Cellular respiration breaks down nutrients to produce ATP. Glycolysis converts glucose into two pyruvate molecules. Pyruvate oxidation produces acetyl-CoA, which enters the Krebs cycle. The cycle oxidises acetyl-CoA and produces NADH, FADH₂, GTP/ATP and CO₂. NADH and FADH₂ supply electrons to the electron transport chain, where most ATP is produced by oxidative phosphorylation. Complete aerobic oxidation of glucose generally yields about 30–32 ATP in eukaryotic cells.
+
+## Q6. Why is ATP called the energy currency of the cell? (1.5–5 marks)
+**Answer:** ATP (adenosine triphosphate) consists of adenine, ribose and three phosphate groups. It is called the energy currency of the cell because it stores and transfers usable chemical energy for cellular activities such as muscle contraction, active transport and biosynthesis.
+
+ATP + H₂O → ADP + Pi + energy.
+
