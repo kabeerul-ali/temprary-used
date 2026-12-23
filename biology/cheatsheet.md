@@ -12,3 +12,14 @@
 - Pea selection: short life cycle, many seeds, contrasting traits, pure lines, controlled pollination.
 
 [Full exam-ready answers](answers.md)
+
+## Topic 2 — Enzymes
+- Biological catalysts; lower activation energy.
+- E + S ⇌ ES → E + P.
+- Models: Lock and Key, Induced Fit.
+- Traditional classes (OTHLIL): Oxidoreductases, Transferases, Hydrolases, Lyases, Isomerases, Ligases. Modern seventh: Translocases.
+- Michaelis-Menten: v = Vmax[S]/(Km + [S]).
+- Km: substrate concentration at half Vmax; Vmax: maximum velocity.
+- Apoenzyme + required cofactor = holoenzyme.
+- Factors: temperature, pH, substrate/enzyme concentration, inhibitors.
+- Monitor substrate decrease or product increase over time.
