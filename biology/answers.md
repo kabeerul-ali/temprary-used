@@ -560,3 +560,51 @@ Example: 100 bacteria after three generations = 100 × 2³ = 800 bacteria.
 
 For the combined sterilization and growth curve PYQ, combine Q2 and Q5. Microbial culture and isolation questions are reserved for Topic 12.
 
+# Topic 7 — Model Organisms
+
+## Q1. Define model organism. (1.5 marks)
+**Answer:** A model organism is a non-human organism extensively studied to understand biological processes, genetics and diseases, with the expectation that findings can be applied to other organisms. Examples: E. coli, Drosophila and mouse.
+PYQ: January 2023.
+
+## Q2. What are model organisms? Explain their characteristics and importance with examples. (5–10 marks)
+**Answer:** Model organisms are organisms selected for scientific research to understand fundamental biological processes, genetics, development and diseases.
+
+Characteristics of an ideal model organism:
+1. Short life cycle.
+2. High reproductive rate.
+3. Easy laboratory maintenance.
+4. Low cultivation cost.
+5. Well-characterized genome.
+6. Ease of genetic study and manipulation.
+7. Relevant biological similarities to organisms being studied.
+
+| Scientific name | Common name | Research use |
+|---|---|---|
+| Escherichia coli | Bacterium | Molecular biology, genetic engineering |
+| Saccharomyces cerevisiae | Yeast | Eukaryotic genetics and cell cycle |
+| Drosophila melanogaster | Fruit fly | Inheritance, mutations, development |
+| Caenorhabditis elegans | Roundworm | Ageing, development, programmed cell death |
+| Danio rerio | Zebrafish | Embryonic development and regeneration |
+| Mus musculus | Mouse | Mammalian genetics and human diseases |
+| Arabidopsis thaliana | Thale cress | Plant genetics and development |
+
+Importance: model organisms help study gene function, diseases, drug development, growth and biotechnology.
+
+Conclusion: model organisms provide valuable information about fundamental biological processes.
+PYQs: December 2023 Sets 1 and 2; December 2024 CE.
+
+## Q3. Why is E. coli used as a model organism? (1.5–5 marks)
+**Answer:** E. coli is widely used in molecular biology because it has a short generation time (approximately 20 minutes under optimal conditions), is economical and easy to maintain, has a well-characterized genome and is relatively easy to manipulate genetically. Its plasmids are useful in recombinant DNA technology. It is used in gene cloning and recombinant protein production, including human insulin.
+PYQ: December 2024.
+
+## Q4. Explain applications of model organisms. (5 marks)
+**Answer:** Model organisms are used to study gene function, inheritance, mutations, disease mechanisms, potential medicines, embryonic development, cell division, metabolism and recombinant protein production.
+
+## Q5. Name different model organisms and their uses. (5 marks)
+**Answer:** Use the scientific names, common names and applications table in Q2.
+
+## Q6. Explain advantages and limitations of model organisms. (5 marks)
+**Answer:** Advantages include easy maintenance, reduced research time and cost, controlled experiments and usefulness in genetic and disease research. Limitations include biological differences between species, limited applicability of some findings to humans, ethical concerns in animal research and the inability of any single model to represent all biological processes.
+
+Q4–Q6 are supplementary practice questions, not independently verified verbatim PYQs.
+
