@@ -285,3 +285,91 @@ Significance: NADH and FADH₂ supply electrons to the electron transport chain 
 
 ATP + H₂O → ADP + Pi + energy.
 
+# Topic 4 — Prokaryotic and Eukaryotic Cells
+
+## Q1. What are prokaryotic cells? (1.5–5 marks)
+**Answer:** Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles. Their genetic material is located in a region called the nucleoid. They generally contain circular DNA and 70S ribosomes and reproduce by binary fission. Examples: bacteria and archaea.
+
+## Q2. What are eukaryotic cells? (1.5–5 marks)
+**Answer:** Eukaryotic cells possess a membrane-bound nucleus and membrane-bound organelles such as mitochondria, Golgi apparatus and endoplasmic reticulum. Their nuclear DNA is linear, cytoplasmic ribosomes are 80S, and cell division occurs by mitosis or meiosis. Examples: plants, animals, fungi and protists.
+
+## Q3. Differentiate between prokaryotic and eukaryotic cells with labelled diagrams. (10 marks)
+**Answer:** Cells are classified into prokaryotic and eukaryotic cells based on cellular organisation. Prokaryotic cells lack a membrane-bound nucleus, whereas eukaryotic cells possess a true nucleus.
+
+```text
+Typical bacterium             Typical animal cell
+   _______________               ______________
+  / Cell wall      \             / Cell membrane\
+ |  _____________   |           |   _________    |
+ | | ~ DNA       |  |           |  | Nucleus |   |
+ | | (nucleoid)  |  |           |  |   DNA   |   |
+ | | . Ribosomes |  |           |  |_________|   |
+ | | o Plasmid   |  |           |  ~ ER   .      |
+ | | Cytoplasm   |  |           |  Golgi  ()     |
+ | |_____________|  |           |  Mitochondrion |
+  \_______________ /            \______________/
+   Inner boundary:                Cytoplasm and
+   plasma membrane                ribosomes
+```
+
+| Basis | Prokaryotic | Eukaryotic |
+|---|---|---|
+| Typical size | 0.1–5 µm | 10–100 µm |
+| Nucleus | Absent | Present |
+| Nuclear membrane | Absent | Present |
+| DNA | Usually circular | Linear nuclear DNA |
+| Chromosomes | Usually one main chromosome | Multiple chromosomes |
+| Ribosomes | 70S | 80S in cytoplasm |
+| Mitochondria | Absent | Generally present |
+| Golgi apparatus | Absent | Present |
+| Endoplasmic reticulum | Absent | Present |
+| Division | Generally binary fission | Mitosis or meiosis |
+| Organisation | Generally unicellular | Unicellular or multicellular |
+| Examples | Bacteria, archaea | Plants, animals, fungi |
+
+Conclusion: Prokaryotic cells have simpler cellular organisation, whereas eukaryotic cells have specialised membrane-bound organelles.
+
+## Q4. Explain classification based on cellularity and ultrastructure. (5–10 marks)
+**Answer:** Based on cellularity, organisms are classified as unicellular and multicellular. Unicellular organisms consist of one cell that performs all essential life processes, e.g. Amoeba, bacteria and yeast. Multicellular organisms consist of many cells that perform specialised functions, e.g. humans and plants.
+
+Based on ultrastructure, organisms are classified as prokaryotic and eukaryotic. Prokaryotic organisms lack a membrane-bound nucleus and membrane-bound organelles, e.g. bacteria. Eukaryotic organisms possess a membrane-bound nucleus and membrane-bound organelles, e.g. plants and animals.
+
+## Q5. Differentiate between unicellular and multicellular organisms. (5 marks)
+**Answer:**
+
+| Unicellular | Multicellular |
+|---|---|
+| Single cell | Many cells |
+| One cell performs all life processes | Cells may perform specialised functions |
+| Generally microscopic | Often visible to naked eye |
+| True tissues absent | Tissues and organs may be present |
+| Amoeba, bacteria | Humans, plants |
+
+## Q6. Write functions of cell organelles. (5 marks)
+**Answer:**
+
+| Organelle | Function |
+|---|---|
+| Nucleus | Stores genetic information and regulates cell activities |
+| Mitochondria | ATP production during aerobic respiration |
+| Ribosomes | Protein synthesis |
+| Golgi apparatus | Modifies, packages and transports proteins |
+| Endoplasmic reticulum | Protein and lipid synthesis |
+| Lysosomes | Intracellular digestion |
+| Cell membrane | Regulates movement of substances |
+| Chloroplast | Photosynthesis |
+| Vacuole | Storage of water, nutrients and wastes |
+
+## Q7. Important short questions (1.5 marks each)
+
+| Question | Answer |
+|---|---|
+| What is a cell? | The basic structural and functional unit of life. |
+| What is a nucleoid? | The non-membrane-bound region containing prokaryotic genetic material. |
+| What is a plasmid? | A small, usually circular, independently replicating extrachromosomal DNA molecule. |
+| What is binary fission? | Division of one parent cell into two daughter cells. |
+| What is the function of ribosomes? | Protein synthesis. |
+| Why are mitochondria called the powerhouse of the cell? | They produce most ATP during aerobic respiration. |
+| Give examples of unicellular organisms. | Amoeba, bacteria and yeast. |
+| Give examples of multicellular organisms. | Humans and plants. |
+
