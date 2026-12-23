@@ -11,4 +11,4 @@
 - Allele: alternative form of a gene.
 - Pea selection: short life cycle, many seeds, contrasting traits, pure lines, controlled pollination.
 
-[Full exam-ready answers](mendel-answers.md)
+[Full exam-ready answers](answers.md)
