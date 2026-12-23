@@ -61,3 +61,14 @@
 - N = N₀ × 2ⁿ; generation time g = t/n.
 - E. coli generation time approximately 20 minutes under optimal conditions.
 
+## Topic 7 — Model Organisms
+- Model organism: organism studied to understand biological processes applicable to other organisms.
+- Ideal characteristics: short life cycle, high reproduction, easy maintenance, low cost, known genome, ease of genetic manipulation, relevant biological similarity.
+- E. coli: genetic engineering; approximately 20-minute generation time under optimal conditions.
+- Yeast (S. cerevisiae): cell cycle.
+- Fruit fly (D. melanogaster): inheritance.
+- Roundworm (C. elegans): ageing and programmed cell death.
+- Zebrafish (D. rerio): embryonic development.
+- Mouse (M. musculus): mammalian disease research.
+- Arabidopsis thaliana: plant genetics.
+
