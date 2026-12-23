@@ -12,7 +12,8 @@ export async function renderProject(project,{dir,signal,onProgress=()=>{},onVoic
  const [width,height]=project.video==='short'?[1080,1920]:[1920,1080],fps=Number(env.RENDER_FPS||30),total=Math.ceil(project.duration*fps);
  if(![15,24,30].includes(fps))throw Error('RENDER_FPS must be 15, 24 or 30');
  await mkdir(dir,{recursive:true});const id=randomUUID(),tmp=path.join(dir,id+'.tmp.mp4'),output=path.join(dir,id+'.mp4');
- const voiceTask=prepareVoices(project,{cacheDir:path.join(dir,'voice-cache'),env,signal,onVoiceProgress});voiceTask.catch(()=>{});
+ const voiceDir=path.join(dir,'voice-work',id),voiceController=new AbortController();const voiceSignal=signal?AbortSignal.any([signal,voiceController.signal]):voiceController.signal;
+ const voiceTask=prepareVoices(project,{cacheDir:voiceDir,env,signal:voiceSignal,onVoiceProgress});voiceTask.catch(()=>{});
  const webm=path.join(dir,id+'.webm'),recording=webm+'.tmp';
  let browser,encoder,done;const converted=path.join(dir,id+'.converted.mp4');
  const abort=()=>{encoder?.kill();browser?.close().catch(()=>{})};
@@ -47,10 +48,10 @@ export async function renderProject(project,{dir,signal,onProgress=()=>{},onVoic
  if(!inputProbe.streams.some(s=>s.codec_type==='video'))throw Error('Browser recording contains no video track');
  const hasAudio=inputProbe.streams.some(s=>s.codec_type==='audio');
  await rename(recording,webm);
- onProgress({stage:'waiting for audio',frames:total,total});
- const voices=await voiceTask;signal?.throwIfAborted();
  onProgress({stage:'converting MP4',frames:total,total});
  await exec(env.FFMPEG_PATH||'ffmpeg',['-hide_banner','-loglevel','error','-y','-i',webm,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-threads','2','-c:a','aac','-vf','tpad=stop_mode=clone:stop_duration=1','-r',String(fps),'-t',String(project.duration),converted],{signal,timeout:Math.max(120000,project.duration*10000)});
+ onProgress({stage:'waiting for audio',frames:total,total});
+ const voices=await voiceTask;signal?.throwIfAborted();
  const args=['-hide_banner','-loglevel','error','-y','-i',converted];
  for(const v of voices)args.push('-i',v.file);
  if(voices.length){const filters=voices.map((v,i)=>'['+(i+1)+':a]adelay='+Math.round(v.start*1000)+':all=1[a'+i+']');filters.push((hasAudio?'[0:a]':'')+voices.map((_,i)=>'[a'+i+']').join('')+'amix=inputs='+(voices.length+(hasAudio?1:0))+':normalize=0,apad,alimiter=limit=0.95[a]');args.push('-filter_complex',filters.join(';'),'-map','0:v','-map','[a]','-c:a','aac');}else args.push('-map','0:v','-map','0:a?','-c:a','copy');
@@ -61,5 +62,5 @@ export async function renderProject(project,{dir,signal,onProgress=()=>{},onVoic
  onProgress({stage:'merging',frames:total,total});await done;
  const {stdout}=await exec(env.FFPROBE_PATH||'ffprobe',['-v','error','-show_streams','-show_format','-of','json',tmp],{timeout:20000});const probe=JSON.parse(stdout),video=probe.streams.find(s=>s.codec_type==='video');if(video?.width!==width||video?.height!==height||Math.abs(Number(probe.format.duration)-project.duration)>0.15)throw Error('Output verification failed');
  await rename(tmp,output);onProgress({stage:'complete',frames:total,total});return {file:output,id,width,height,duration:Number(probe.format.duration)};
- }finally{signal?.removeEventListener('abort',abort);encoder?.kill();await browser?.close().catch(()=>{});await rm(tmp,{force:true});await rm(converted,{force:true});await rm(recording,{force:true});}
+ }finally{voiceController.abort();await voiceTask.catch(()=>{});await rm(voiceDir,{recursive:true,force:true});signal?.removeEventListener('abort',abort);encoder?.kill();await browser?.close().catch(()=>{});await rm(tmp,{force:true});await rm(converted,{force:true});await rm(recording,{force:true});}
 }
