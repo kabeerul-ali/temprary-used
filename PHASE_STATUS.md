@@ -23,3 +23,5 @@ Recorder replacement: browser MediaRecorder WebM, parallel Fish Audio and offlin
 Voice catalog: all 46 supplied aliases supported via shared registry in JSON schema, asset UI and backend voice resolution. Environment template includes all aliases; actual IDs remain local. Regression tests added, execution and live voice verification pending.
 
 Refactor initial backend: Atlas story metadata, local SQLite queue retained, direct WebM audio capture and two-step MP4 conversion/mix. Runtime tests pending.
+
+Router UI refactor: dashboard, short/long create and upload, manage and library. YouTube single upload only; Instagram and batch upload pending. Asset library routes removed; obsolete files not yet deleted. Atlas/local queue synchronization and all runtime verification pending.
