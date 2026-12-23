@@ -1,0 +1,39 @@
+{
+  "title": "बंद अलमारी की पहेली",
+  "visibility": "private",
+  "description": "एक काल्पनिक तर्क पहेली।",
+  "tags": [
+    "HindiRiddle",
+    "Shorts"
+  ],
+  "video": "short",
+  "duration": 45,
+  "html_canva": "<!doctype html><canvas width=\"1080\" height=\"1920\"></canvas><script>const c=document.querySelector('canvas'),x=c.getContext('2d');window.renderFrame=t=>{x.fillStyle='#101827';x.fillRect(0,0,1080,1920);x.textAlign='center';x.fillStyle='#fbbf24';x.font='bold 64px sans-serif';x.fillText('अलमारी की पहेली',540,220);for(let i=0;i<3;i++){x.fillStyle=t>=32&&i!==0?'#15803d':'#475569';x.fillRect(120+i*300,450,240,500);x.fillStyle='white';x.fillText(['A','B','C'][i],240+i*300,700)}x.fillStyle='white';x.font='48px sans-serif';x.fillText(t<12?'सिर्फ एक बयान सच है':t<25?'A: चाबी B में है':t<32?'B: चाबी B में नहीं है': 'B या C — दोनों संभव',540,1200);x.fillText('C: चाबी A में है',540,1320);x.fillStyle='#fbbf24';x.fillRect(60,1750,960*t/45,12)};window.scheduleAudio=(ctx,duration,destination)=>{const out=destination||ctx.destination,b=ctx.currentTime;for(let t=0;t<duration;t+=0.5){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=110;g.gain.setValueAtTime(0,b+t);g.gain.linearRampToValueAtTime(.035,b+t+.03);g.gain.linearRampToValueAtTime(0,b+Math.min(t+.49,duration));o.connect(g).connect(out);o.start(b+t);o.stop(b+Math.min(t+.5,duration))}};renderFrame(0)</script>",
+  "voices": [
+    {
+      "character_voice": "SUSPENSE_NARRATOR",
+      "speech": "तीन अलमारियां हैं। सिर्फ एक बयान सच है।",
+      "start_time": 1
+    },
+    {
+      "character_voice": "SUSPENSE_NARRATOR",
+      "speech": "पहला कहता है, चाबी बी में है।",
+      "start_time": 8
+    },
+    {
+      "character_voice": "SUSPENSE_NARRATOR",
+      "speech": "दूसरा कहता है, चाबी बी में नहीं है।",
+      "start_time": 15
+    },
+    {
+      "character_voice": "SUSPENSE_NARRATOR",
+      "speech": "तीसरा कहता है, चाबी ए में है।",
+      "start_time": 22
+    },
+    {
+      "character_voice": "SUSPENSE_NARRATOR",
+      "speech": "क्या चाबी बी या सी में हो सकती है? दोनों संभव हैं। जानकारी अधूरी है!",
+      "start_time": 33
+    }
+  ]
+}
