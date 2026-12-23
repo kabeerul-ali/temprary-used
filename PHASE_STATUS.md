@@ -19,3 +19,5 @@ No phase is marked fully passed without acceptance evidence. Fish Audio model he
 Performance patch: direct Canvas JPEG extraction, configurable FPS (24 default), ultrafast encoding. Benchmark and visual quality verification pending. Voice identity remains user-configured.
 
 Recorder replacement: browser MediaRecorder WebM, parallel Fish Audio and offline procedural audio, final MP4 conversion, WebM endpoint. Runtime verification pending; WebM is silent intermediate, MP4 contains mixed audio. Live thumbnails not implemented in replacement.
+
+Voice catalog: all 46 supplied aliases supported via shared registry in JSON schema, asset UI and backend voice resolution. Environment template includes all aliases; actual IDs remain local. Regression tests added, execution and live voice verification pending.

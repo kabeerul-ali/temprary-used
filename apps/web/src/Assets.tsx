@@ -1,5 +1,5 @@
 import React,{useEffect,useState} from 'react';
-const aliases=['HORROR_VOICE','GIRL_VOICE','FIRST_NARRATOR','JOKE_VOICE'];
+import {aliases} from '../../../packages/schema/voice-aliases.mjs';
 export default function Assets({kind}:{kind:string}){const [items,setItems]=useState<any[]>([]),[id,setId]=useState(''),[name,setName]=useState(''),[voiceAlias,setVoice]=useState(aliases[0]),[code,setCode]=useState(''),[message,setMessage]=useState('');
 async function load(){try{const r=await fetch('/api/assets');if(!r.ok)throw Error('Load failed');setItems(await r.json())}catch(e){setMessage(String(e))}}useEffect(()=>{load()},[]);
 async function save(){try{const payload={id,name,kind,...(['voice','character'].includes(kind)?{voiceAlias}:{}),...(kind!=='voice'?{code}:{})};const r=await fetch('/api/assets/'+encodeURIComponent(id),{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});if(!r.ok)throw Error(JSON.stringify(await r.json()));setMessage('Saved');await load()}catch(e){setMessage(String(e))}}
