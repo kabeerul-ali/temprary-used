@@ -373,3 +373,95 @@ Based on ultrastructure, organisms are classified as prokaryotic and eukaryotic.
 | Give examples of unicellular organisms. | Amoeba, bacteria and yeast. |
 | Give examples of multicellular organisms. | Humans and plants. |
 
+# Topic 5 — DNA, RNA and Genetic Code
+
+## Q1. Explain the structure of DNA and its importance as genetic material. (10 marks)
+**Answer:** DNA stands for Deoxyribonucleic Acid. It is hereditary material that stores and transfers genetic information. Watson and Crick proposed the double helix model in 1953, drawing on experimental evidence from Franklin, Wilkins and others.
+
+DNA consists of two antiparallel polynucleotide strands forming a double helix. Each nucleotide contains deoxyribose sugar, phosphate and a nitrogenous base. The four bases are adenine (A), thymine (T), guanine (G) and cytosine (C). A pairs with T through two hydrogen bonds, while G pairs with C through three hydrogen bonds. Sugar and phosphate form the outer backbone.
+
+```text
+5' sugar-phosphate     sugar-phosphate 3'
+       | A == T |
+       | G ≡  C |
+       | T == A |
+       | C ≡  G |
+3'     |        |     5'
+Complementary antiparallel strands
+```
+
+Functions: stores hereditary information, transfers it to offspring, directs protein synthesis through RNA, regulates cellular activities through gene expression and replicates before cell division.
+
+## Q2. Differentiate between DNA and RNA. (5 marks)
+**Answer:**
+
+| Basis | DNA | RNA |
+|---|---|---|
+| Full form | Deoxyribonucleic acid | Ribonucleic acid |
+| Sugar | Deoxyribose | Ribose |
+| Strands | Usually double | Usually single |
+| Bases | A,T,G,C | A,U,G,C |
+| Pairing | A–T, G–C | A–U, G–C |
+| Stability | More stable | Generally less stable |
+| Location in eukaryotes | Mainly nucleus | Nucleus and cytoplasm |
+| Function | Stores genetic information | Gene expression and protein synthesis |
+
+## Q3. What is genetic code? Explain its characteristics with examples. (10 marks)
+**Answer:** The genetic code is the set of rules by which the nucleotide sequence of mRNA determines the amino acid sequence of a protein. A codon is a sequence of three nucleotides. The standard code has 64 codons: 61 sense codons and three stop codons.
+
+1. Triplet: each codon contains three nucleotides.
+2. Degenerate: several codons may specify the same amino acid.
+3. Unambiguous: each codon specifies one amino acid or stop signal in the standard code.
+4. Nearly universal: almost the same in all organisms, with exceptions.
+5. Non-overlapping: nucleotides are generally read once in a reading frame.
+6. Comma-less: codons are read continuously.
+7. Start codon: AUG usually initiates translation and codes for methionine.
+8. Stop codons: UAA, UAG and UGA terminate translation.
+
+Example: 5′-AUG UUU GGG UAA-3′ → Methionine–Phenylalanine–Glycine–Stop.
+
+## Q4. What is RNA? Explain its types and functions. (5 marks)
+**Answer:** RNA is ribonucleic acid, generally a single-stranded nucleic acid containing ribose, phosphate and A, U, G and C bases.
+
+| Type | Function |
+|---|---|
+| Messenger RNA (mRNA) | Carries genetic information to ribosomes |
+| Transfer RNA (tRNA) | Carries specific amino acids to ribosomes |
+| Ribosomal RNA (rRNA) | Forms part of ribosomes and participates in protein synthesis |
+
+## Q5. Explain replication, transcription and translation. (10 marks)
+**Answer:** The central dogma describes information flow from DNA to RNA to protein.
+
+- Replication: synthesis of a DNA copy before cell division. It is semi-conservative: each daughter DNA has one parental and one new strand.
+- Transcription: synthesis of RNA from a DNA template by RNA polymerase.
+- Translation: synthesis of protein according to the mRNA sequence on ribosomes with the help of tRNA.
+
+Diagram: DNA → DNA (replication); DNA → RNA (transcription) → Protein (translation).
+
+## Q6. What is a nucleotide? Explain its structure. (1.5–5 marks)
+**Answer:** A nucleotide is the basic structural unit of DNA and RNA. It consists of a nitrogenous base, pentose sugar and phosphate group.
+
+Diagram: Phosphate — Pentose sugar — Nitrogenous base.
+
+Examples of DNA nucleotides: dAMP, dTMP, dGMP and dCMP.
+
+## Q7. What is a nucleosome? (1.5 marks)
+**Answer:** A nucleosome is the basic structural unit of chromatin. It consists of approximately 147 base pairs of DNA wrapped around a core of eight histone proteins. It helps package DNA inside the nucleus.
+
+## Q8. Why is DNA called the blueprint of life? (1.5 marks)
+**Answer:** DNA contains genetic instructions required for growth, development, reproduction and functioning of living organisms.
+
+## Q9. What are termination codons? (1.5 marks)
+**Answer:** Termination codons signal the end of protein synthesis. The three standard stop codons are UAA, UAG and UGA.
+
+## Q10. What is gene mapping? (1.5 marks)
+**Answer:** Gene mapping is the process of determining the location and relative positions of genes on a chromosome. It helps study inheritance and identify genes associated with genetic disorders.
+
+## Q11. Differentiate between nucleoside and nucleotide. (3 marks)
+**Answer:** A nucleoside contains sugar and nitrogenous base, e.g. adenosine. A nucleotide contains sugar, nitrogenous base and phosphate group, e.g. AMP.
+
+## Q12. What are the major molecules present in DNA and RNA? (5 marks)
+**Answer:** DNA and RNA are polymers of nucleotides. Each nucleotide contains a pentose sugar, phosphate and nitrogenous base. DNA contains deoxyribose and A, T, G, C; RNA contains ribose and A, U, G, C. Nucleotides are joined by phosphodiester bonds.
+
+For the combined Mendel's laws and genetic code PYQ, combine Topic 1 Q1 and Topic 5 Q3.
+
