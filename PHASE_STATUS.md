@@ -21,3 +21,5 @@ Performance patch: direct Canvas JPEG extraction, configurable FPS (24 default),
 Recorder replacement: browser MediaRecorder WebM, parallel Fish Audio and offline procedural audio, final MP4 conversion, WebM endpoint. Runtime verification pending; WebM is silent intermediate, MP4 contains mixed audio. Live thumbnails not implemented in replacement.
 
 Voice catalog: all 46 supplied aliases supported via shared registry in JSON schema, asset UI and backend voice resolution. Environment template includes all aliases; actual IDs remain local. Regression tests added, execution and live voice verification pending.
+
+Refactor initial backend: Atlas story metadata, local SQLite queue retained, direct WebM audio capture and two-step MP4 conversion/mix. Runtime tests pending.
