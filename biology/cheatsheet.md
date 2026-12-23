@@ -40,3 +40,15 @@
 - Nucleus: DNA; ribosome: protein synthesis; mitochondria: ATP; Golgi: packaging; ER: protein/lipid synthesis; chloroplast: photosynthesis.
 - For 10 marks: definition + two labelled diagrams + comparison table + conclusion.
 
+## Topic 5 — DNA, RNA and Genetic Code
+- DNA: deoxyribose, A T G C, usually double-stranded; Watson and Crick model (1953).
+- RNA: ribose, A U G C, usually single-stranded; mRNA message, tRNA amino acids, rRNA ribosome.
+- A–T: 2 hydrogen bonds; G–C: 3 hydrogen bonds.
+- Nucleotide = sugar + base + phosphate; nucleoside = sugar + base.
+- Nucleosome: approximately 147 bp DNA around eight histones.
+- Codon: three nucleotides; 64 total, 61 sense, 3 stop.
+- AUG: start/methionine; UAA, UAG, UGA: stop.
+- Code: triplet, degenerate, unambiguous, nearly universal, non-overlapping, comma-less.
+- Replication: DNA → DNA; transcription: DNA → RNA; translation: RNA → protein.
+- Gene mapping: location and relative positions of genes on chromosomes.
+
