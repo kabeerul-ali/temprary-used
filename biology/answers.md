@@ -465,3 +465,98 @@ Examples of DNA nucleotides: dAMP, dTMP, dGMP and dCMP.
 
 For the combined Mendel's laws and genetic code PYQ, combine Topic 1 Q1 and Topic 5 Q3.
 
+# Topic 6 — Sterilization and Bacterial Growth Curve
+
+## Q1. Define sterilization. (1.5 marks)
+**Answer:** Sterilization is the process of destroying or removing all forms of microbial life, including bacteria, fungi, viruses and bacterial spores, from an object, surface or medium.
+
+## Q2. Explain different methods of sterilization. (10 marks)
+**Answer:** Sterilization eliminates all forms of microbial life, including bacterial spores. It is used in laboratories, hospitals and pharmaceutical industries.
+
+Physical methods:
+1. Dry heat: destroys microorganisms mainly through oxidative damage. A hot air oven is used for compatible glassware, metal instruments, oils and powders.
+2. Moist heat: destroys microorganisms by protein denaturation. An autoclave uses saturated steam under pressure.
+3. Filtration: removes microorganisms from heat-sensitive liquids or air using suitable filters.
+4. Radiation: ionizing radiation such as gamma radiation damages microbial genetic material and is used for disposable medical equipment. UV is mainly used for disinfection.
+
+Chemical methods:
+1. Gaseous sterilization: ethylene oxide is used for compatible heat-sensitive equipment.
+2. Liquid chemical sterilization: suitable sterilants such as peracetic acid are used under validated conditions.
+
+The method depends on material compatibility and sensitivity to heat, moisture and chemicals.
+
+## Q3. Explain the principle and working of an autoclave. (5 marks)
+**Answer:** An autoclave sterilizes using saturated steam under pressure. Moist heat destroys microorganisms, including bacterial spores, through protein denaturation. Water is heated to generate steam; air is removed and the materials are exposed to steam for the required time. A commonly cited textbook condition is 121°C at approximately 15 psi gauge pressure for 15–20 minutes; actual cycles depend on load and validated procedures. It is used for compatible culture media, glassware, instruments and laboratory waste.
+
+Diagram labels: pressure gauge, safety valve, lid, sterilization chamber, material basket, water and heater.
+
+## Q4. Differentiate between sterilization and disinfection. (5 marks)
+**Answer:**
+
+| Sterilization | Disinfection |
+|---|---|
+| Eliminates all forms of microbial life | Eliminates many or most pathogenic microorganisms |
+| Eliminates bacterial spores | Does not necessarily eliminate spores |
+| Used where complete microbial elimination is required | Mainly used to reduce infection risk on surfaces |
+| Example: autoclaving | Example: alcohol surface disinfection |
+
+## Q5. Explain the bacterial growth curve with a labelled diagram. (5–10 marks)
+**Answer:** The bacterial growth curve represents changes in viable bacterial cell number with time in a closed culture system.
+
+```text
+Log viable cell number
+  |                 __________
+  |                /          \
+  |               /            \
+  |______________/              \____
+  +----------------------------------> Time
+       Lag       Log   Stationary Death
+```
+
+1. Lag phase: bacteria adapt to the environment and synthesize cellular components; little or no population increase occurs.
+2. Log phase: bacteria divide rapidly by binary fission and population increases exponentially.
+3. Stationary phase: nutrients become limited and wastes accumulate; growth and death rates are approximately equal.
+4. Death phase: death exceeds growth and viable cell number decreases.
+
+Significance: helps understand microbial growth, metabolism and environmental effects.
+
+## Q6. Explain bacterial growth kinetics. (5 marks)
+**Answer:** Bacterial growth kinetics describes the rate of increase in bacterial population. During exponential growth under constant favourable conditions, the population doubles each generation.
+
+N = N₀ × 2ⁿ, where N is final population, N₀ is initial population and n is number of generations.
+
+Generation time is the time required for the population to double: g = t/n, where t is elapsed growth time.
+
+Example: 100 bacteria after three generations = 100 × 2³ = 800 bacteria.
+
+## Q7. Explain the growth curve of E. coli. (5 marks)
+**Answer:** Escherichia coli is a unicellular prokaryotic bacterium that reproduces by binary fission. Its growth curve has lag, log, stationary and death phases. Cells adapt in lag phase, multiply exponentially in log phase, maintain approximately constant viable population in stationary phase and decline in death phase. Under optimal laboratory conditions its generation time can be approximately 20 minutes. Draw the curve in Q5.
+
+## Q8. Name three methods of sterilization. (1.5 marks)
+**Answer:** Moist heat (autoclave), dry heat (hot air oven) and ionizing radiation (gamma radiation).
+
+## Q9. Differentiate between dry heat and moist heat sterilization. (5 marks)
+**Answer:**
+
+| Dry heat | Moist heat |
+|---|---|
+| Hot air | Steam |
+| Mainly oxidative damage | Mainly protein denaturation |
+| Hot air oven | Autoclave |
+| Generally higher temperature and longer exposure | Generally lower temperature and shorter exposure |
+| Glassware, oils, powders | Compatible culture media and instruments |
+
+## Q10. Important short questions (1.5 marks each)
+
+| Question | Answer |
+|---|---|
+| Define disinfection. | Elimination of many or most pathogenic microorganisms from inanimate objects, but not necessarily bacterial spores. |
+| Define generation time. | Time required for a bacterial population to double. |
+| Define binary fission. | Division of one parent cell into two daughter cells. |
+| Define log phase. | Phase of exponential population increase. |
+| Define stationary phase. | Phase in which growth and death rates are approximately equal. |
+| What is an autoclave? | Instrument for sterilization using saturated steam under pressure. |
+| Define pasteurization. | Controlled heat treatment to reduce harmful microorganisms in food and beverages; not sterilization. |
+
+For the combined sterilization and growth curve PYQ, combine Q2 and Q5. Microbial culture and isolation questions are reserved for Topic 12.
+
