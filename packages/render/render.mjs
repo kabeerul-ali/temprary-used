@@ -1,7 +1,7 @@
 import {chromium} from 'playwright';
 import {spawn,execFile} from 'node:child_process';
 import {promisify} from 'node:util';
-import {mkdir,rename,rm,writeFile,appendFile} from 'node:fs/promises';
+import {mkdir,rename,rm,writeFile,appendFile,stat,open} from 'node:fs/promises';
 import {once} from 'node:events';
 import path from 'node:path';
 import {randomUUID} from 'node:crypto';
@@ -34,20 +34,26 @@ export async function renderProject(project,{dir,signal,onProgress=()=>{},env=pr
  const audio=new AudioContext(),destination=audio.createMediaStreamDestination();
  await audio.resume();
  if(typeof window.scheduleAudio==='function'){const connect=AudioNode.prototype.connect;AudioNode.prototype.connect=function(target,...args){return connect.call(this,target===audio.destination?destination:target,...args)};await window.scheduleAudio(audio,duration,destination);}
- destination.stream.getAudioTracks().forEach(track=>stream.addTrack(track));
- const mimeType=['video/webm;codecs=vp8,opus','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));if(!mimeType)throw Error('WebM recording unavailable');
+ if(typeof window.scheduleAudio==='function')destination.stream.getAudioTracks().forEach(track=>stream.addTrack(track));
+ const mimeType=(stream.getAudioTracks().length?['video/webm;codecs=vp8,opus','video/webm']:['video/webm;codecs=vp8','video/webm']).find(t=>MediaRecorder.isTypeSupported(t));if(!mimeType)throw Error('WebM recording unavailable');
  const recorder=new MediaRecorder(stream,{mimeType,videoBitsPerSecond:5000000});
  let writes=Promise.resolve(),raf,timer;
- try{await new Promise((resolve,reject)=>{recorder.onerror=e=>reject(e.error||Error('Recorder failed'));recorder.ondataavailable=e=>{if(e.data.size)writes=writes.then(async()=>{const a=new Uint8Array(await e.data.arrayBuffer());let parts=[];for(let i=0;i<a.length;i+=16384)parts.push(String.fromCharCode(...a.subarray(i,i+16384)));await window.writeRecordingChunk(btoa(parts.join('')))});writes.catch(reject)};recorder.onstop=()=>writes.then(resolve,reject);recorder.start(1000);const start=performance.now();let last=-1;const tick=async()=>{try{const t=Math.min(duration,(performance.now()-start)/1000);await window.renderFrame(t);if(Math.floor(t)!==last){last=Math.floor(t);await window.recordProgress(t)}if(t<duration)raf=requestAnimationFrame(tick);else if(recorder.state==='recording')recorder.stop()}catch(e){reject(e)}};raf=requestAnimationFrame(tick);timer=setTimeout(()=>reject(Error('Recording timed out')),duration*1000+15000);});}finally{clearTimeout(timer);cancelAnimationFrame(raf);if(recorder.state==='recording')recorder.stop();stream.getTracks().forEach(t=>t.stop());await audio.close();}
+ try{await new Promise((resolve,reject)=>{recorder.onerror=e=>reject(e.error||Error('Recorder failed'));recorder.ondataavailable=e=>{if(e.data.size)writes=writes.then(async()=>{const a=new Uint8Array(await e.data.arrayBuffer());let parts=[];for(let i=0;i<a.length;i+=16384)parts.push(String.fromCharCode(...a.subarray(i,i+16384)));await window.writeRecordingChunk(btoa(parts.join('')))});writes.catch(reject)};recorder.onstop=()=>writes.then(resolve,reject);recorder.start(1000);const start=performance.now();let last=-1;const tick=async()=>{try{const t=Math.min(duration,(performance.now()-start)/1000);await window.renderFrame(t);if(Math.floor(t)!==last){last=Math.floor(t);await window.recordProgress(t)}if(t<duration)raf=requestAnimationFrame(tick);else if(recorder.state==='recording'){recorder.requestData();setTimeout(()=>{if(recorder.state==='recording')recorder.stop()},150)}}catch(e){reject(e)}};raf=requestAnimationFrame(tick);timer=setTimeout(()=>reject(Error('Recording timed out')),duration*1000+15000);});}finally{clearTimeout(timer);cancelAnimationFrame(raf);if(recorder.state==='recording')recorder.stop();stream.getTracks().forEach(t=>t.stop());await audio.close();}
  },{duration:project.duration,fps});
+ const size=(await stat(recording)).size;
+ const handle=await open(recording,'r');const header=Buffer.alloc(4);try{await handle.read(header,0,4,0)}finally{await handle.close()}
+ if(size<128||header.toString('hex')!=='1a45dfa3')throw Error('Invalid browser WebM: '+size+' bytes, header '+header.toString('hex'));
+ const inputProbe=JSON.parse((await exec(env.FFPROBE_PATH||'ffprobe',['-v','error','-show_streams','-of','json',recording],{timeout:20000})).stdout);
+ if(!inputProbe.streams.some(s=>s.codec_type==='video'))throw Error('Browser recording contains no video track');
+ const hasAudio=inputProbe.streams.some(s=>s.codec_type==='audio');
  await rename(recording,webm);
  onProgress({stage:'waiting for audio',frames:total,total});
  const voices=await voiceTask;signal?.throwIfAborted();
  onProgress({stage:'converting MP4',frames:total,total});
- await exec(env.FFMPEG_PATH||'ffmpeg',['-y','-i',webm,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-threads','2','-c:a','aac','-vf','tpad=stop_mode=clone:stop_duration=1','-r',String(fps),'-t',String(project.duration),converted],{signal,timeout:Math.max(120000,project.duration*10000)});
+ await exec(env.FFMPEG_PATH||'ffmpeg',['-hide_banner','-loglevel','error','-y','-i',webm,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-threads','2','-c:a','aac','-vf','tpad=stop_mode=clone:stop_duration=1','-r',String(fps),'-t',String(project.duration),converted],{signal,timeout:Math.max(120000,project.duration*10000)});
  const args=['-hide_banner','-loglevel','error','-y','-i',converted];
  for(const v of voices)args.push('-i',v.file);
- if(voices.length){const filters=voices.map((v,i)=>'['+(i+1)+':a]adelay='+Math.round(v.start*1000)+':all=1[a'+i+']');filters.push('[0:a]'+voices.map((_,i)=>'[a'+i+']').join('')+'amix=inputs='+(voices.length+1)+':normalize=0,apad,alimiter=limit=0.95[a]');args.push('-filter_complex',filters.join(';'),'-map','0:v','-map','[a]','-c:a','aac');}else args.push('-map','0:v','-map','0:a','-c:a','copy');
+ if(voices.length){const filters=voices.map((v,i)=>'['+(i+1)+':a]adelay='+Math.round(v.start*1000)+':all=1[a'+i+']');filters.push((hasAudio?'[0:a]':'')+voices.map((_,i)=>'[a'+i+']').join('')+'amix=inputs='+(voices.length+(hasAudio?1:0))+':normalize=0,apad,alimiter=limit=0.95[a]');args.push('-filter_complex',filters.join(';'),'-map','0:v','-map','[a]','-c:a','aac');}else args.push('-map','0:v','-map','0:a?','-c:a','copy');
  args.push('-c:v','copy','-t',String(project.duration),'-movflags','+faststart',tmp);
  encoder=spawn(env.FFMPEG_PATH||'ffmpeg',args,{stdio:['ignore','ignore','pipe'],windowsHide:true});
  let errors='';encoder.stderr.on('data',b=>{errors=(errors+b).slice(-4000)});
