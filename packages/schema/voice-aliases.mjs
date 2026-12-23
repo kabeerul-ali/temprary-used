@@ -44,5 +44,6 @@ export const aliases = [
   "ALIEN_VOICE",
   "KING_VOICE",
   "QUEEN_VOICE",
-  "HERO_VOICE"
+  "HERO_VOICE",
+  "TECNICAL_NAROTER"
 ];
