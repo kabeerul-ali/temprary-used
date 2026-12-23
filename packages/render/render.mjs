@@ -8,11 +8,11 @@ import {randomUUID} from 'node:crypto';
 import {previewDocument} from '../canvas-runtime/preview.mjs';
 import {prepareVoices} from '../voice/fish.mjs';
 const exec=promisify(execFile);
-export async function renderProject(project,{dir,signal,onProgress=()=>{},env=process.env}){
+export async function renderProject(project,{dir,signal,onProgress=()=>{},onVoiceProgress=()=>{},env=process.env}){
  const [width,height]=project.video==='short'?[1080,1920]:[1920,1080],fps=Number(env.RENDER_FPS||30),total=Math.ceil(project.duration*fps);
  if(![15,24,30].includes(fps))throw Error('RENDER_FPS must be 15, 24 or 30');
  await mkdir(dir,{recursive:true});const id=randomUUID(),tmp=path.join(dir,id+'.tmp.mp4'),output=path.join(dir,id+'.mp4');
- const voiceTask=prepareVoices(project,{cacheDir:path.join(dir,'voice-cache'),env,signal});voiceTask.catch(()=>{});
+ const voiceTask=prepareVoices(project,{cacheDir:path.join(dir,'voice-cache'),env,signal,onVoiceProgress});voiceTask.catch(()=>{});
  const webm=path.join(dir,id+'.webm'),recording=webm+'.tmp';
  let browser,encoder,done;const converted=path.join(dir,id+'.converted.mp4');
  const abort=()=>{encoder?.kill();browser?.close().catch(()=>{})};
