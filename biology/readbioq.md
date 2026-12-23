@@ -21,7 +21,7 @@ These topics recur across almost every paper. Prepare these first.
 
 **Must include:** Law of Dominance, Law of Segregation, Law of Independent Assortment; monohybrid and dihybrid cross; genotype/phenotype; suitable ratios (3:1 and 9:3:3:1).
 
-[Exam-ready answers](mendel-answers.md) | [Quick revision cheat sheet](cheatsheet.md)
+[Exam-ready answers](answers.md) | [Quick revision cheat sheet](cheatsheet.md)
 
 ## 2. Enzymes — Mechanism, Classification and Kinetics
 **Priority: Very High | Appears in all 6 paper versions**
