@@ -52,3 +52,12 @@
 - Replication: DNA → DNA; transcription: DNA → RNA; translation: RNA → protein.
 - Gene mapping: location and relative positions of genes on chromosomes.
 
+## Topic 6 — Sterilization and Bacterial Growth Curve
+- Sterilization: eliminates all microbial life including spores; disinfection does not necessarily eliminate spores.
+- Physical methods: dry heat, moist heat, filtration, ionizing radiation. Chemical: suitable gas or liquid sterilants.
+- Autoclave: saturated steam under pressure; textbook condition 121°C, approximately 15 psi gauge, 15–20 min; actual cycles depend on validated load requirements.
+- Hot air oven: dry heat; UV mainly disinfection.
+- Growth phases (LLSD): Lag (adaptation), Log (exponential growth), Stationary (growth ≈ death), Death (decline).
+- N = N₀ × 2ⁿ; generation time g = t/n.
+- E. coli generation time approximately 20 minutes under optimal conditions.
+
