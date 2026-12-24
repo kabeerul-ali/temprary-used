@@ -92,3 +92,12 @@
 - Reducing sugars: glucose, fructose, lactose, maltose; non-reducing: sucrose.
 - Digestible carbohydrate provides approximately 4 kcal/g.
 
+## Topic 10 — ATP and Energy Reactions
+- ATP = Adenosine Triphosphate = adenine + ribose + 3 phosphates; ADP has 2 phosphates.
+- ATP + H₂O → ADP + Pi + released free energy; ATP drives cellular work.
+- Endergonic: ΔG > 0, free energy required; exergonic: ΔG < 0, free energy released.
+- Endothermic: ΔH > 0, heat absorbed; exothermic: ΔH < 0, heat released.
+- Energy coupling: exergonic reaction drives endergonic process.
+- Anabolism builds molecules; catabolism breaks molecules.
+- Endo = input; exo = output; thermic = heat; gonic = free energy.
+
