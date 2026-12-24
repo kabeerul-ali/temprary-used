@@ -101,3 +101,12 @@
 - Anabolism builds molecules; catabolism breaks molecules.
 - Endo = input; exo = output; thermic = heat; gonic = free energy.
 
+## Topic 11 — Mitosis and Meiosis
+- Mitosis: one division, two generally identical cells, chromosome number unchanged.
+- Meiosis: two divisions, generally four haploid cells, chromosome number halved.
+- Human diploid = 46; haploid = 23.
+- PMAT: Prophase (condensation), Metaphase (alignment), Anaphase (separation), Telophase (nuclei reform).
+- Meiosis I separates homologues; meiosis II separates sister chromatids.
+- Prophase I: leptotene, zygotene, pachytene (crossing over), diplotene, diakinesis.
+- Cell cycle: G1 → S (DNA replication) → G2 → M.
+
