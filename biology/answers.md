@@ -840,3 +840,57 @@ C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + heat.
 
 For respiration and ATP production pathways, refer to Topic 3 rather than repeating them.
 
+# Topic 11 — Mitosis and Meiosis
+
+## Q1. Explain mitosis and its stages. (January 2023; December 2024 CE, combined questions)
+**Answer:** Mitosis is equational cell division producing two generally genetically identical daughter cells with the same chromosome number as the parent. DNA replicates during S phase before mitosis.
+1. Prophase: chromosomes condense, spindle forms, nuclear envelope breaks down by late prophase/prometaphase.
+2. Metaphase: chromosomes align at the equator; spindle fibres attach to kinetochores.
+3. Anaphase: sister chromatids separate towards opposite poles.
+4. Telophase: chromosomes decondense and nuclear envelopes reform.
+5. Cytokinesis: cytoplasm divides.
+Diagram: (X X) → (X X aligned at equator) → (I I ← → I I) → (nucleus | nucleus) → two daughter cells.
+Significance: growth, repair, cell replacement, chromosome-number maintenance and asexual reproduction.
+
+## Q2. Explain meiosis with labelled diagrams. (December 2024 CE, combined 10-mark question)
+**Answer:** Meiosis is specialized division in which one diploid parent undergoes two successive divisions to produce generally four haploid cells. DNA replicates once before meiosis I.
+Meiosis I (reductional): Prophase I involves synapsis and crossing over between non-sister chromatids. Substages: leptotene (condensation), zygotene (pairing), pachytene (crossing over), diplotene (visible chiasmata), diakinesis (further condensation). Metaphase I: homologous pairs align at equator. Anaphase I: homologues separate while sister chromatids remain attached. Telophase I: two haploid cells form.
+Meiosis II (equational): Prophase II: spindle forms; Metaphase II: chromosomes align; Anaphase II: sister chromatids separate; Telophase II and cytokinesis: four haploid cells form.
+```text
+       ( X X )  2n
+        /   \    Meiosis I
+      ( X ) ( X )  n
+      /  \   /  \  Meiosis II
+    ( I )( I )( I )( I ) n
+```
+Significance: haploid cell production, maintenance of chromosome number across generations, genetic variation through crossing over and independent assortment.
+
+## Q3. Differentiate mitosis and meiosis. (July 2025, 5 marks; December 2024 CE related)
+**Answer:**
+
+| Mitosis | Meiosis |
+|---|---|
+| Generally somatic cells | Reproductive cell lineages |
+| One nuclear division | Two nuclear divisions |
+| Two daughter cells | Generally four haploid cells |
+| Chromosome number unchanged | Chromosome number halved |
+| Generally genetically identical | Genetically varied |
+| No normal homologous pairing | Homologous pairing in prophase I |
+| No normal crossing over | Crossing over in prophase I |
+| Growth and repair | Sexual reproduction |
+| Equational | Reductional then equational |
+
+## Q4. Explain significance of mitosis and meiosis in genetics. (January 2023, 5 marks)
+**Answer:** Mitosis maintains genetic stability by producing daughter cells with the same chromosome number and generally identical genetic information. It supports growth, repair and asexual reproduction. Meiosis halves chromosome number so fertilization restores the diploid number. Crossing over and independent assortment generate genetic variation. Mitosis maintains genetic stability while meiosis promotes diversity.
+
+## Q5. Define mitosis. (January 2023, 1.5 marks)
+**Answer:** Mitosis is cell division producing two genetically identical daughter cells with the same chromosome number as the parent.
+
+## Q6. Define crossing over and its significance. (Supplementary)
+**Answer:** Crossing over is exchange of genetic material between non-sister chromatids of homologous chromosomes during pachytene of prophase I. It produces new allele combinations and contributes to genetic variation and evolution.
+
+## Q7. Explain cell cycle phases. (Supplementary)
+**Answer:** The cell cycle comprises interphase (G1: growth; S: DNA replication; G2: preparation for division) and M phase (nuclear division and cytokinesis). Diagram: G1 → S → G2 → M → G1.
+
+For the combined December 2024 CE question use Q1 and Q2 with diagrams.
+
