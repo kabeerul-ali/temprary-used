@@ -688,3 +688,83 @@ Proteins are essential for growth, maintenance, metabolism and cellular function
 
 For combined July 2025 question, use Q2 and Q3. For December 2024 CE protein roles and hierarchy, use Q1 and Q6.
 
+# Topic 9 — Carbohydrates
+
+## Q1. Explain classification of carbohydrates with examples. (December 2023 Sets 1 and 2; July 2025)
+**Answer:** Carbohydrates are organic compounds mainly containing carbon, hydrogen and oxygen. Chemically they are polyhydroxy aldehydes or ketones, or substances yielding these on hydrolysis. Many simple carbohydrates follow Cn(H2O)n.
+
+- Monosaccharides: single sugar unit, cannot be hydrolysed into simpler carbohydrates. Examples: glucose, fructose, ribose. By carbon count: triose (3), tetrose (4), pentose (5), hexose (6).
+- Oligosaccharides: generally 2–10 sugar units. Disaccharides include sucrose (glucose + fructose), maltose (glucose + glucose), lactose (glucose + galactose). Raffinose is a trisaccharide.
+- Polysaccharides: many monosaccharide units linked by glycosidic bonds. Examples: starch (plant storage), glycogen (animal storage), cellulose (plant cell wall), chitin (fungal cell walls and arthropod exoskeletons).
+
+Diagram:
+```text
+Carbohydrates
+ |-- Monosaccharides (1 unit)
+ |-- Oligosaccharides (2–10 units)
+ |   |-- Disaccharides (2 units)
+ |-- Polysaccharides (many units)
+```
+Carbohydrates provide energy, store energy and perform structural functions.
+
+## Q2. Explain monosaccharides and polysaccharides and their biological significance. (10 marks; January 2023)
+**Answer:** Monosaccharides are single sugar units that cannot be hydrolysed into simpler carbohydrates. Examples: glucose, fructose and ribose. Glucose supplies energy, ribose forms part of RNA, deoxyribose forms part of DNA, and monosaccharides build complex carbohydrates.
+
+Polysaccharides consist of many monosaccharide units linked by glycosidic bonds. Starch stores energy in plants, glycogen stores energy in animals (especially liver and muscles), cellulose supports plant cell walls, and chitin supports fungal cell walls and arthropod exoskeletons.
+
+| Monosaccharides | Polysaccharides |
+|---|---|
+| Single sugar unit | Many sugar units |
+| Simple carbohydrates | Complex carbohydrates |
+| Generally water soluble | Often less soluble |
+| Readily available energy | Storage and structural functions |
+| Glucose, fructose | Starch, cellulose |
+
+## Q3. Differentiate between cellulose and sucrose. (1.5 marks; December 2024 CE)
+**Answer:**
+
+| Cellulose | Sucrose |
+|---|---|
+| Polysaccharide | Disaccharide |
+| Many glucose units | Glucose + fructose |
+| Beta-1,4 bonds | Alpha-1,beta-2 bond |
+| Water insoluble | Water soluble |
+| Plant cell wall | Energy source and plant transport sugar |
+| Not digested by human digestive enzymes | Digested by sucrase |
+
+## Q4. Explain structure of glucose. (Supplementary)
+**Answer:** Glucose is an aldohexose with molecular formula C6H12O6. Its open-chain D-glucose Fischer projection is:
+```text
+    CHO
+     |
+ H — C — OH
+     |
+OH — C — H
+     |
+ H — C — OH
+     |
+ H — C — OH
+     |
+   CH2OH
+```
+Glucose exists mainly in cyclic forms in water and is a major energy source.
+
+## Q5. Explain biological functions of carbohydrates. (Related practice)
+**Answer:** Carbohydrates supply energy through glucose oxidation, store energy as starch and glycogen, provide structural support through cellulose and chitin, form components of nucleic acids (ribose and deoxyribose), participate in cell recognition through glycoproteins and glycolipids, and support digestion as dietary fibre.
+
+## Q6. Differentiate starch, glycogen and cellulose. (Supplementary)
+**Answer:**
+
+| Basis | Starch | Glycogen | Cellulose |
+|---|---|---|---|
+| Unit | Glucose | Glucose | Glucose |
+| Bonds | Alpha-1,4 and alpha-1,6 | Alpha-1,4 and alpha-1,6 | Beta-1,4 |
+| Structure | Amylose and amylopectin | Highly branched | Unbranched |
+| Function | Plant energy storage | Animal energy storage | Plant cell wall |
+
+## Q7. Define glycosidic bond. (Supplementary)
+**Answer:** A glycosidic bond is a covalent bond linking a sugar molecule to another molecule. In carbohydrates it commonly links monosaccharides through condensation with removal of water. Example: glucose + glucose yields maltose + water.
+
+## Q8. Differentiate reducing and non-reducing sugars. (Supplementary)
+**Answer:** Reducing sugars have a free anomeric carbon and reduce Benedict's or Fehling's reagent under standard conditions. Examples: glucose, fructose, lactose and maltose. Non-reducing sugars lack a free anomeric carbon and give negative results in these tests. Example: sucrose.
+
