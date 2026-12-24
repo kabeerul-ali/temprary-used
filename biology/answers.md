@@ -894,3 +894,63 @@ Significance: haploid cell production, maintenance of chromosome number across g
 
 For the combined December 2024 CE question use Q1 and Q2 with diagrams.
 
+# Topic 12 — Microbial Culture and Isolation
+
+## Q1. Explain pure culture and methods of microbial isolation. (15 marks; December 2023 Set 2)
+**Answer:** A pure culture contains one microbial species or strain, free from other microorganisms. Isolation separates a particular microorganism from a mixed population.
+- Streak plate: progressive separation across solid medium produces isolated surface colonies.
+- Spread plate: microorganisms distributed over solid medium form surface colonies.
+- Pour plate: colonies develop within and on solidifying medium.
+- Serial dilution: progressively reduces microbial concentration; combined with isolation techniques.
+- Selective culture: favours desired microorganisms while inhibiting others.
+
+Schematic diagrams:
+```text
+Streak plate: (lines ... isolated dots)
+Spread plate: (scattered surface dots)
+Pour plate:   (dots on surface and within agar)
+Dilution:     [many] → [fewer] → [few]
+```
+Importance: identification, classification, study of microbial characteristics, industrial products, medical research, genetics and metabolism.
+
+## Q2. Define culture medium and explain types. (December 2023 Sets 1 and 2, related short questions)
+**Answer:** A culture medium is a nutrient-containing preparation supporting microbial growth and maintenance.
+| Basis | Types |
+|---|---|
+| Physical state | Liquid (broth), semi-solid (soft gel), solid (agar medium) |
+| Composition | Defined (exact composition known), complex (not fully known) |
+| Function | Basal (non-fastidious microbes), enriched (extra nutrients), selective (favours certain microbes), differential (distinguishes microbes), transport (maintains viability), enrichment (increases relative population of desired microbes) |
+
+## Q3. What is complex medium? (1.5 marks; July 2025)
+**Answer:** A complex medium has an incompletely known exact chemical composition because it contains ingredients such as peptone, yeast extract or beef extract. Examples: nutrient broth and nutrient agar.
+
+## Q4. Name five types of culture media. (1.5 marks; December 2023 Sets 1 and 2)
+**Answer:** Basal, enriched, selective, differential and transport media.
+
+## Q5. Explain classification of microorganisms. (January 2023, combined 15-mark question with glycolysis)
+**Answer:**
+| Group | Characteristics | Example |
+|---|---|---|
+| Bacteria | Unicellular prokaryotes | E. coli |
+| Archaea | Prokaryotes distinct from bacteria | Methanogens |
+| Fungi | Eukaryotic yeasts and moulds | Saccharomyces |
+| Protozoa | Generally unicellular eukaryotes | Amoeba |
+| Microscopic algae | Photosynthetic eukaryotes | Chlamydomonas |
+| Viruses | Acellular infectious agents dependent on host cells | Bacteriophage |
+
+Nutritional classification: autotrophs use inorganic carbon; heterotrophs use organic carbon; phototrophs use light energy; chemotrophs use chemical energy; lithotrophs use inorganic electron donors; organotrophs use organic electron donors. For glycolysis see Topic 3.
+
+## Q6. Define autotrophs, heterotrophs and lithotrophs. (1.5 marks each; January 2023, December 2024 CE, July 2025)
+**Answer:** Autotrophs synthesize organic compounds using inorganic carbon such as CO2 (cyanobacteria). Heterotrophs obtain carbon from organic compounds (fungi). Lithotrophs use inorganic substances as electron donors (Nitrosomonas).
+
+## Q7. Differentiate pure and mixed cultures. (Supplementary)
+**Answer:** Pure culture contains one species or strain and allows study of individual microbial characteristics. Mixed culture contains multiple microbial species or strains and allows study of microbial communities.
+
+## Q8. Differentiate selective and differential media. (Supplementary)
+**Answer:** Selective media favour particular microorganisms and inhibit others. Differential media distinguish microorganisms based on observable biochemical characteristics. A medium may be both selective and differential.
+
+## Q9. Sterilization versus disinfection. (July 2025)
+See Topic 6 for the existing full answer and sterilization methods; not duplicated here.
+
+Question wording is normalized from the previously reviewed PYQ records; supplementary questions are labelled.
+
