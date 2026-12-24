@@ -768,3 +768,75 @@ Glucose exists mainly in cyclic forms in water and is a major energy source.
 ## Q8. Differentiate reducing and non-reducing sugars. (Supplementary)
 **Answer:** Reducing sugars have a free anomeric carbon and reduce Benedict's or Fehling's reagent under standard conditions. Examples: glucose, fructose, lactose and maltose. Non-reducing sugars lack a free anomeric carbon and give negative results in these tests. Example: sucrose.
 
+# Topic 10 — ATP and Energy Reactions
+
+## Q1. What is ATP? (1.5 marks; July 2025)
+**Answer:** ATP stands for Adenosine Triphosphate. It is a nucleotide that acts as the primary energy carrier in living cells. It consists of adenine, ribose sugar and three phosphate groups.
+
+## Q2. Explain the structure and functions of ATP. (December 2023 Set 1, short-answer version)
+**Answer:** ATP stores and transfers usable chemical energy for cellular activities. It consists of adenine, ribose and three phosphate groups.
+
+```text
+[Adenine]—[Ribose]—Pα~Pβ~Pγ
+|___Adenosine____|  Three phosphates
+```
+
+ATP + H₂O → ADP + Pi + released free energy.
+
+Functions: muscle contraction, active transport, protein synthesis, growth, repair and energy-requiring metabolic reactions.
+
+## Q3. Why is ATP called the energy currency of the cell? (December 2024; December 2024 CE)
+**Answer:** ATP stores and transfers usable chemical energy required for cellular activities. Energy obtained from nutrients during cellular respiration is used to synthesize ATP from ADP and inorganic phosphate. ATP hydrolysis releases free energy for muscle contraction, active transport and biosynthesis. ATP is continuously synthesized and utilized; hence it is called the energy currency of the cell.
+
+```text
+         ATP
+        ↑   ↓
+Energy input  Energy for cellular work
+        |   |
+        ADP + Pi
+```
+
+## Q4. Differentiate endergonic and exergonic reactions. (January 2023; related short questions December 2023 Set 1 and December 2024 CE)
+**Answer:**
+
+| Endergonic | Exergonic |
+|---|---|
+| Requires free energy input | Releases free energy |
+| ΔG > 0 | ΔG < 0 |
+| Thermodynamically non-spontaneous | Thermodynamically spontaneous |
+| Products have higher free energy | Products have lower free energy |
+| ATP synthesis | ATP hydrolysis |
+
+Diagram: plot Gibbs free energy against reaction progress. For endergonic reactions, products are above reactants; for exergonic reactions, products are below reactants. Draw an activation-energy peak in both.
+
+## Q5. Differentiate endothermic and exothermic reactions. (5 marks; July 2025)
+**Answer:**
+
+| Endothermic | Exothermic |
+|---|---|
+| Absorbs heat | Releases heat |
+| ΔH > 0 | ΔH < 0 |
+| Surroundings may cool | Surroundings may warm |
+| Products have higher enthalpy | Products have lower enthalpy |
+| Thermal decomposition of calcium carbonate | Combustion of glucose |
+
+CaCO₃ + heat → CaO + CO₂.
+C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + heat.
+
+## Q6. Define endergonic reaction. (1.5 marks; December 2023 Set 1)
+**Answer:** An endergonic reaction requires an input of free energy and has positive Gibbs free energy change (ΔG > 0). Example: ATP synthesis.
+
+## Q7. Define exergonic reaction. (1.5 marks; December 2024 CE)
+**Answer:** An exergonic reaction releases free energy and has negative Gibbs free energy change (ΔG < 0). Example: ATP hydrolysis.
+
+## Q8. Differentiate ATP and ADP. (Supplementary)
+**Answer:** ATP is adenosine triphosphate and contains three phosphate groups; ADP is adenosine diphosphate and contains two. ATP has higher phosphoryl-transfer potential. ATP hydrolysis produces ADP and Pi; ADP can be phosphorylated to regenerate ATP.
+
+## Q9. Explain energy coupling. (Supplementary)
+**Answer:** Energy coupling is the process by which an exergonic reaction drives an endergonic reaction. ATP hydrolysis is coupled to cellular work such as active transport and biosynthesis.
+
+## Q10. Differentiate anabolism and catabolism. (Supplementary)
+**Answer:** Anabolism builds complex molecules from simpler molecules and generally requires energy, e.g. protein synthesis. Catabolism breaks complex molecules into simpler molecules and generally releases energy, e.g. glycolysis. Together they constitute metabolism.
+
+For respiration and ATP production pathways, refer to Topic 3 rather than repeating them.
+
