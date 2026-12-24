@@ -110,3 +110,13 @@
 - Prophase I: leptotene, zygotene, pachytene (crossing over), diplotene, diakinesis.
 - Cell cycle: G1 → S (DNA replication) → G2 → M.
 
+## Topic 12 — Microbial Culture and Isolation
+- Pure culture: one microbial species or strain; mixed culture: multiple.
+- Culture medium: nutrient preparation; agar: solidifying agent.
+- Streak plate: isolated surface colonies; spread plate: surface colonies; pour plate: surface and internal colonies; serial dilution: decreasing concentration.
+- Defined medium: exact composition known; complex: not completely known.
+- Selective: favours particular microbes; differential: distinguishes microbes.
+- Five media: basal, enriched, selective, differential, transport.
+- Autotroph: inorganic carbon; heterotroph: organic carbon; lithotroph: inorganic electron donor.
+- Sterilization and disinfection: see Topic 6.
+
