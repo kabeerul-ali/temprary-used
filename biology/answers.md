@@ -608,3 +608,83 @@ PYQ: December 2024.
 
 Q4–Q6 are supplementary practice questions, not independently verified verbatim PYQs.
 
+# Topic 8 — Protein Structure
+
+## Q1. Explain the hierarchical structure of proteins. (15 marks; January 2023, December 2024 CE)
+**Answer:** Proteins are organic biomolecules composed of amino acids linked by peptide bonds. They contain carbon, hydrogen, oxygen and nitrogen; some also contain sulphur.
+
+1. Primary structure: specific linear sequence of amino acids linked by covalent peptide bonds. Example: insulin amino acid sequence.
+2. Secondary structure: regular local folding stabilized by hydrogen bonds between backbone groups. Alpha helix is a coil (alpha-keratin); beta pleated sheet consists of adjacent strands (silk fibroin).
+3. Tertiary structure: overall three-dimensional folding of one polypeptide, stabilized by hydrogen bonds, ionic interactions, disulphide bonds, hydrophobic interactions and van der Waals forces. Example: myoglobin.
+4. Quaternary structure: association of two or more polypeptide subunits. Example: adult haemoglobin A has two alpha and two beta chains.
+
+```text
+Primary:      o—o—o—o—o  (amino acid sequence)
+Secondary:    /\/\/\     (helix or pleated sheet)
+Tertiary:     (folded chain)
+Quaternary:   (α)(β)
+              (β)(α)     (four subunits)
+```
+
+Protein structure determines biological function. Not all proteins have quaternary structure.
+
+## Q2. Explain the basic structure of an amino acid. (July 2025, part of combined 10-mark question)
+**Answer:** Amino acids are the basic structural units of proteins. A typical alpha-amino acid has a central alpha-carbon attached to an amino group (NH₂), carboxyl group (COOH), hydrogen atom and variable R group.
+
+```text
+        H
+        |
+ H₂N — C — COOH
+        |
+        R
+```
+
+The R group determines amino acid identity and chemical properties. Examples: glycine, alanine, valine and lysine.
+
+## Q3. Explain alpha helix and beta pleated sheet with diagrams and examples. (July 2025, combined with Q2)
+**Answer:** These are secondary protein structures stabilized by hydrogen bonds between backbone carbonyl and amino groups.
+
+| Alpha helix | Beta pleated sheet |
+|---|---|
+| Coiled structure | Folded sheet-like structure |
+| Hydrogen bonds within helical segment | Hydrogen bonds between adjacent strands |
+| Usually right-handed | Parallel or antiparallel strands |
+| Alpha-keratin | Silk fibroin |
+
+```text
+Alpha helix:             Beta sheet:
+  (~~~~)                 /\/\/\/\
+  (~~~~)                 : : : :
+  (~~~~)                 /\/\/\/\
+  Coil                   : : : : hydrogen bonds
+```
+
+## Q4. Explain tertiary structure of proteins. (1.5 marks; December 2023 Set 2)
+**Answer:** Tertiary structure is the overall three-dimensional folding of a single polypeptide chain, stabilized by hydrogen bonds, ionic interactions, disulphide bonds, hydrophobic interactions and van der Waals forces. Example: myoglobin.
+
+## Q5. What are conjugated proteins? (1.5 marks; December 2023 Set 1)
+**Answer:** Conjugated proteins consist of a protein component associated with a non-protein component. Examples: haemoglobin (heme), glycoproteins (carbohydrate), lipoproteins (lipid).
+
+## Q6. Explain biological functions of proteins. (December 2024 CE, combined 15-mark question with hierarchy)
+**Answer:**
+
+| Function | Explanation | Example |
+|---|---|---|
+| Structural | Strength and support | Collagen, keratin |
+| Catalytic | Accelerate reactions | Amylase |
+| Transport | Carry substances | Haemoglobin |
+| Defence | Protect against pathogens | Antibodies |
+| Hormonal | Regulate physiological activities | Insulin |
+| Movement | Muscle contraction | Actin, myosin |
+| Storage | Store essential substances | Ferritin |
+
+Proteins are essential for growth, maintenance, metabolism and cellular functioning.
+
+## Q7. What is a peptide bond? (Supplementary)
+**Answer:** A peptide bond is a covalent –CO–NH– bond formed between the carboxyl group of one amino acid and amino group of another, with removal of water. Two linked amino acids form a dipeptide.
+
+## Q8. What is protein denaturation? (Supplementary)
+**Answer:** Denaturation is the loss of natural three-dimensional protein structure and biological activity due to heat, extreme pH or chemicals. Secondary, tertiary and quaternary structures may be disrupted, while primary structure generally remains unchanged. Example: egg white coagulation during boiling.
+
+For combined July 2025 question, use Q2 and Q3. For December 2024 CE protein roles and hierarchy, use Q1 and Q6.
+
