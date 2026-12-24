@@ -72,3 +72,14 @@
 - Mouse (M. musculus): mammalian disease research.
 - Arabidopsis thaliana: plant genetics.
 
+## Topic 8 — Protein Structure
+- Protein = amino acids linked by peptide bonds (–CO–NH–).
+- Alpha-amino acid: central carbon attached to NH₂, COOH, H and R.
+- Primary: amino acid sequence; secondary: alpha helix (keratin) or beta sheet (fibroin), hydrogen bonds.
+- Tertiary: single folded polypeptide (myoglobin); quaternary: multiple subunits (haemoglobin A: 2 alpha + 2 beta).
+- Tertiary stabilizers: hydrogen bonds, ionic interactions, disulphide bonds, hydrophobic interactions, van der Waals forces.
+- Conjugated protein: protein + non-protein component.
+- Functions: structure, catalysis, transport, defence, regulation, movement, storage.
+- Denaturation: loss of natural folding and activity; primary structure generally remains intact.
+- PSTQ: Primary → Secondary → Tertiary → Quaternary.
+
