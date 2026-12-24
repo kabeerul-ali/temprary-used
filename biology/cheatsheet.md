@@ -83,3 +83,12 @@
 - Denaturation: loss of natural folding and activity; primary structure generally remains intact.
 - PSTQ: Primary → Secondary → Tertiary → Quaternary.
 
+## Topic 9 — Carbohydrates
+- Monosaccharide: one sugar unit; oligosaccharide: generally 2–10; polysaccharide: many.
+- Glucose: C6H12O6, aldohexose; fructose: ketohexose.
+- Sucrose = glucose + fructose; maltose = glucose + glucose; lactose = glucose + galactose.
+- Starch: plant storage; glycogen: animal storage, highly branched; cellulose: plant cell wall, beta-1,4 bonds; chitin: fungal walls and arthropod exoskeletons.
+- Glycosidic bond links sugars. Ribose: RNA; deoxyribose: DNA.
+- Reducing sugars: glucose, fructose, lactose, maltose; non-reducing: sucrose.
+- Digestible carbohydrate provides approximately 4 kcal/g.
+
