@@ -35,6 +35,7 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: 10-second walking/camera sequence produces matching frames when independently sought.
 
 ## Phase 4 — Audio and lip sync
+- Implementation added: local manifest, ffprobe duration checks, preview audio/captions, timing-based mouth motion and offline mixing helper. Awaiting user tests; full gate remains pending.
 - [ ] Import local recorded voices, BGM and SFX; inspect durations with ffprobe.
 - [ ] Add gain, fades, loops, dialogue ducking, silence padding and offline mixing.
 - [ ] Support manual viseme tracks and optional amplitude-based jaw fallback; no AI voice generation.

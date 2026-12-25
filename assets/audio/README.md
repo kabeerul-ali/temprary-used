@@ -1,0 +1,2 @@
+# Local audio
+Place owned/licensed files in voices, bgm or sfx. Register each in manifest.json, e.g. [{"id":"hero_line","file":"voices/hero.wav","kind":"voice","license":"Original recording"}]. FFprobe is required when entries exist. Use the ID in dialogue.audio or audio.asset. BGM loops; other cues stop at source end. Preview gain is capped at 1. Captions appear below the preview. Mouth movement is a timing-based placeholder, not phoneme sync. No audio recordings are bundled.

@@ -18,7 +18,7 @@ export class Renderer{
  for(const x of [-3,3]){this.world.add(box(.12,3,.12,0x4e4034,x,1.5,0));const lamp=mesh(new T.SphereGeometry(.16,12,8),0xffb34d);(lamp.material as T.MeshStandardMaterial).emissive.setHex(0xff8b24);lamp.position.set(x,2.8,0);this.world.add(lamp);const light=new T.PointLight(0xff9b42,35,12);light.position.copy(lamp.position);this.world.add(light);}
  for(const c of scene.characters){const actor=character(c.asset);actor.g.position.set(...c.position);this.world.add(actor.g);this.actors.set(c.id,actor);}
  }
- render(frame:number){const f=Math.max(0,Math.min(this.scene.durationFrames-1,Math.floor(frame)));const {a,b,t}=sampleKeys(this.scene.camera,f);
+ render(frame:number,audio:readonly {id:string;duration:number}[]=[]){const f=Math.max(0,Math.min(this.scene.durationFrames-1,Math.floor(frame)));const {a,b,t}=sampleKeys(this.scene.camera,f);
  const v=(x:number[],y:number[])=>new T.Vector3(x[0],x[1],x[2]).lerp(new T.Vector3(y[0],y[1],y[2]),t);
  this.camera.position.copy(v(a.position,b.position));this.camera.lookAt(v(a.target,b.target));this.camera.fov=(a.fov??50)+((b.fov??50)-(a.fov??50))*t;this.camera.updateProjectionMatrix();
  for(const c of this.scene.characters){const actor=this.actors.get(c.id)!;actor.g.position.set(...c.position);actor.g.rotation.y=c.rotationY??0;
@@ -29,6 +29,7 @@ export class Renderer{
  if(action?.clip==='point')actor.limbs[2].rotation.x=-Math.PI/2*blend;
  if(action?.clip==='nod')actor.head.rotation.x=Math.sin(elapsed*6)*.22*blend;
  if(action?.clip==='fear'){actor.limbs[0].rotation.x=-1.1*blend;actor.limbs[2].rotation.x=-1.1*blend;actor.mouth.scale.y=1+2*blend;}
+ const speaking=this.scene.dialogues.some(d=>d.speaker===c.id&&f>=d.startFrame&&f<d.startFrame+(audio.find(a=>a.id===d.audio)?.duration??0)*this.fps);if(speaking)actor.mouth.scale.y=1+Math.abs(Math.sin(f*.8))*3;
  const blink=(f+this.scene.characters.indexOf(c)*17)%Math.round(this.fps*4);actor.eyes.forEach(e=>e.scale.y=blink<3?.12:1);
  }
  this.renderer.render(this.world,this.camera);}
