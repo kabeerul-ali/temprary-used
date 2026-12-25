@@ -5,8 +5,8 @@ const vec=z.tuple([z.number().finite(),z.number().finite(),z.number().finite()])
 const range={startFrame:frame,endFrame:frame};
 const scene=z.object({
  id,durationFrames:frame.min(1),environment:id,
- characters:z.array(z.object({id,asset:id,position:vec}).strict()).max(100),
- camera:z.array(z.object({frame,position:vec,target:vec}).strict()).min(1),
+ characters:z.array(z.object({id,asset:id,position:vec,rotationY:z.number().finite().optional(),path:z.array(z.object({frame,position:vec,rotationY:z.number().finite().optional()}).strict()).min(1).optional()}).strict()).max(100),
+ camera:z.array(z.object({frame,position:vec,target:vec,fov:z.number().min(15).max(100).optional(),ease:z.enum(['linear','smooth','cut']).optional()}).strict()).min(1),
  actions:z.array(z.object({character:id,clip:id,...range}).strict()).max(1000),
  dialogues:z.array(z.object({speaker:id,audio:id,startFrame:frame,caption:z.string().max(1000)}).strict()).max(1000),
  audio:z.array(z.object({asset:id,...range,gain:z.number().min(0).max(2)}).strict()).max(1000)
@@ -22,7 +22,7 @@ export const projectSchema=z.object({
  p.scenes.forEach((s,i)=>{
  const path=['scenes',i];total+=s.durationFrames;
  if(ids.has(s.id))issue([...path,'id'],'Duplicate scene ID');ids.add(s.id);
- const chars=new Set<string>();s.characters.forEach((c,j)=>{if(chars.has(c.id))issue([...path,'characters',j],'Duplicate character');chars.add(c.id)});
+ const chars=new Set<string>();s.characters.forEach((c,j)=>{if(chars.has(c.id))issue([...path,'characters',j],'Duplicate character');chars.add(c.id);c.path?.forEach((k,n)=>{if(k.frame>=s.durationFrames||(n===0?k.frame!==0:k.frame<=c.path![n-1].frame))issue([...path,'characters',j,'path',n],'Path frames must increase from zero within scene')})});
  s.camera.forEach((c,j)=>{if(c.frame>=s.durationFrames||(j===0?c.frame!==0:c.frame<=s.camera[j-1].frame))issue([...path,'camera',j],'Camera frames must increase from zero within scene')});
  s.actions.forEach((a,j)=>{if(!chars.has(a.character)||a.startFrame>=a.endFrame||a.endFrame>s.durationFrames)issue([...path,'actions',j],'Invalid action range or character')});
  s.dialogues.forEach((d,j)=>{if(!chars.has(d.speaker)||d.startFrame>=s.durationFrames)issue([...path,'dialogues',j],'Invalid speaker or start frame')});

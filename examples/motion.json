@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "title": "Village movement",
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24
+  },
+  "seed": 42,
+  "scenes": [
+    {
+      "id": "s1",
+      "durationFrames": 240,
+      "environment": "village_night",
+      "characters": [
+        {
+          "id": "hero",
+          "asset": "traveler_glb",
+          "position": [
+            0,
+            0,
+            -4
+          ],
+          "path": [
+            {
+              "frame": 0,
+              "position": [
+                0,
+                0,
+                -4
+              ],
+              "rotationY": 0
+            },
+            {
+              "frame": 119,
+              "position": [
+                0,
+                0,
+                1
+              ],
+              "rotationY": 0
+            },
+            {
+              "frame": 239,
+              "position": [
+                0,
+                0,
+                1
+              ],
+              "rotationY": 0
+            }
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "frame": 0,
+          "position": [
+            5,
+            3,
+            8
+          ],
+          "target": [
+            0,
+            1,
+            -2
+          ],
+          "fov": 55
+        },
+        {
+          "frame": 239,
+          "position": [
+            2,
+            2,
+            4
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ],
+          "fov": 40,
+          "ease": "smooth"
+        }
+      ],
+      "actions": [
+        {
+          "character": "hero",
+          "clip": "walk",
+          "startFrame": 0,
+          "endFrame": 120
+        },
+        {
+          "character": "hero",
+          "clip": "wave",
+          "startFrame": 120,
+          "endFrame": 240
+        }
+      ],
+      "dialogues": [],
+      "audio": []
+    }
+  ]
+}
