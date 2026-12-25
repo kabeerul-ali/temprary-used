@@ -1,0 +1,12 @@
+# Troubleshooting
+- FFmpeg missing: run ffmpeg -version and ffprobe -version; set executable paths in .env if needed.
+- Chromium missing: npx playwright install chromium; optionally set CHROMIUM_PATH.
+- Blank preview: check WebGL support and browser console. Rebuild with npm run build after changes.
+- Capture timeout: verify local server and Chromium; start with one-second smoke fixture.
+- Missing audio: verify assets/audio/manifest.json, file paths, IDs and ffprobe duration.
+- Job failed: inspect Job Monitor error, correct cause, retry. Retry starts from zero.
+- Restart: interrupted jobs become failed. History lives in outputs/jobs.json. Stop server before archiving it.
+- Low memory: 720p/24fps, MAX_CONCURRENT_JOBS=1, RENDER_QUALITY=low. Software WebGL may be slow.
+- Hindi captions: install a local Devanagari font. Actual shaping and visual appearance require manual review.
+- Disk: at least 512 MB temporary free space required; longer renders may require substantially more.
+- Do not mark release complete until smoke tests, audible dialogue, cancellation, offline test, long render and visual review pass.

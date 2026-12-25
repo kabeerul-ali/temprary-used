@@ -66,17 +66,18 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: manual review of consistency, lighting, motion, readability, audio and continuity; document quality gaps.
 
 ## Phase 8 — Reliability and scaling
-- Added persistent job history, interrupted-job recovery by retry, running cancellation, minimum temporary disk check and encoder quality presets. Awaiting local tests. Chunk resume, benchmarks and comprehensive failure tests remain pending.
+- Added persistent job history, interrupted-job recovery by retry, running cancellation, minimum temporary disk check and encoder quality presets. User confirmed done; runtime evidence pending. Chunk resume, benchmarks and comprehensive failure tests remain pending.
 - [ ] Benchmark low-memory hardware; default to one worker, low-poly models and configurable render quality.
 - [ ] Add persistent job state, chunk resume, disk-space checks, timeouts, asset caching and error recovery.
 - [ ] Test multi-minute project, missing assets, corrupt audio, cancellation, renderer crash and repeated exports.
 - Gate: successful multi-minute export within measured resource limits; no unbounded memory or orphan processes.
 
 ## Phase 9 — Release
-- [ ] Document install/run/export commands, full JSON reference, asset authoring, troubleshooting and sample projects.
+- Added current README, JSON reference, troubleshooting and two-orientation smoke script. Initial implementation milestone reached; release gate remains pending.
+- [x] Document current install/run/export commands, JSON reference, local audio registration, troubleshooting and sample projects.
 - [ ] Verify offline rendering with network disabled; audit dependency and asset licenses.
 - [ ] Publish reproducible demo and benchmark results; no automatic social upload.
 - Gate: fresh setup can reproduce sample MP4 using documented instructions.
 
 ## Definition of done
-Every phase requires implementation, automated tests where practical, a real smoke test, documented results and updated checklist. Never claim reference-video quality or performance until measured. Start with Phase 0 next.
+Every phase requires implementation, automated tests where practical, a real smoke test, documented results and updated checklist. Never claim reference-video quality or performance until measured. Next: run acceptance tests and resolve outstanding gates.
