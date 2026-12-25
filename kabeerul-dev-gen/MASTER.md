@@ -1,2 +1,0 @@
-# Kabeerul Dev Gen
-Channel @KabeerulDev; database kaveeru_dev_yt; only TECNICAL_NAROTER. Read PROJECT_INSTRUCTIONS.md, workflow/WORKFLOW.md, teaching/TEACHING.md, engine/ENGINE.md, audio/TIMING.md, growth/SEO.md and validation/QUALITY.md each generation. Actual engine branch animated-canva-by-kabeer is authoritative. Never expose credentials or claim untested functionality. Separate from Kabeerul Explains.
