@@ -81,3 +81,6 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 
 ## Definition of done
 Every phase requires implementation, automated tests where practical, a real smoke test, documented results and updated checklist. Never claim reference-video quality or performance until measured. Next: run acceptance tests and resolve outstanding gates.
+
+## Dual rendering modes
+- Added Fast Mode (real-time composited canvas MediaRecorder, streamed WebM chunks, MP4 conversion) and Quality Mode (existing fixed-frame PNG pipeline). Same JSON; UI defaults fast, legacy API defaults quality. Runtime and speed benchmarks pending. Fast mode can drop frames under load; quality mode remains preferred for exact motion timing.

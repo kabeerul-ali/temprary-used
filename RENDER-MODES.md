@@ -1,0 +1,2 @@
+# Render modes
+Choose Fast or Quality in Create Center. Fast uses a compositing canvas with captions and MediaRecorder WebM chunks, then FFmpeg converts to constant FPS MP4 and mixes local audio. Quality captures each frame separately. Fast is real-time and may skip motion frames on slow hardware; constant FPS conversion cannot restore them. Hardware acceleration is not guaranteed. Existing API POST /api/jobs defaults quality; use ?mode=fast for fast. Retry preserves mode. Both require local testing.
