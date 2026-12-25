@@ -35,7 +35,7 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: 10-second walking/camera sequence produces matching frames when independently sought.
 
 ## Phase 4 — Audio and lip sync
-- Implementation added: local manifest, ffprobe duration checks, preview audio/captions, timing-based mouth motion and offline mixing helper. Awaiting user tests; full gate remains pending.
+- Implementation added: local manifest, ffprobe duration checks, preview audio/captions, timing-based mouth motion and offline mixing helper. User confirmed done after this milestone; detailed audio playback/mixing evidence not supplied. Full gate remains pending.
 - [ ] Import local recorded voices, BGM and SFX; inspect durations with ffprobe.
 - [ ] Add gain, fades, loops, dialogue ducking, silence padding and offline mixing.
 - [ ] Support manual viseme tracks and optional amplitude-based jaw fallback; no AI voice generation.
@@ -43,6 +43,7 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: two-character dialogue fixture has audible, synchronized speech, captions and effects without clipping.
 
 ## Phase 5 — Studio UI
+- Added tabbed studio, local asset listing, audio mix queue, status polling, queued cancellation, retry and WAV downloads. Awaiting local verification. MP4 export, persistent history and running cancellation remain pending.
 - [ ] Create Center: JSON paste/upload, errors, asset preflight, aspect ratio selection, preview and timeline scrub.
 - [ ] Asset Library: import, preview, metadata and licenses.
 - [ ] Job Monitor: queued/running/completed/failed/cancelled, stage, frame progress, start/end, elapsed time, logs, retry/cancel.

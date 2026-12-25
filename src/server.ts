@@ -1,5 +1,6 @@
 import { loadAudio, planAudio } from './audio-server';
 import { preflight } from './assets';
+import { jobs, enqueue, cancel, retry, outputPath } from './jobs';
 import express from 'express';
 import { config } from './config';
 import { compileTimeline } from './schema';
@@ -16,5 +17,10 @@ app.post('/api/validate',(req,res)=>{try{res.json({valid:true,...compileTimeline
 app.get('/api/audio',async(_req,res)=>{try{const list=await loadAudio();res.json(list.map(({path,...a})=>a))}catch(e){res.status(400).json({error:String(e)})}});
 app.get('/api/audio/:id',async(req,res)=>{try{const a=(await loadAudio()).find(a=>a.id===req.params.id);if(!a){res.sendStatus(404);return}res.sendFile(a.path)}catch(e){res.status(400).json({error:String(e)})}});
 app.post('/api/audio/plan',async(req,res)=>{try{const p=compileTimeline(req.body).project;const list=await loadAudio();const errors=preflight(p,list.map(a=>a.id));if(errors.length)throw new Error(errors.join('; '));res.json({tracks:planAudio(p,list).map(({path,...t})=>t),assets:list.map(({path,...a})=>a)})}catch(e){res.status(400).json({error:String(e)})}});
+app.get('/api/jobs',(_req,res)=>res.json(jobs()));
+app.post('/api/jobs',async(req,res)=>{try{res.status(202).json(await enqueue(req.body))}catch(e){res.status(400).json({error:String(e)})}});
+app.post('/api/jobs/:id/cancel',(req,res)=>{try{res.json(cancel(req.params.id))}catch(e){res.status(400).json({error:String(e)})}});
+app.post('/api/jobs/:id/retry',async(req,res)=>{try{res.status(202).json(await retry(req.params.id))}catch(e){res.status(400).json({error:String(e)})}});
+app.get('/api/jobs/:id/download',(req,res)=>{try{res.download(outputPath(req.params.id))}catch(e){res.status(404).json({error:String(e)})}});
 app.use(express.static('dist'));
 app.listen(config.PORT,config.HOST,()=>console.log('Studio: http://'+config.HOST+':'+config.PORT));
