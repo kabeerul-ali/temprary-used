@@ -1,6 +1,6 @@
 import { loadAudio, planAudio } from './audio-server';
 import { preflight } from './assets';
-import { jobs, enqueue, cancel, retry, outputPath } from './jobs';
+import { jobs, enqueue, cancel, retry, outputPath, restoreJobs } from './jobs';
 import express from 'express';
 import { config } from './config';
 import { compileTimeline } from './schema';
@@ -23,4 +23,5 @@ app.post('/api/jobs/:id/cancel',(req,res)=>{try{res.json(cancel(req.params.id))}
 app.post('/api/jobs/:id/retry',async(req,res)=>{try{res.status(202).json(await retry(req.params.id))}catch(e){res.status(400).json({error:String(e)})}});
 app.get('/api/jobs/:id/download',(req,res)=>{try{res.download(outputPath(req.params.id))}catch(e){res.status(404).json({error:String(e)})}});
 app.use(express.static('dist'));
+restoreJobs();
 app.listen(config.PORT,config.HOST,()=>console.log('Studio: http://'+config.HOST+':'+config.PORT));

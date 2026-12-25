@@ -59,13 +59,14 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: export a playable 30-second 720p video in both 16:9 and 9:16; audio sync within one frame on test fixture.
 
 ## Phase 7 — Cinematic quality
-- Added procedural ghost, guard and old man variants, forest, haunted house and graveyard environments, deterministic flicker/particles, creep/chase/collapse and a 60-second silent visual fixture. Awaiting local verification. Real skeletal rigs and recorded Hindi dialogue remain pending.
+- Added procedural ghost, guard and old man variants, forest, haunted house and graveyard environments, deterministic flicker/particles, creep/chase/collapse and a 60-second silent visual fixture. User confirmed done; visual review evidence pending. Real skeletal rigs and recorded Hindi dialogue remain pending.
 - [ ] Expand original reusable character rigs, facial poses, walk/run/chase clips, environments and props.
 - [ ] Add cinematic camera presets, fog, flickering lights, embers, steam and layered sound cues.
 - [ ] Produce original 60-second Hindi horror demo with multiple shots, dialogue, captions, BGM and SFX.
 - Gate: manual review of consistency, lighting, motion, readability, audio and continuity; document quality gaps.
 
 ## Phase 8 — Reliability and scaling
+- Added persistent job history, interrupted-job recovery by retry, running cancellation, minimum temporary disk check and encoder quality presets. Awaiting local tests. Chunk resume, benchmarks and comprehensive failure tests remain pending.
 - [ ] Benchmark low-memory hardware; default to one worker, low-poly models and configurable render quality.
 - [ ] Add persistent job state, chunk resume, disk-space checks, timeouts, asset caching and error recovery.
 - [ ] Test multi-minute project, missing assets, corrupt audio, cancellation, renderer crash and repeated exports.

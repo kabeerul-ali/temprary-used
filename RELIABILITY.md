@@ -1,0 +1,2 @@
+# Reliability
+Job history is saved to outputs/jobs.json. Restart marks interrupted jobs failed; retry restarts from frame zero. Running cancellation aborts browser/encoder/mux where supported. Default one worker. RENDER_QUALITY controls encoder preset/CRF, not geometry. Temporary disk check is a minimum threshold, not a full size estimate. Stop server before manually archiving history. Chunk resume, performance benchmarks and failure-injection tests remain pending.
