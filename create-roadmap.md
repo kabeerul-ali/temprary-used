@@ -51,7 +51,7 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: user imports valid JSON and previews it; invalid input cannot start a job.
 
 ## Phase 6 — Offline rendering and export
-- Added Playwright fixed-frame capture, streaming PNG encoding, audio mux, basic ffprobe verification and MP4 downloads. Awaiting local tests. Chunk resume, black-frame checks and running cancellation pending.
+- Added Playwright fixed-frame capture, streaming PNG encoding, audio mux, basic ffprobe verification and MP4 downloads. Next requested by user; MP4 smoke test evidence not supplied. Chunk resume, black-frame checks and running cancellation pending.
 - [ ] Implement Chromium fixed-frame capture and FFmpeg encoding; avoid wall-clock recording.
 - [ ] Render in bounded chunks, mix audio on global timeline, concatenate compatible segments, mux AAC/H.264 MP4.
 - [ ] Use safe subprocess argument arrays, cancellation, temporary cleanup and atomic output rename.
@@ -59,6 +59,7 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: export a playable 30-second 720p video in both 16:9 and 9:16; audio sync within one frame on test fixture.
 
 ## Phase 7 — Cinematic quality
+- Added procedural ghost, guard and old man variants, forest, haunted house and graveyard environments, deterministic flicker/particles, creep/chase/collapse and a 60-second silent visual fixture. Awaiting local verification. Real skeletal rigs and recorded Hindi dialogue remain pending.
 - [ ] Expand original reusable character rigs, facial poses, walk/run/chase clips, environments and props.
 - [ ] Add cinematic camera presets, fog, flickering lights, embers, steam and layered sound cues.
 - [ ] Produce original 60-second Hindi horror demo with multiple shots, dialogue, captions, BGM and SFX.
