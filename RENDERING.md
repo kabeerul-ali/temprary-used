@@ -1,0 +1,2 @@
+# MP4 export
+Install FFmpeg and ffprobe on PATH (or set .env paths). Run npm install, npx playwright install chromium, npm run typecheck, npm test, npm run build, npm start. Open http://127.0.0.1:4310, Validate & Preview, Generate MP4. Monitor job and download from Export Center. Chromium can be overridden with CHROMIUM_PATH. Software WebGL may be slow. Outputs are MP4 H.264/AAC. Captions use system fonts. No AI. Jobs are in memory; cancellation only while queued. Streaming frames avoids storing all PNGs, but chunk resume and full quality verification are pending.

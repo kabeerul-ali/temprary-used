@@ -43,7 +43,7 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: two-character dialogue fixture has audible, synchronized speech, captions and effects without clipping.
 
 ## Phase 5 — Studio UI
-- Added tabbed studio, local asset listing, audio mix queue, status polling, queued cancellation, retry and WAV downloads. Awaiting local verification. MP4 export, persistent history and running cancellation remain pending.
+- Added tabbed studio, local asset listing, audio mix queue, status polling, queued cancellation, retry and WAV downloads. User confirmed done; detailed test evidence pending. MP4 export, persistent history and running cancellation remain pending.
 - [ ] Create Center: JSON paste/upload, errors, asset preflight, aspect ratio selection, preview and timeline scrub.
 - [ ] Asset Library: import, preview, metadata and licenses.
 - [ ] Job Monitor: queued/running/completed/failed/cancelled, stage, frame progress, start/end, elapsed time, logs, retry/cancel.
@@ -51,6 +51,7 @@ Implementation is in progress. Follow phases in order; do not mark complete with
 - Gate: user imports valid JSON and previews it; invalid input cannot start a job.
 
 ## Phase 6 — Offline rendering and export
+- Added Playwright fixed-frame capture, streaming PNG encoding, audio mux, basic ffprobe verification and MP4 downloads. Awaiting local tests. Chunk resume, black-frame checks and running cancellation pending.
 - [ ] Implement Chromium fixed-frame capture and FFmpeg encoding; avoid wall-clock recording.
 - [ ] Render in bounded chunks, mix audio on global timeline, concatenate compatible segments, mux AAC/H.264 MP4.
 - [ ] Use safe subprocess argument arrays, cancellation, temporary cleanup and atomic output rename.
