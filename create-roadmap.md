@@ -1,6 +1,14 @@
 # Create Roadmap — 3D Video Engine
 
-All implementation tasks are pending. Follow phases in order; do not mark complete without passing acceptance tests. Update this file after each verified milestone. No AI or AI APIs at any phase.
+Implementation is in progress. Follow phases in order; do not mark complete without passing acceptance tests. Update this file after each verified milestone. No AI or AI APIs at any phase.
+
+## Verified progress — 2026-12-25
+- [x] User confirmed local TypeScript typecheck passed at commit b84ffc1.
+- [x] User confirmed all 6 unit tests passed.
+- [x] User confirmed Vite production build and server startup on port 4310.
+- [x] Implemented structural JSON validation, integer-frame timeline, procedural village and character preview, movement paths, camera keyframes, gestures and blinking.
+- [ ] Browser visual smoke test, real GLB rigs, full asset preflight and remaining phase gates.
+- Build warning: JS bundle 762.67 kB (205.16 kB gzip); optimize in Phase 8.
 
 ## Phase 0 — Foundation
 - [ ] Initialize TypeScript workspace, React/Vite studio, Node server, lint/typecheck/test scripts, dependency lockfile and gitignore.
