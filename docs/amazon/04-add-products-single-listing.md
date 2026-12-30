@@ -78,3 +78,6 @@ A parent groups valid variants; child has own ASIN/SKU and sellable offer. Relat
 - [Image requirements](https://sellercentral.amazon.in/help/hub/reference/external/G9D4LHG7VDLCMHTY)
 - [Variation relationships](https://sellercentral.amazon.in/help/hub/reference/external/GH3RMVV3ZDYRRQ5S)
 - [Edit listing and product information](https://sellercentral.amazon.in/help/hub/reference/external/G201116090)
+
+## Illustrated PDF
+[Open screenshot-based PDF](../../pdf/amazon/Amazon_04_Add_Products.pdf)

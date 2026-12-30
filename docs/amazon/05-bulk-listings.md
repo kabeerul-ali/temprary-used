@@ -88,3 +88,6 @@ Template download history = generated spreadsheet history, not upload success hi
 - [Review processing report](https://sellercentral.amazon.in/gp/help/external/G200194300)
 - [Modify or delete listing](https://sellercentral.amazon.in/help/hub/reference/external/G200216110)
 - [Variation relationships](https://sellercentral.amazon.in/help/hub/reference/external/GH3RMVV3ZDYRRQ5S)
+
+## Illustrated PDF
+[Open screenshot-based PDF](../../pdf/amazon/Amazon_05_Bulk_Listings.pdf)

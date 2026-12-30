@@ -21,3 +21,12 @@ Amazon Seller Central aur aage chal kar anya marketplace dashboards ki **screens
 - [ ] First illustrated PDF
 
 > Scope starts with Amazon India Seller Central. Interface, permissions, and available features can vary by account, category and date.
+
+## Amazon India chapters
+- [01 Dashboard & Products](docs/amazon/01-dashboard-products-menu.md) · [PDF](pdf/amazon/Amazon_01_Dashboard_and_Products_Menu.pdf)
+- [02 Manage Products & parent-child](docs/amazon/02-manage-products.md) (PDF pending)
+- [03 Virtual Bundles](docs/amazon/03-virtual-bundles.md) (PDF pending)
+- [04 Add Products / Single Listing](docs/amazon/04-add-products-single-listing.md) · [PDF](pdf/amazon/Amazon_04_Add_Products.pdf)
+- [05 Bulk Listings / CRUD](docs/amazon/05-bulk-listings.md) · [PDF](pdf/amazon/Amazon_05_Bulk_Listings.pdf)
+
+Exact category-specific fields, internal menus and workflow not observed are marked pending verification. Public PDFs use cropped/masked screenshots.
