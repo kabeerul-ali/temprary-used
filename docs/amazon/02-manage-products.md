@@ -63,3 +63,30 @@ The visible price validation is on the open form, not by itself proof that the l
 5. Show one child row's actions menu and filter menus. No live action submissions.
 
 Public repository notes omit client identifiers and business counts. Illustrated PDF will be completed here as the chapter's screenshot sequence is collected.
+
+
+## Part 2 - Expanded variation family (screenshot confirmed)
+
+Parent row ke left expand arrow par click karne se child listing neeche indented row mein dikh rahi hai. Parent ASIN / Parent SKU aur child ASIN / child SKU alag hain. Parent ek family/group record hai, jo khud purchase nahi hota; child actual size-colour variant aur sellable offer hai.
+
+| Field | Parent row | Child row |
+|---|---|---|
+| Product | Generic product title | Specific title with colour and size |
+| Identifier | Parent ASIN, Parent SKU | Own ASIN, own SKU |
+| Status | Variations (family count) | Active (visible example) |
+| Sales | No child sales shown on parent row | Sales and Units sold, last 30 days |
+| Inventory | No sellable quantity shown on parent row | Available (FBM), quantity input |
+| Variation details | Group expand/collapse | Variation details link |
+| Condition | New shown | New shown |
+
+**Illustrative mapping** (not live SKU data): Parent SKU BRA-PARENT; child SKU BRA-GREEN-4XL. Other child records may use different size or colour. Each child's price, stock and status should be audited independently.
+
+- FBM: Fulfilled by Merchant (seller-managed fulfilment); exact shipping method may depend on account configuration.
+- Available quantity field: visible child inventory value, not parent quantity. Updating and saving can affect live availability; do not submit during learning.
+- Dash (-) under sales/units sold: no value shown; zero sales cannot be assumed just from this symbol.
+- Migrated Template link is visible but its purpose needs its own screenshot.
+- Last updated column has sorting indicator. Horizontal scrolling exposes additional columns; not yet inspected.
+- Active status is visible for this one child. Other child rows and price fields remain to be checked.
+
+### Next verification
+Open the Add product dropdown (arrow, not main button) and capture menu options. Then select a child row and open Bulk actions without submitting. Capture horizontal right-side columns and individual row-action menus separately.
