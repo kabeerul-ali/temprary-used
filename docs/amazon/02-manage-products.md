@@ -117,3 +117,14 @@ Bulk actions menu is not the bulk spreadsheet workflow. Price/quantity, product 
 Next: deselect parent, expand family, select one actual child and compare Bulk actions choices. Then show horizontal table right columns, row actions and Save dropdown separately. Do not choose or confirm Delete/Close, and do not launch advertisements. 
 
 Reference: [Amazon India modify inventory file](https://sellercentral.amazon.in/help/hub/reference/external/G581) (parent-child deletion consequences). [Modify or delete listing](https://sellercentral.amazon.in/help/hub/reference/external/G200216110).
+
+## Part 5 - Save dropdown (saved filters)
+
+The Save split-button arrow opens three visible options: Save, Edit saved filter, Delete saved filter. All three appear greyed out in the supplied screenshot. This menu is for saving/reusing filter views, not for saving price or stock edits. Exact enabling conditions and save-dialog inputs are not yet observed.
+
+- Save: create or save a filter/view configuration.
+- Edit saved filter: modify an existing saved filter.
+- Delete saved filter: remove a saved filter configuration; not delete product listings.
+- If disabled, first inspect available filters and saved views; do not assume the exact prerequisites.
+
+Next: open All products dropdown to inspect view choices.
