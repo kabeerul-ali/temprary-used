@@ -99,3 +99,21 @@ Manage products toolbar ka Add product split button hai. Arrow click karne par *
 - Destination: Other resources > Virtual bundles > New Virtual Bundle.
 - Detailed fields and stock/price example: [Virtual Bundles](03-virtual-bundles.md).
 - Next: back to Manage products and click main Add product button, not the dropdown. Then inspect regular listing methods and spreadsheet workflow.
+
+## Part 4 - Bulk actions dropdown (screenshot confirmed)
+
+Navigation: Products > Manage products > select row checkbox > Bulk actions.
+
+Screenshot displays exactly three menu items: Delete listing, Close listing, Advertise products. A selected collapsed variation-family parent is visible, not an individually selected child. The toolbar count indicates one selected row, not proof that only one purchasable child would be affected.
+
+| Action | Basic purpose and precautions |
+|---|---|
+| Delete listing | Remove seller listing/SKU and contributions; deletion of a parent can disrupt variation relationships. Verify selection, fulfilment, stock and exact confirmation before any authorised deletion. Does not guarantee deletion of shared Amazon ASIN. |
+| Close listing | Temporarily stop listing offer from being available for sale; distinct from deleting the listing. Exact parent/child scope and confirmation dialog not inspected. |
+| Advertise products | Entry point to advertising selected eligible products. Exact campaign flow, eligibility and cost settings not inspected; opening the menu does not establish that an ad ran. |
+
+Bulk actions menu is not the bulk spreadsheet workflow. Price/quantity, product attribute updates, offer creation and other catalogue actions use relevant spreadsheet templates (see [Chapter 05](05-bulk-listings.md)). The Save split button is visible but its options remain unverified.
+
+Next: deselect parent, expand family, select one actual child and compare Bulk actions choices. Then show horizontal table right columns, row actions and Save dropdown separately. Do not choose or confirm Delete/Close, and do not launch advertisements. 
+
+Reference: [Amazon India modify inventory file](https://sellercentral.amazon.in/help/hub/reference/external/G581) (parent-child deletion consequences). [Modify or delete listing](https://sellercentral.amazon.in/help/hub/reference/external/G200216110).
