@@ -90,3 +90,12 @@ Parent row ke left expand arrow par click karne se child listing neeche indented
 
 ### Next verification
 Open the Add product dropdown (arrow, not main button) and capture menu options. Then select a child row and open Bulk actions without submitting. Capture horizontal right-side columns and individual row-action menus separately.
+
+## Part 3 - Add product dropdown (confirmed)
+
+Manage products toolbar ka Add product split button hai. Arrow click karne par **Manage Virtual Bundle** option visible hai. Main Add product button ka regular listing workflow abhi open nahi hua hai. Virtual bundle single/bulk listing spreadsheet se alag feature hai.
+
+- Navigation: Products > Manage products > Add product arrow > Manage Virtual Bundle.
+- Destination: Other resources > Virtual bundles > New Virtual Bundle.
+- Detailed fields and stock/price example: [Virtual Bundles](03-virtual-bundles.md).
+- Next: back to Manage products and click main Add product button, not the dropdown. Then inspect regular listing methods and spreadsheet workflow.
