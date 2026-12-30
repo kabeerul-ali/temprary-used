@@ -56,4 +56,6 @@ Menu search, Site map, Classic Seller Central link bhi visible hain. New interfa
 Open Products > Manage products. Capture full page including tabs, search, filters, table headers, buttons. Open dropdowns separately; do not submit any live changes. We will only document verified options.
 
 ## Evidence and privacy
-Menu names, visible controls and dashboard labels are screenshot-confirmed. Descriptions are introductory interpretations, not verified internal behaviour. Client account-specific business figures and original screenshots are omitted from this public repository; private illustrated PDF is provided separately.
+Menu names, visible controls and dashboard labels are screenshot-confirmed. Descriptions are introductory interpretations, not verified internal behaviour. Client-specific details are masked in the public screenshot PDF. Original notes and PDFs for future chapters will be organized in this marketplace branch.
+
+[Chapter 01 illustrated PDF](../../pdf/amazon/Amazon_01_Dashboard_and_Products_Menu.pdf)
