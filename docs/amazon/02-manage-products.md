@@ -1,0 +1,65 @@
+# Chapter 02 - Manage products (Part 1)
+
+Platform: Amazon Seller Central India, new interface. Screenshot reviewed 30 Dec 2026. Chapter in progress; other menus and actions not yet opened.
+
+## Purpose
+Products > Manage products is the entry point for viewing and managing existing product listings. CRUD means Create, Read, Update, Delete. Exact supported bulk and delete actions will be confirmed by opening their menus without submitting changes.
+
+## Visible navigation tabs
+| Tab | Basic purpose (internal workflow pending) |
+|---|---|
+| Manage products | Existing listings and offers |
+| Manage A+ content | Rich product-detail content |
+| Manage images | Product listing images |
+| Manage videos | Product listing videos |
+| Manage experiments | Listing/content experiment entry point |
+| View selling applications | Selling approval application entry point |
+
+## Main control bar
+| Control | Meaning |
+|---|---|
+| Add product (dropdown) | Product creation entry point; menu options pending |
+| All products (dropdown) | Product view selector; options pending |
+| Bulk actions (dropdown) | Multiple records action menu; disabled in screenshot with no selected records. Exact actions pending |
+| Save (dropdown) | Save control; scope/options pending |
+| Download icon / Settings icon | Visible toolbar icons; exact behaviour pending |
+
+## View tabs and filters
+- All: overall list view.
+- Fix: list intended for items requiring fixes.
+- Enhance: enhancement opportunities.
+- Review: review view; exact criteria pending.
+- Status, Fulfilment, Variations: filters; exact options pending.
+- Funnel icon: additional filter control (options pending).
+- Search: product search field (supported identifiers pending).
+- Selection checkbox: select a row or multiple rows; exact selection scope pending.
+- Product table columns: Product (ASIN, SKU, FNSKU, Condition), Listing status (Next steps), Last updated (Date created).
+- Star and expand arrow visible; expand arrow is next test to see child listings. Horizontal and vertical scroll reveal additional fields.
+
+## Variation family (parent/child)
+Screenshot shows a variation family with a Parent ASIN, Parent SKU and a Variations (12) badge. The parent is a grouping record; related child listings are the purchasable variants (e.g., size M, L, XL, colours green/black). 12 is the displayed family variation count; individual child stock, price and status are not verified yet.
+Example (illustrative): parent SKU BRAND-BRA-PARENT; child SKU BRAND-BRA-GREEN-M.
+- ASIN: Amazon catalogue identifier.
+- SKU: seller's own identifier.
+- FNSKU: Fulfilment Network SKU, used for identifying inventory in Amazon fulfilment workflows.
+- Condition: product condition (e.g., New).
+- Last updated vs Date created: most recent record update vs original creation date (as labelled).
+
+## Price details panel
+An open panel shows the parent ASIN/SKU and Standard price controls.
+| Field | Meaning |
+|---|---|
+| Price (INR) | Offer selling price. Screenshot shows 0.00 with “Price required. Enter a valid amount.” |
+| Minimum price (INR) | Minimum price threshold; exact applicability needs verification |
+| Maximum price (INR) | Maximum price threshold; exact applicability needs verification |
+| Maximum Retail Price (MRP) | Maximum retail price field; use verified product details |
+The visible price validation is on the open form, not by itself proof that the listing is inactive. Do not enter an arbitrary price for a parent grouping record; verify actual child offer prices before changes. Min/max pricing fields are not automatically the same as MRP and settlement.
+
+## Next screenshots for verification
+1. Close Price details using its X (not the overall workspace X), then show full table including right-hand columns.
+2. Expand one variation family with its left arrow and show child rows.
+3. Open Add product dropdown; show options.
+4. Select one child checkbox (do not submit), open Bulk actions dropdown and show available actions.
+5. Show one child row's actions menu and filter menus. No live action submissions.
+
+Public repository notes omit client identifiers and business counts. Illustrated PDF will be completed here as the chapter's screenshot sequence is collected.
